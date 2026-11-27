@@ -88,7 +88,7 @@ Muchos salones infantiles tienen un jardín o un patio además del área techada
 
 ### Salón completamente techado
 
-Si todo es techado, tienes dos opciones. El [Castillo Baby para salones techados](/inflables/mini-castillo/), para niños de 1 a 3 años. Y [Gusanitos, el recorrido corto que sí entra bajo techo](/inflables/gusanitos/), para niños de 2 a 8 años. El Castillo Baby pide **3.2 m de altura libre**; en Gusanitos, la altura se confirma según el salón al cotizar. En Gusanitos los niños entran por un túnel, brincan bajo arcos de colores y bajan por una resbaladilla doble, algo que funciona con edades mezcladas.
+Si todo es techado, tienes dos opciones. El [Castillo Baby para salones techados](/inflables/mini-castillo/), para niños de 1 a 3 años. Y [Gusanitos, el recorrido corto para bajo techo según altura libre](/inflables/gusanitos/), para niños de 2 a 8 años. El Castillo Baby pide **3.2 m de altura libre**; en Gusanitos, la altura se confirma según el salón al cotizar. En Gusanitos los niños entran por un túnel, brincan bajo arcos de colores y bajan por una resbaladilla doble, algo que funciona con edades mezcladas.
 
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")

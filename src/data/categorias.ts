@@ -426,7 +426,7 @@ export const CATEGORIAS: Categoria[] = [
     nav:  "Para interiores",
     name: "Inflables para Interiores y Salones",
     badge: "Bajo techo",
-    h1:   "Renta de inflables para interiores: los 2 modelos que caben en un salón",
+    h1:   "Renta de inflables para interiores: Castillo Baby y Gusanitos según altura libre",
     title: "Renta de inflables para interiores: desde $1,400",
     description: "Inflables para salón o espacio techado: Castillo Baby $1,400 y Gusanitos $1,600 (según altura libre), con instalación incluida. Revisa altura libre y requisitos.",
     keyword: "renta de inflables para interiores",

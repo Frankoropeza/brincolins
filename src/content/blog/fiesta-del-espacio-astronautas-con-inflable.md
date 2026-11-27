@@ -1,7 +1,7 @@
 ---
 title: "Fiesta del espacio: misión de astronautas con inflable"
 h1: "Fiesta del espacio con inflable: decoración de planetas y cohetes, misión de astronautas y opción bajo techo"
-description: "Fiesta del espacio con inflable: decoración de planetas y cohetes, misión de astronautas por edad y opción bajo techo con Gusanitos. Planea y cotiza hoy."
+description: "Fiesta del espacio con inflable: decoración de planetas y cohetes, misión de astronautas por edad y Gusanitos bajo techo según altura libre. Planea y cotiza hoy."
 excerpt: "Planetas colgados, un cohete de cartón, una misión de astronautas por etapas y un inflable como estación espacial. Todo lo que necesitas para una fiesta del espacio en casa, jardín o salón."
 publishDate: "2026-11-05"
 updatedDate: "2026-11-05"
@@ -12,7 +12,7 @@ heroImage: "/img/blog/fiesta-del-espacio-astronautas-con-inflable/portada.avif"
 heroImageAlt: "Fiesta del espacio en un salón de CDMX: planetas de papel colgados del techo, globos azul marino y plateados, estrellas en la pared y un inflable de túneles de colores, luz cálida"
 intro:
   - "Una fiesta del espacio tiene una ventaja sobre casi cualquier otra temática: no depende de un personaje ni de una película. Planetas, cohetes, estrellas y astronautas le gustan igual a un niño de 3 años que a uno de 10, y la decoración se arma con papel, globos y luces."
-  - "Aquí tienes el plan completo: decoración por zonas, una misión de astronautas en cinco etapas, actividades por edad, el inflable como estación espacial y la opción bajo techo con Gusanitos o Castillo Baby si tu fiesta es en salón o departamento."
+  - "Aquí tienes el plan completo: decoración por zonas, una misión de astronautas en cinco etapas, actividades por edad, el inflable como estación espacial y la opción bajo techo con Gusanitos (según la altura libre) o Castillo Baby si tu fiesta es en salón o departamento."
 tags:
   - "fiesta del espacio"
   - "fiesta de astronautas"

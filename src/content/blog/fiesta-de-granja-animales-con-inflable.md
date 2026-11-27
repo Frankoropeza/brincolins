@@ -76,7 +76,7 @@ El [Castillo Baby para bebés](/inflables/mini-castillo/) es el modelo pensado p
 
 ### Para preescolar de 3 a 5 años
 
-Aquí hay dos caminos. El [inflable Gusanitos](/inflables/gusanitos/) tiene un túnel verde de entrada, una zona de brinco bajo arcos y una resbaladilla doble con dos gusanos amarillos: a los niños de kínder les encanta entrar por el túnel y bajar por la resbaladilla, y puede servir si la fiesta es techada. El Jungla, con palmeras y dinosaurios, va al aire libre y le da un toque de animales que combina bien con la granja si tu jardín tiene espacio.
+Aquí hay dos caminos. El [inflable Gusanitos](/inflables/gusanitos/) tiene un túnel verde de entrada, una zona de brinco bajo arcos y una resbaladilla doble con dos gusanos amarillos: a los niños de kínder les encanta entrar por el túnel y bajar por la resbaladilla, y puede servir si la fiesta es techada y la altura libre del lugar lo permite. El Jungla, con palmeras y dinosaurios, va al aire libre y le da un toque de animales que combina bien con la granja si tu jardín tiene espacio.
 
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")

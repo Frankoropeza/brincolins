@@ -94,7 +94,7 @@ Tres datos saltan a la vista. La altura libre: 4.2 m la Jungla y 4.5 m el Dragon
 
 ## ¿Cuál de los tres entra en el espacio que tienes?
 
-En un jardín sin nada encima caben los tres. Con ramas o cables entre 4.2 y 4.5 m, la Jungla sí y el Dragones Rojos no; el Gusanitos se confirma con tu medida. Bajo techo, sólo el Gusanitos, y también con tu medida. En planta ocupan lo mismo, así que el suelo rara vez decide; decide lo que tienes arriba y si el lugar es techado.
+En un jardín sin nada encima caben los tres. Con ramas o cables entre 4.2 y 4.5 m, la Jungla sí y el Dragones Rojos no; el Gusanitos se confirma con tu medida. Bajo techo, sólo el Gusanitos, y sólo si la altura libre de tu lugar lo permite. En planta ocupan lo mismo, así que el suelo rara vez decide; decide lo que tienes arriba y si el lugar es techado.
 
 Esta segunda tabla cruza los escenarios más comunes con cada modelo. La conclusión práctica: mide la altura antes de enamorarte de una foto.
 

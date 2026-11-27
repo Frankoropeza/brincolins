@@ -92,7 +92,7 @@ Si tu posada es en el oriente de la ciudad, te conviene revisar la [renta de inf
 
 ## ¿Qué inflable conviene para una posada con frío?
 
-Con frío o bajo techo te conviene el Gusanitos, porque puede ir en interior y cubre de 2 a 8 años; al aire libre, con niños de 3 a 8, también funcionan Dragones Rojos o Jungla. Lo que decide es si tienes techo con altura suficiente, que se confirma al cotizar, y qué edades vienen.
+Con frío o bajo techo te conviene el Gusanitos, porque puede ir en interior si la altura libre del lugar lo permite y cubre de 2 a 8 años; al aire libre, con niños de 3 a 8, también funcionan Dragones Rojos o Jungla. Lo que decide es si tienes techo con altura suficiente, que se confirma al cotizar, y qué edades vienen.
 
 Esta tabla compara los modelos que más sentido tienen en una posada. La conclusión práctica: si la posada va bajo techo, solo el Gusanitos y el Castillo Baby pueden entrar, según la altura libre del lugar.
 

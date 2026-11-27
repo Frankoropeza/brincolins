@@ -28,7 +28,7 @@ faqs:
   - question: "¿Se puede poner un calentador o un brasero junto al inflable?"
     answer: "No. Braseros, fogatas, calentadores de gas o de leña y velas deben quedar lejos del inflable y de la zona donde corren los niños. Si usas un calentador eléctrico en la mesa de los adultos, conéctalo en otro contacto, no en el del motor."
   - question: "¿Qué inflable conviene si hace mucho frío?"
-    answer: "Si quieres la opción de meter la fiesta bajo techo, elige un modelo que pueda ir en interiores: el Castillo Baby (1 a 3 años, $1,400) o el Gusanitos (2 a 8 años, $1,600). Caben en algunas terrazas techadas, garages altos o salones: el Castillo Baby pide 3.2 m de altura libre y en el Gusanitos se confirma según la altura del lugar al cotizar."
+    answer: "Si quieres la opción de meter la fiesta bajo techo, elige un modelo que pueda ir en interiores: el Castillo Baby (1 a 3 años, $1,400) o el Gusanitos (2 a 8 años, $1,600), este según la altura libre. Caben en algunas terrazas techadas, garages altos o salones: el Castillo Baby pide 3.2 m de altura libre y en el Gusanitos se confirma según la altura del lugar al cotizar."
   - question: "¿El rocío de la mañana afecta al inflable?"
     answer: "Los inflables no se usan mojados. Si el pasto amanece con rocío o escarcha, la instalación se hace sobre el área seca o se espera a que el sol la seque. Por eso en invierno conviene que la fiesta no empiece muy temprano."
 ---

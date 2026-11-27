@@ -590,7 +590,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
         { titulo: "Posada infantil", texto: "El Gusanitos, bajo techo si la altura libre lo permite, mantiene ocupados a los niños mientras los adultos rompen la piñata." },
         { titulo: "Fiesta de lluvia o bajo techo", texto: "En terraza techada o salón con altura suficiente, sin depender del clima." },
       ],
-      comparacion: { slug: "mini-castillo", nombre: "Castillo Baby", texto: "Son los dos modelos que pueden ir en interiores (en el Gusanitos, según la altura libre del lugar). El Castillo Baby ($1,400) es más pequeño (2.5 × 2 m) y está pensado para bebés de 1 a 3 años. El Gusanitos ($1,600) mide 5 m de largo, suma túnel y resbaladilla doble y cubre de 2 a 8 años, así que conviene cuando hay niños más grandes o muchos invitados bajo techo." },
+      comparacion: { slug: "mini-castillo", nombre: "Castillo Baby", texto: "Son los dos modelos que pueden ir en interiores (en el Gusanitos, según la altura libre del lugar). El Castillo Baby ($1,400) es más pequeño (2.5 × 2 m) y está pensado para bebés de 1 a 3 años. El Gusanitos ($1,600) mide 5 m de largo, suma túnel y resbaladilla doble y cubre de 2 a 8 años, así que conviene cuando hay niños más grandes o muchos invitados bajo techo, siempre que la altura libre del lugar lo permita." },
       zonas: [
         { slug: "iztacalco", anchor: "Gusanitos en Iztacalco", nota: "Patios y terrazas techadas; confirma la altura libre al cotizar." },
         { slug: "venustiano-carranza", anchor: "renta de inflable en Venustiano Carranza", nota: "Patios estrechos donde su forma alargada se acomoda bien." },

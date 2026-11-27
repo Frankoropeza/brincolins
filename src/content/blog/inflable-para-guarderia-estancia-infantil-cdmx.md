@@ -24,7 +24,7 @@ faqs:
   - question: "¿Los lactantes pueden usar el inflable de la guardería?"
     answer: "No. El Castillo Baby es para niños de 1 a 3 años, así que los lactantes se quedan fuera aunque ya den sus primeros pasos. Pueden ver la actividad desde su sala o en brazos del personal, pero no entran en ningún turno."
   - question: "¿Se puede instalar un inflable dentro de la guardería?"
-    answer: "Sí, si el espacio tiene la altura libre del modelo (3.2 m para el Castillo Baby; en el Gusanitos se confirma al cotizar), piso plano y despejado y una toma de 110 V a menos de 20 m. El Castillo Baby y el Gusanitos son los dos modelos del catálogo que pueden ir en interiores; los demás van sólo en exterior."
+    answer: "Sí, si el espacio tiene la altura libre del modelo (3.2 m para el Castillo Baby; en el Gusanitos se confirma al cotizar), piso plano y despejado y una toma de 110 V a menos de 20 m. El Castillo Baby y el Gusanitos (este último según la altura libre del lugar) son los dos modelos del catálogo que pueden ir en interiores; los demás van sólo en exterior."
   - question: "¿Dan factura a guarderías y escuelas?"
     answer: "Sí. Los precios publicados son netos y, si la institución requiere factura, se agrega 16% de IVA. Pide la factura desde la cotización para que el monto ya lo considere y el trámite interno de pago no se atore después."
   - question: "¿El proveedor del inflable cuida a los niños?"

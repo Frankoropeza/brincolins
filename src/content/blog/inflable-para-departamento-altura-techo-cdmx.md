@@ -89,7 +89,7 @@ Muchos edificios tienen uno en planta baja, y la altura cambia de uno a otro: ha
 
 ## ¿Qué inflable para departamento cabe bajo techo y cuál no?
 
-Sólo dos de los ocho modelos del catálogo se instalan bajo techo: el Castillo Baby y el Gusanitos. El Castillo Baby pide 3.2 m de altura libre; la del Gusanitos se confirma según el lugar al cotizar. Los otros seis van únicamente en exterior. La tabla junta medidas y altura libre de los ocho para que no tengas que abrir ficha por ficha.
+Sólo dos de los ocho modelos del catálogo pueden ir bajo techo: el Castillo Baby y, según la altura libre del lugar, el Gusanitos. El Castillo Baby pide 3.2 m de altura libre; la del Gusanitos se confirma según el lugar al cotizar. Los otros seis van únicamente en exterior. La tabla junta medidas y altura libre de los ocho para que no tengas que abrir ficha por ficha.
 
 | Modelo | Medidas (largo × ancho × alto) | Altura libre necesaria | ¿Interiores? |
 |---|---|---|---|

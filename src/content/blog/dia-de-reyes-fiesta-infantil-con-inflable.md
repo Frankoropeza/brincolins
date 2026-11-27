@@ -135,7 +135,7 @@ Para una fiesta de Reyes con tema de corona y castillo, [Dragones Rojos, con dra
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")
 
-Si el frío te preocupa mucho, recuerda que el Gusanitos y el Castillo Baby pueden ir en interiores. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar. Un garage techado o una terraza cubierta resuelven la tarde.
+Si el frío te preocupa mucho, recuerda que el Gusanitos y el Castillo Baby pueden ir en interiores; en el Gusanitos depende de la altura libre del lugar. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar. Un garage techado o una terraza cubierta resuelven la tarde.
 
 ## ¿Y si la fiesta de Reyes es en la escuela o en la empresa?
 

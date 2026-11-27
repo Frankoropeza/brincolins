@@ -22,7 +22,7 @@ tags:
   - "gusanitos"
 faqs:
   - question: "¿Qué inflable se puede poner dentro de una casa?"
-    answer: "Sólo dos modelos del catálogo pueden ir en interiores: el Gusanitos, para niños de 2 a 8 años, y el Castillo Baby, para niños de 1 a 3 años. El Castillo Baby pide 3.2 m de altura libre en toda el área de instalación; en el Gusanitos se confirma según la altura del lugar al cotizar. Los otros seis modelos se instalan únicamente al aire libre."
+    answer: "Sólo dos modelos del catálogo pueden ir en interiores: el Gusanitos, para niños de 2 a 8 años y según la altura libre del lugar, y el Castillo Baby, para niños de 1 a 3 años. El Castillo Baby pide 3.2 m de altura libre en toda el área de instalación; en el Gusanitos se confirma según la altura del lugar al cotizar. Los otros seis modelos se instalan únicamente al aire libre."
   - question: "¿Se puede instalar un inflable dentro de una carpa?"
     answer: "Sí, siempre que la carpa deje la altura libre del modelo en las orillas y bajo los travesaños, no sólo en el pico central. La carpa se renta con otro proveedor; pídele esa medida y compártela al cotizar para confirmar que el inflable entra sin rozar la lona."
   - question: "¿Cuándo es la temporada de lluvias en la Ciudad de México?"
@@ -32,10 +32,10 @@ faqs:
   - question: "¿Qué superficie necesita un inflable en interiores?"
     answer: "Una superficie plana y despejada, sin vidrio ni objetos punzantes. El concreto de un garage, la loseta de una terraza o el piso de un salón funcionan bien si están limpios y sin desniveles. Si hay un escalón o una jardinera empotrada, descríbelo al cotizar."
   - question: "¿Puedo rentar dos inflables para el mismo espacio techado?"
-    answer: "Sí, cuando el espacio lo permite. El Gusanitos y el Castillo Baby son los dos que pueden ir en interiores, así que pueden compartir techo y cubrir juntos de 1 a 8 años. La altura y el espacio libre que necesita cada uno se confirman al cotizar con tus medidas."
+    answer: "Sí, cuando el espacio lo permite. El Gusanitos (según la altura libre) y el Castillo Baby son los dos que pueden ir en interiores, así que pueden compartir techo y cubrir juntos de 1 a 8 años. La altura y el espacio libre que necesita cada uno se confirman al cotizar con tus medidas."
 ---
 
-Para la temporada de lluvias en CDMX, el inflable bajo techo indicado es el Gusanitos (2 a 8 años, $1,600) o el Castillo Baby (1 a 3 años, $1,400). Los dos piden una toma de 110 V a menos de 20 m y piso plano; el Castillo Baby necesita 3.2 m de altura libre medidos en el punto más bajo del techo, y en el Gusanitos la altura se confirma según el lugar al cotizar. Los otros seis modelos son solo para exterior.
+Para la temporada de lluvias en CDMX, el inflable bajo techo indicado es el Gusanitos (2 a 8 años, $1,600, si la altura libre alcanza) o el Castillo Baby (1 a 3 años, $1,400). Los dos piden una toma de 110 V a menos de 20 m y piso plano; el Castillo Baby necesita 3.2 m de altura libre medidos en el punto más bajo del techo, y en el Gusanitos la altura se confirma según el lugar al cotizar. Los otros seis modelos son solo para exterior.
 
 **Puntos clave**
 
@@ -57,7 +57,7 @@ El problema no es sólo mojarse. Un inflable de exterior con lluvia se pone resb
 
 ## ¿Qué inflable bajo techo puedes rentar y cuál descartar?
 
-Puedes rentar dos modelos bajo techo: el Gusanitos y el Castillo Baby. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos, la altura se confirma según tu espacio al cotizar. Los otros seis son sólo para exterior, aunque algunos parezcan bajos. Lo que manda es la altura libre que pide cada modelo y la indicación del catálogo, no sólo su alto.
+Puedes rentar dos modelos bajo techo: el Gusanitos, si la altura libre del lugar lo permite, y el Castillo Baby. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos, la altura se confirma según tu espacio al cotizar. Los otros seis son sólo para exterior, aunque algunos parezcan bajos. Lo que manda es la altura libre que pide cada modelo y la indicación del catálogo, no sólo su alto.
 
 Esta tabla compara los ocho modelos por medidas, altura libre y uso en interiores. La conclusión práctica: si tu techo no da 3.2 m libres, el Castillo Baby no entra, y para el Gusanitos la altura se confirma según tu espacio al cotizar.
 
@@ -74,7 +74,7 @@ Esta tabla compara los ocho modelos por medidas, altura libre y uso en interiore
 
 Fíjate en la Jungla. Es más baja que el Gusanitos y aun así va sólo al aire libre. No adivines con la cinta en la mano. El dato que te sirve es el de la ficha.
 
-### Gusanitos: túnel, brinco y resbaladilla bajo techo
+### Gusanitos: túnel, brinco y resbaladilla bajo techo, según altura libre
 
 El [Gusanitos, el recorrido corto para bajo techo](/inflables/gusanitos/), mide 5 × 3 × 2.80 m (su instalación en interior se confirma al cotizar según la altura libre del lugar), es para niños de 2 a 8 años y se instala en 20 minutos. Los niños entran por un túnel verde, brincan bajo arcos morados y turquesa y bajan por una resbaladilla doble con dos gusanos amarillos. Bajo techo eso ayuda, porque el grupo se reparte a lo largo de sus 5 m en lugar de amontonarse en un solo punto.
 
