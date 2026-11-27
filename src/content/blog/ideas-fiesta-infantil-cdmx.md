@@ -84,7 +84,7 @@ En la Ciudad de México hay varias opciones, cada una con sus ventajas:
 | Espacio | Ventaja | Qué revisar |
 |---|---|---|
 | Jardín en casa | Lo más económico y con más libertad | Espacio según el modelo; guía de [fiesta infantil en jardín con inflable](/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/) |
-| Salón de fiestas | Instalaciones, meseros y cocina | Altura del techo; Castillo Baby y Gusanitos son aptos para interiores |
+| Salón de fiestas | Instalaciones, meseros y cocina | Altura del techo; Castillo Baby y Gusanitos pueden ir en interior (Gusanitos se confirma al cotizar) |
 | Parque o jardín público | Ambiente natural y amplio | Permiso de la administración y una toma de 110 V autorizada; detalle en [fiesta infantil en parque con inflable](/blog/fiesta-infantil-en-parque-con-inflable/) |
 | Azotea | Común en la Condesa, la Roma y Polanco | Piso liso, barandales y altura libre |
 

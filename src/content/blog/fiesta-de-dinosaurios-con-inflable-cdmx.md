@@ -24,7 +24,7 @@ faqs:
   - question: "¿A qué edad se recomienda una fiesta de dinosaurios?"
     answer: "Funciona sobre todo de 3 a 8 años, que coincide con el rango del inflable Jungla. A esa edad los niños reconocen a los dinosaurios por nombre y disfrutan buscar, escarbar y coleccionar. Si vienen hermanos de 1 o 2 años, conviene sumar un Castillo Baby, porque el Jungla empieza en 3 años."
   - question: "¿El inflable Jungla se puede instalar bajo techo?"
-    answer: "No. El Jungla es un modelo sólo para exterior y necesita 4.2 m de altura libre. Se instala en jardín, patio, explanada o área común, sobre superficie plana y con una toma de 110 V a menos de 20 m. Si tu fiesta tiene que ser bajo techo, Gusanitos es la alternativa apta para interiores."
+    answer: "No. El Jungla es un modelo sólo para exterior y necesita 4.2 m de altura libre. Se instala en jardín, patio, explanada o área común, sobre superficie plana y con una toma de 110 V a menos de 20 m. Si tu fiesta tiene que ser bajo techo, Gusanitos es la alternativa, si la altura libre del lugar lo permite (se confirma al cotizar)."
   - question: "¿Cómo se hacen huevos de dinosaurio sorpresa para una fiesta?"
     answer: "Cubre un dinosaurio de juguete pequeño con masa de sal o yeso, dale forma de huevo y déjalo secar un par de días. En la fiesta, cada niño rompe el suyo con una cuchara y se lleva lo que encuentre. Prepara algunos de más para hermanos o invitados de última hora."
   - question: "¿Qué incluye el paquete fiesta con el inflable Jungla?"
@@ -200,7 +200,7 @@ Pon una alarma para cada cambio. Quien lleva el tiempo no debe ser quien cuida l
 
 Si el tema es dinosaurios, el Jungla es la opción directa: trae dinosaurios y palmeras y no hay nada que explicar. Los dos modelos cuestan $1,600, son para niños de 3 a 8 años y van sólo en exterior. Cambian el diseño y la altura libre.
 
-Los [Dragones Rojos, con dos dragones de unos 3 m](/inflables/dragones-rojos/), son el modelo más rentado, con resbaladilla integrada y mallas de seguridad laterales. Miden 5 × 3 × 2.80 m y piden 4.5 m de altura libre, contra 4.2 m del Jungla. Si tu espacio tiene la altura justa, esos 30 centímetros deciden.
+Los [Dragones Rojos, con dos dragones](/inflables/dragones-rojos/), son el modelo más rentado, con resbaladilla integrada y mallas de seguridad laterales. Miden 5 × 3 × 2.80 m y piden 4.5 m de altura libre, contra 4.2 m del Jungla. Si tu espacio tiene la altura justa, esos 30 centímetros deciden.
 
 ![Inflable Dragones Rojos instalado en el área verde común de una privada](/img/inflables/dragones-rojos/dragones-rojos-privada-condominio.avif "Dragones Rojos en el área común de una privada")
 ![Inflable Dragones Rojos instalado en el jardín de una casa en CDMX](/img/inflables/dragones-rojos/dragones-rojos-jardin-casa.avif "Dragones Rojos en el jardín de una casa")

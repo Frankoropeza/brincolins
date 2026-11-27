@@ -30,7 +30,7 @@ faqs:
   - question: "¿Cuándo conviene hacer la fiesta patria infantil?"
     answer: "Lo más práctico es el fin de semana anterior al 15 de septiembre, porque el día del Grito muchas familias tienen compromisos y la noche se alarga. En 2027 el 15 cae en miércoles, así que el sábado 11 y el domingo 12 concentran las fiestas."
   - question: "¿Qué inflable va mejor con una fiesta mexicana?"
-    answer: "Para un patio o jardín con niños de 3 a 8 años, Dragones Rojos, que es el más rentado. Si van muchos niños de primaria y hay espacio, el Extremo permite carreras en doble carril que combinan con la competencia de costales. Si la fiesta es techada, Gusanitos o Castillo Baby son aptos para interiores."
+    answer: "Para un patio o jardín con niños de 3 a 8 años, Dragones Rojos, que es el más rentado. Si van muchos niños de primaria y hay espacio, el Extremo permite carreras en doble carril que combinan con la competencia de costales. Si la fiesta es techada, Gusanitos o Castillo Baby pueden ir en interior; en Gusanitos se confirma al cotizar según la altura libre del lugar."
   - question: "¿Los niños pueden brincar con traje de charro o de china poblana?"
     answer: "Pueden brincar con la ropa del traje, pero antes se quitan el sombrero, el rebozo, el moño, aretes, collares, botas y zapatos. Los accesorios se guardan en una caja junto a la entrada y se vuelven a poner para las fotos."
 ---

@@ -35,14 +35,14 @@ faqs:
     answer: "Sí. Los precios del catálogo son netos y, si se requiere factura, se agrega el 16% de IVA. Conviene pedirla desde la cotización para que el monto ya la considere. Cada fecha del curso se aparta con el 50% de anticipo."
 ---
 
-En un **curso de verano con inflables** la renta es por día de evento, con instalación y recolección incluidas. Para grupos de 3 a 8 años, el [Jungla para patios de escuela y parroquia](/inflables/mini-jungla/) cuesta $1,600 netos, va solo en exterior y pide 4.2 m de altura libre. Prográmalo en la mañana y ten Gusanitos como plan B techado.
+En un **curso de verano con inflables** la renta es por día de evento, con instalación y recolección incluidas. Para grupos de 3 a 8 años, el [Jungla para patios de escuela y parroquia](/inflables/mini-jungla/) cuesta $1,600 netos, va solo en exterior y pide 4.2 m de altura libre. Prográmalo en la mañana y ten Gusanitos como plan B techado si la altura libre lo permite.
 
 **Puntos clave**
 
 - Cada día de inflable se cotiza y se aparta como un evento, con 50% de anticipo.
 - Con tres grupos y cuatro estaciones, nadie hace fila: todos rotan cada media hora.
 - En julio y agosto las lluvias suelen llegar por la tarde; la mañana es más confiable.
-- Gusanitos ($1,600) es apto bajo techo, según la altura del lugar; el Jungla no.
+- Gusanitos ($1,600) puede ir bajo techo, según la altura libre del lugar, que se confirma al cotizar; el Jungla no.
 - La supervisión es del personal del curso, con un monitor fijo en la entrada.
 
 Un curso de verano pide algo que un cumpleaños no: logística para varios grupos, monitores que rotan y un horario que compite con la lluvia. Bien planeado, el día de inflable es el que los niños cuentan en casa durante la cena. Mal planeado, es una fila larga bajo el sol y un patio mojado a las cuatro de la tarde. Aquí tienes cómo funciona la renta, cómo rotar grupos, qué hacer cuando se nubla y cuál es tu plan B bajo techo.
@@ -133,11 +133,11 @@ Aunque el inflable sea exterior, tu programa no tiene por qué detenerse. Prepar
 
 ## ¿Cuál es tu plan B bajo techo si llueve toda la semana?
 
-Tu plan B es otro modelo: Gusanitos, apto para interiores. El Jungla no entra bajo techo porque es sólo para exterior. Si tu sede tiene gimnasio techado, salón de usos múltiples o cancha cubierta, puedes rentar Gusanitos desde el inicio; la altura del lugar se confirma al cotizar.
+Tu plan B es otro modelo: Gusanitos, que puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar). El Jungla no entra bajo techo porque es sólo para exterior. Si tu sede tiene gimnasio techado, salón de usos múltiples o cancha cubierta, puedes rentar Gusanitos desde el inicio; la altura del lugar se confirma al cotizar.
 
 ### Cuándo conviene Gusanitos
 
-[Gusanitos, el inflable apto para interiores](/inflables/gusanitos/), es un recorrido corto: túnel verde de entrada, zona de brinco bajo arcos morados y turquesa y resbaladilla doble con dos gusanos, para niños de 2 a 8 años. Mide 5 × 3 × 2.80 m, se instala en unos 20 minutos y cuesta $1,600, igual que el Jungla; en interiores se confirma según la altura del lugar al cotizar. Funciona con grupos de edades mezcladas, algo muy común en un curso: el grupo se reparte a lo largo de 5 m y los tímidos van a su ritmo mientras un monitor espera al pie de la resbaladilla.
+[Gusanitos, el inflable para interiores con altura suficiente](/inflables/gusanitos/), es un recorrido corto: túnel verde de entrada, zona de brinco bajo arcos morados y turquesa y resbaladilla doble con dos gusanos, para niños de 2 a 8 años. Mide 5 × 3 × 2.80 m, se instala en unos 20 minutos y cuesta $1,600, igual que el Jungla; en interiores se confirma según la altura del lugar al cotizar. Funciona con grupos de edades mezcladas, algo muy común en un curso: el grupo se reparte a lo largo de 5 m y los tímidos van a su ritmo mientras un monitor espera al pie de la resbaladilla.
 
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 ![Inflable Gusanitos instalado en el patio de una escuela para la kermés](/img/inflables/gusanitos/gusanitos-kermes-escolar.avif "Gusanitos en una kermés escolar")

@@ -99,7 +99,7 @@ export const FAQ_UNIVERSAL: Faq[] = [
   {
     tag: "Instalación",
     question: "¿Se puede instalar un inflable en pasto, cemento o dentro de un salón?",
-    answer: "Instalamos sobre pasto, tierra firme, concreto, adoquín y pisos de salón. En superficies duras anclamos con pesos y en pasto o tierra con estacas. No instalamos sobre grava suelta, pendientes pronunciadas ni superficies con vidrio u objetos punzantes. Para interiores, el Castillo Baby y Gusanitos son los dos modelos que caben bajo techo.",
+    answer: "Instalamos sobre pasto, tierra firme, concreto, adoquín y pisos de salón. En superficies duras anclamos con pesos y en pasto o tierra con estacas. No instalamos sobre grava suelta, pendientes pronunciadas ni superficies con vidrio u objetos punzantes. Para interiores, el Castillo Baby cabe bajo techo con 3.2 m de altura libre; en Gusanitos la instalación bajo techo se confirma al cotizar según la altura libre del lugar.",
   },
   {
     tag: "Seguridad",
@@ -192,7 +192,7 @@ function faqsProducto(slug: string): Faq[] {
     {
       tag: "Espacio",
       question: `¿Cuánto espacio necesito para el ${i.name}?`,
-      answer: `El ${i.name} mide ${i.size}${/^\d/.test(i.heightClearance) ? ` y pide ${i.heightClearance} de altura libre` : "; la altura libre que necesita se confirma al cotizar según el lugar"}. Alrededor necesita un margen despejado para el anclaje y para que los niños entren y salgan sin pegarse con nada; el área exacta la confirmamos al cotizar con las medidas de tu espacio. ${i.indoor ? "Es uno de los modelos que caben bajo techo, así que funciona en salón o terraza cubierta." : "Por su altura necesita instalarse al aire libre o en un espacio con techo muy alto."}`,
+      answer: `El ${i.name} mide ${i.size}${/^\d/.test(i.heightClearance) ? ` y pide ${i.heightClearance} de altura libre` : "; la altura libre que necesita se confirma al cotizar según el lugar"}. Alrededor necesita un margen despejado para el anclaje y para que los niños entren y salgan sin pegarse con nada; el área exacta la confirmamos al cotizar con las medidas de tu espacio. ${i.indoor === "confirmar" ? "La instalación bajo techo se confirma al cotizar según la altura libre del lugar." : i.indoor ? "Es uno de los modelos que caben bajo techo, así que funciona en salón o terraza cubierta." : "Por su altura necesita instalarse al aire libre o en un espacio con techo muy alto."}`,
     },
     {
       tag: "Edades",
@@ -354,7 +354,7 @@ function faqsDirectorio(salon?: string, zona?: string): Faq[] {
     {
       tag: "Salones",
       question: `¿Puedo llevar un inflable a ${salon ? salon : "un salón de fiestas"}?`,
-      answer: `Casi siempre sí, pero hay que confirmar dos cosas con ${salon ? "el salón" : "el salón"}: que permita inflables y cuánto espacio libre y altura hay disponibles. El espacio de Castillo Baby y Gusanitos se confirma al cotizar — son los dos modelos que caben bajo techo. Si el salón es al aire libre, entra cualquiera del catálogo. Consúltalo antes de apartar la fecha del inflable.`,
+      answer: `Casi siempre sí, pero hay que confirmar dos cosas con ${salon ? "el salón" : "el salón"}: que permita inflables y cuánto espacio libre y altura hay disponibles. El espacio de Castillo Baby y Gusanitos se confirma al cotizar — son los modelos para bajo techo (en Gusanitos, se confirma al cotizar según la altura libre del lugar). Si el salón es al aire libre, entra cualquiera del catálogo. Consúltalo antes de apartar la fecha del inflable.`,
     },
     {
       tag: "Salones",

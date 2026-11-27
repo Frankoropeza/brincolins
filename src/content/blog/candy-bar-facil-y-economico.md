@@ -151,7 +151,7 @@ Un candy bar sencillo y un inflable bien elegido son, juntos, una fiesta complet
 
 ### ¿Qué inflable para qué edades?
 
-El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y lleva dinosaurios y palmeras en colores de selva; va en exterior, no bajo techo. El [inflable Gusanitos](/inflables/gusanitos/) mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años y tiene túnel verde de entrada, zona de brinco bajo arcos y resbaladilla doble con dos gusanos; está marcado como apto para interiores, así que es la opción si la fiesta es en un salón o área techada con altura suficiente, que se confirma al cotizar. Los dos cuestan $1,600 netos por evento.
+El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y lleva dinosaurios y palmeras en colores de selva; va en exterior, no bajo techo. El [inflable Gusanitos](/inflables/gusanitos/) mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años y tiene túnel verde de entrada, zona de brinco bajo arcos y resbaladilla doble con dos gusanos; puede ir en interior, así que es la opción si la fiesta es en un salón o área techada con altura suficiente, que se confirma al cotizar. Los dos cuestan $1,600 netos por evento.
 
 ### Corriente
 

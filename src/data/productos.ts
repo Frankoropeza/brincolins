@@ -124,7 +124,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       { question: "¿Pueden subir adultos al Barco Pirata?", answer: "Sí. Es uno de los tres modelos del catálogo que admiten adultos, junto con el Extremo y el Castillo Blanco. Lo recomendable es hacer turnos separados de niños y adultos para que nadie brinque junto a alguien mucho más pesado, siempre con una persona adulta supervisando desde afuera." },
       { question: "¿Cómo funciona el tobogán del Barco Pirata?", answer: "Los niños suben por el interior del barco y bajan deslizándose por el tobogán integrado. Para que funcione seguro, pide que bajen sentados, de uno en uno y que nadie se quede parado al pie del tobogán. Un adulto en la salida basta para mantener el orden." },
       { question: "¿Se puede instalar el Barco Pirata sobre cemento o adoquín?", answer: "Sí. En pasto lo anclamos con estacas y en cemento, adoquín o loseta usamos sacos de arena. La superficie debe ser plana y sin vidrios ni objetos punzantes; si tu patio tiene desnivel, mándanos una foto antes de apartar." },
-      { question: "¿El Barco Pirata cabe en un salón de fiestas?", answer: "Casi nunca. Mide 3.80 m de alto y pide 5.2 m de altura libre, así que está pensado para exterior: jardín, patio amplio, quinta o explanada. Si tu evento es bajo techo, los modelos indicados son el Castillo Baby y el Gusanitos." },
+      { question: "¿El Barco Pirata cabe en un salón de fiestas?", answer: "Casi nunca. Mide 3.80 m de alto y pide 5.2 m de altura libre, así que está pensado para exterior: jardín, patio amplio, quinta o explanada. Si tu evento es bajo techo, los modelos indicados son el Castillo Baby y el Gusanitos; en el Gusanitos la instalación se confirma al cotizar según la altura libre del lugar." },
       { question: "¿Sirve el Barco Pirata para una kermés o evento escolar?", answer: "Sí. El tobogán genera un flujo continuo de niños y el rango de 3 a 12 años cubre preescolar y primaria. Conviene armar turnos por grupo y dejar a un adulto en la salida del tobogán. Si la escuela necesita factura, se agrega el 16% de IVA." },
       { question: "¿Dónde pongo la decoración pirata alrededor del barco?", answer: "La mesa de dulces, la zona de fotos y los globos van a un costado del barco, nunca frente a la salida del tobogán. No amarres decoración al inflable con grapas, alambre o cinta: cualquier objeto punzante puede dañar la lona." },
     ],
@@ -159,7 +159,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     cards: [
       { slug: "extremo", name: "Extremo", description: "Circuito de 8m con obstáculos y tobogán doble.", price: "$2,500", size: "8×4.5×3.50m", ages: "3-12 años", category: "Extremo", categoryColor: "extremo", image: "/img/inflables/extremo.avif" },
       { slug: "castillo-blanco", name: "Castillo Blanco", description: "Elegante para bodas, bautizos y XV años.", price: "$2,600", size: "5×7×4m", ages: "3-12 años", category: "Bodas", categoryColor: "bodas", image: "/img/inflables/castillo-blanco.avif" },
-      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dragones de 3m y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
+      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con princesas de 3m y resbaladilla.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
     ],
   },
@@ -249,7 +249,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       { slug: "barco-pirata", name: "Barco Pirata", description: "Aventura pirata con resbaladilla de altura.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Aventura", categoryColor: "pirata", image: "/img/inflables/barco-pirata.avif" },
       { slug: "extremo", name: "Extremo", description: "Circuito de 8m con obstáculos y tobogán doble.", price: "$2,500", size: "8×4.5×3.50m", ages: "3-12 años", category: "Extremo", categoryColor: "extremo", image: "/img/inflables/extremo.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con princesas de 3m y resbaladilla.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
-      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dragones de 3m y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
+      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
     ],
   },
   "castillo-princesas": {
@@ -334,7 +334,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       ],
     },
     cards: [
-      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más rentado en CDMX con dragones de 3m y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
+      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más rentado en CDMX con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
       { slug: "mini-jungla", name: "Jungla", description: "Inflable temático con animales y palmeras tropicales.", price: "$1,600", size: "5×3×2.50m", ages: "3-8 años", category: "Aventura", categoryColor: "jungla", image: "/img/inflables/mini-jungla.avif" },
       { slug: "mini-castillo", name: "Castillo Baby", description: "Compacto para bebés. Perfecto para interiores y espacios reducidos.", price: "$1,400", size: "2.5×2×2m", ages: "1-3 años", category: "Chico", categoryColor: "castillo", image: "/img/inflables/mini-castillo.avif" },
       { slug: "gusanitos", name: "Gusanitos", description: "Inflable tropical con gusanitos y colores vibrantes.", price: "$1,600", size: "5×3×2.80m", ages: "2-8 años", category: "Tropical", categoryColor: "jungla", image: "/img/inflables/gusanitos.avif" },
@@ -346,7 +346,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     badge: "Inflable más rentado en CDMX",
     cta: "Cotizar Dragones Rojos",
     galeria: {
-      copy1: "Estas son fotografías reales del inflable Dragones Rojos tomadas en fiestas infantiles, eventos corporativos y celebraciones familiares en CDMX y Estado de México. El diseño en rojo y dorado con los dos dragones de 3 metros es el imán visual de cualquier evento.",
+      copy1: "Estas son fotografías reales del inflable Dragones Rojos tomadas en fiestas infantiles, eventos corporativos y celebraciones familiares en CDMX y Estado de México. El diseño en rojo y dorado con los dos dragones es el imán visual de cualquier evento.",
       copy2: "Cada imagen muestra el inflable instalado en diferentes escenarios: jardines, terrazas, salones y patios. Nuestro equipo se encarga de la instalación completa para que el inflable luzca perfecto sin importar el espacio disponible.",
     },
     precios: {
@@ -520,13 +520,13 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     cards: [
       { slug: "barco-pirata", name: "Barco Pirata", description: "Aventura pirata con resbaladilla de altura.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Aventura", categoryColor: "pirata", image: "/img/inflables/barco-pirata.avif" },
       { slug: "castillo-blanco", name: "Castillo Blanco", description: "Elegante para bodas, bautizos y XV años.", price: "$2,600", size: "5×7×4m", ages: "3-12 años", category: "Bodas", categoryColor: "bodas", image: "/img/inflables/castillo-blanco.avif" },
-      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dragones de 3m y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
+      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con princesas de 3m y resbaladilla.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
     ],
   },
   "gusanitos": {
     title: "Renta de inflable Gusanitos con túnel y resbaladilla $1,600",
-    description: "Inflable Gusanitos con túnel y resbaladilla doble para niños de 2 a 8 años, apto bajo techo: $1,600 MXN por 4 a 6 horas con instalación y recolección. Cotiza hoy.",
+    description: "Inflable Gusanitos con túnel y resbaladilla doble para niños de 2 a 8 años, bajo techo según altura libre: $1,600 MXN por 4 a 6 horas con instalación y recolección. Cotiza hoy.",
     badge: "El más colorido y tropical",
     cta: "Cotizar Gusanitos",
     galeria: {
@@ -573,24 +573,24 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     faqItems: [
       { question: "¿En qué se diferencia el Gusanitos de un brincolín normal?", answer: "El Gusanitos no es una sola cama de salto: los niños entran por un túnel verde, brincan bajo los arcos y bajan por una resbaladilla doble con dos gusanos. Como el juego avanza por partes, se reparten en lugar de amontonarse en un punto. Por eso funciona bien con edades mezcladas." },
       { question: "¿El Gusanitos sirve para niños tímidos o que nunca han subido a un inflable?", answer: "Sí, suele ser la mejor entrada. El túnel de entrada es corto y la resbaladilla es de poca altura, así que el niño avanza a su ritmo y no tiene que brincar junto a otros más grandes. Un adulto puede acompañarlo desde afuera y esperarlo al pie de la resbaladilla." },
-      { question: "¿Se puede instalar el Gusanitos bajo techo?", answer: "Sí, es uno de los dos modelos del catálogo aptos para interiores, junto con el Castillo Baby. En interiores se confirma según la altura del lugar al cotizar, y necesita una toma de 110 V a menos de 20 m. Funciona en salones, terrazas techadas y patios cubiertos, útil en temporada de lluvias." },
+      { question: "¿Se puede instalar el Gusanitos bajo techo?", answer: "Puede ir bajo techo, igual que el Castillo Baby, pero mide 2.80 m de alto: la instalación en interior se confirma al cotizar según la altura libre del lugar, y necesita una toma de 110 V a menos de 20 m. Si la altura alcanza, funciona en salones, terrazas techadas y patios cubiertos, útil en temporada de lluvias." },
       { question: "¿Con qué temáticas combina el Gusanitos?", answer: "Con fiestas de bichitos e insectos, jardín encantado, colores o arcoíris y temáticas tropicales. Su paleta verde, morado, amarillo y azul también queda bien en posadas infantiles y fiestas sin temática donde quieres mucho color." },
       { question: "¿Sirve el Gusanitos para kermeses o guarderías?", answer: "Sí. Como es un recorrido con entrada por el túnel y salida por la resbaladilla, permite que los niños pasen en fila de forma ordenada y sin competir por el mismo espacio. Para eventos escolares conviene un adulto en la entrada y otro al pie de la resbaladilla. Con factura se agrega el 16% de IVA." },
     ],
     detalle: {
       h1: { antes: "Renta de inflable", despues: "Gusanitos con túnel y resbaladilla" },
-      resumen: "El Gusanitos es un inflable con túnel de entrada, zona de brinco y resbaladilla doble con dos gusanos, para niños de 2 a 8 años, que también puede instalarse bajo techo. La renta cuesta $1,600 MXN por 4 a 6 horas e incluye instalación, motor, sanitización y recolección. Apartas tu fecha con 50% de anticipo.",
+      resumen: "El Gusanitos es un inflable con túnel de entrada, zona de brinco y resbaladilla doble con dos gusanos, para niños de 2 a 8 años, que también puede instalarse bajo techo si la altura libre del lugar lo permite. La renta cuesta $1,600 MXN por 4 a 6 horas e incluye instalación, motor, sanitización y recolección. Apartas tu fecha con 50% de anticipo.",
       paraQuien: "Es para fiestas con niños de 2 a 8 años y edades mezcladas, donde un brincolín tradicional haría que los grandes acaparen el espacio. Funciona muy bien con niños tímidos o que suben por primera vez a un inflable, en posadas, guarderías, kermeses y fiestas de bichitos o de colores. Por ser apto para interiores, es una de las opciones para temporada de lluvias.",
-      espacio: "Mide 5 m de largo, 3 m de ancho y 2.80 m de alto; la altura libre en interiores se confirma según el lugar al cotizar. Es uno de los dos modelos aptos para interiores, así que funciona en jardín, patio, terraza techada o salón con techo suficiente. Por su forma alargada se acomoda bien en patios estrechos; deja libres el frente del túnel de entrada y el pie de la resbaladilla.",
+      espacio: "Mide 5 m de largo, 3 m de ancho y 2.80 m de alto; la instalación en interiores se confirma al cotizar según la altura libre del lugar. Funciona en jardín y patio, y en terraza techada o salón con techo suficiente. Por su forma alargada se acomoda bien en patios estrechos; deja libres el frente del túnel de entrada y el pie de la resbaladilla.",
       instalacion: "El montaje toma unos 20 minutos. Extendemos el inflable, lo anclamos con estacas en pasto o sacos de arena en piso firme y lo inflamos con el motor conectado a una toma de 110 V a menos de 20 m. Bajo techo revisamos antes que no haya lámparas ni ventiladores encima. Al terminar lo desinflamos y lo recogemos.",
       incluye: "Inflable Gusanitos sanitizado, motor inflador con extensión eléctrica, anclaje, instalación y recolección. El traslado depende de tu zona y te lo confirmamos al cotizar. Con factura se agrega el 16% de IVA.",
       ideas: [
         { titulo: "Fiesta de bichitos", texto: "Antenas, lupas y una búsqueda de insectos de juguete escondidos alrededor del inflable." },
         { titulo: "Arcoíris y colores", texto: "Globos en los mismos tonos del inflable y un recuerdo de un color por niño." },
-        { titulo: "Posada infantil", texto: "El Gusanitos bajo techo mantiene ocupados a los niños mientras los adultos rompen la piñata." },
+        { titulo: "Posada infantil", texto: "El Gusanitos, bajo techo si la altura libre lo permite, mantiene ocupados a los niños mientras los adultos rompen la piñata." },
         { titulo: "Fiesta de lluvia o bajo techo", texto: "En terraza techada o salón con altura suficiente, sin depender del clima." },
       ],
-      comparacion: { slug: "mini-castillo", nombre: "Castillo Baby", texto: "Son los dos modelos aptos para interiores. El Castillo Baby ($1,400) es más pequeño (2.5 × 2 m) y está pensado para bebés de 1 a 3 años. El Gusanitos ($1,600) mide 5 m de largo, suma túnel y resbaladilla doble y cubre de 2 a 8 años, así que conviene cuando hay niños más grandes o muchos invitados bajo techo." },
+      comparacion: { slug: "mini-castillo", nombre: "Castillo Baby", texto: "Son los dos modelos que pueden ir en interiores (en el Gusanitos, según la altura libre del lugar). El Castillo Baby ($1,400) es más pequeño (2.5 × 2 m) y está pensado para bebés de 1 a 3 años. El Gusanitos ($1,600) mide 5 m de largo, suma túnel y resbaladilla doble y cubre de 2 a 8 años, así que conviene cuando hay niños más grandes o muchos invitados bajo techo." },
       zonas: [
         { slug: "iztacalco", anchor: "Gusanitos en Iztacalco", nota: "Patios y terrazas techadas; confirma la altura libre al cotizar." },
         { slug: "venustiano-carranza", anchor: "renta de inflable en Venustiano Carranza", nota: "Patios estrechos donde su forma alargada se acomoda bien." },
@@ -608,7 +608,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     cards: [
       { slug: "mini-jungla", name: "Jungla", description: "Inflable temático con animales y palmeras tropicales.", price: "$1,600", size: "5×3×2.50m", ages: "3-8 años", category: "Aventura", categoryColor: "jungla", image: "/img/inflables/mini-jungla.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con torres decorativas y resbaladilla incluida.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
-      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más rentado en CDMX con dragones de 3m y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
+      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más rentado en CDMX con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
       { slug: "mini-castillo", name: "Castillo Baby", description: "Compacto para bebés. Perfecto para interiores y espacios reducidos.", price: "$1,400", size: "2.5×2×2m", ages: "1-3 años", category: "Chico", categoryColor: "castillo", image: "/img/inflables/mini-castillo.avif" },
     ],
   },
@@ -679,7 +679,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
         { titulo: "Presentación de 3 años", texto: "Juegos tranquilos después de la ceremonia, con los primos más pequeños." },
         { titulo: "Guardería o estancia infantil", texto: "Turnos cortos por sala durante un festejo o el día del niño." },
       ],
-      comparacion: { slug: "gusanitos", nombre: "Gusanitos", texto: "Son los dos modelos aptos para interiores. El Castillo Baby ($1,400) es el más pequeño y se pensó para bebés de 1 a 3 años. El Gusanitos ($1,600) mide 5 m, tiene túnel y resbaladilla doble y cubre de 2 a 8 años, así que conviene cuando en la fiesta también hay niños más grandes." },
+      comparacion: { slug: "gusanitos", nombre: "Gusanitos", texto: "Son los dos modelos que pueden ir en interiores (en el Gusanitos, según la altura libre del lugar). El Castillo Baby ($1,400) es el más pequeño y se pensó para bebés de 1 a 3 años. El Gusanitos ($1,600) mide 5 m, tiene túnel y resbaladilla doble y cubre de 2 a 8 años, así que conviene cuando en la fiesta también hay niños más grandes." },
       zonas: [
         { slug: "cuauhtemoc", anchor: "Castillo Baby en Cuauhtémoc", nota: "Departamentos y salones en Roma, Doctores y Santa María la Ribera." },
         { slug: "benito-juarez", anchor: "inflable para departamento en Benito Juárez", nota: "Salas amplias y terrazas techadas." },
@@ -695,7 +695,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     },
     cards: [
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con princesas de 3m y resbaladilla.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
-      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dragones de 3m y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
+      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
       { slug: "gusanitos", name: "Gusanitos", description: "Tropical con gusanitos y colores vibrantes.", price: "$1,600", size: "5×3×2.80m", ages: "2-8 años", category: "Tropical", categoryColor: "jungla", image: "/img/inflables/gusanitos.avif" },
       { slug: "mini-jungla", name: "Jungla", description: "Temático con animales y palmeras tropicales.", price: "$1,600", size: "5×3×2.50m", ages: "3-8 años", category: "Aventura", categoryColor: "jungla", image: "/img/inflables/mini-jungla.avif" },
     ],
@@ -784,7 +784,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     cards: [
       { slug: "gusanitos", name: "Gusanitos", description: "Inflable tropical con gusanitos y colores vibrantes.", price: "$1,600", size: "5×3×2.80m", ages: "2-8 años", category: "Tropical", categoryColor: "jungla", image: "/img/inflables/gusanitos.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con torres decorativas y resbaladilla incluida.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
-      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más rentado en CDMX con dragones de 3m y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
+      { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más rentado en CDMX con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
       { slug: "barco-pirata", name: "Barco Pirata", description: "Barco pirata de gran escala con velas y tobogán gigante.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Grande", categoryColor: "pirata", image: "/img/inflables/barco-pirata.avif" },
     ],
   },

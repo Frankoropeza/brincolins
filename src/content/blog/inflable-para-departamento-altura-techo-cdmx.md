@@ -110,7 +110,7 @@ Mide 2.5 × 2 × 2 m, recibe niños de 1 a 3 años y está pensado para interior
 
 ### Gusanitos: túnel, brinco y resbaladilla para edades mezcladas
 
-El [modelo Gusanitos, apto para interiores](/inflables/gusanitos/) mide 5 × 3 × 2.80 m y recibe niños de 2 a 8 años. Los niños entran por un túnel verde, brincan bajo arcos de colores y bajan por una resbaladilla doble con dos gusanos. Mide el doble de largo que el Castillo Baby, así que necesita un salón amplio; la altura libre se confirma según el lugar al cotizar.
+El [modelo Gusanitos para interiores con altura suficiente](/inflables/gusanitos/) mide 5 × 3 × 2.80 m y recibe niños de 2 a 8 años. Los niños entran por un túnel verde, brincan bajo arcos de colores y bajan por una resbaladilla doble con dos gusanos. Mide el doble de largo que el Castillo Baby, así que necesita un salón amplio; la altura libre se confirma según el lugar al cotizar.
 
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")

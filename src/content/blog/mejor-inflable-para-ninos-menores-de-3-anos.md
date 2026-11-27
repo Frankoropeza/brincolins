@@ -30,9 +30,9 @@ faqs:
   - question: "¿Se pueden rentar dos inflables para la misma fiesta?"
     answer: "Sí. Es lo indicado cuando tu lista mezcla bebés de 1 a 3 años con niños mayores. Cada inflable va separado del otro, con su propia toma de corriente cerca y una persona adulta supervisando su entrada todo el evento."
   - question: "¿El Gusanitos sirve para una fiesta bajo techo?"
-    answer: "Sí. El Gusanitos mide 5 × 3 × 2.80 m, es apto para interiores y la altura del lugar se confirma al cotizar. Los niños entran por un túnel, brincan bajo arcos y bajan por una resbaladilla doble; recibe niños de 2 a 8 años y, por su largo, necesita un salón amplio."
+    answer: "Puede, si la altura libre del lugar lo permite. El Gusanitos mide 5 × 3 × 2.80 m y la instalación bajo techo se confirma al cotizar. Los niños entran por un túnel, brincan bajo arcos y bajan por una resbaladilla doble; recibe niños de 2 a 8 años y, por su largo, necesita un salón amplio."
   - question: "¿Qué brincolín conviene para un niño de 3 años?"
-    answer: "Depende de con quién brinque. Si sus invitados tienen de 1 a 3 años, el Castillo Baby sigue funcionando; si la mayoría ya pasó los 3, conviene el Gusanitos bajo techo o el Castillo de Princesas en exterior, con turnos por edad."
+    answer: "Depende de con quién brinque. Si sus invitados tienen de 1 a 3 años, el Castillo Baby sigue funcionando; si la mayoría ya pasó los 3, conviene el Gusanitos bajo techo (si la altura libre lo permite) o el Castillo de Princesas en exterior, con turnos por edad."
 ---
 
 El mejor inflable para niños de 1 a 3 años es el [Castillo Baby, el único que empieza al año](/inflables/mini-castillo/): mide 2.5 × 2 × 2 m, es apto para interiores con 3.2 m de altura libre y cuesta $1,400 netos por evento. Si tu hijo ya tiene 2 o 3, también entran el Gusanitos ($1,600, de 2 a 8 años) y el Castillo de Princesas ($1,800, de 2 a 10, solo exterior).
@@ -57,7 +57,7 @@ El Castillo Baby está pensado sólo para los más pequeños. El Gusanitos y el 
 
 ## ¿En qué se diferencian Castillo Baby, Gusanitos y Castillo de Princesas?
 
-En casi todo, salvo en que los tres aceptan niños de 2 años. El Castillo Baby es el más chico y el único que empieza al año; el Gusanitos es un recorrido corto con resbaladilla doble que también va bajo techo; el Castillo de Princesas es el más vistoso y va sólo en exterior. Esta tabla compara los datos de cada ficha, para que veas de un golpe cuál cabe en tu caso:
+En casi todo, salvo en que los tres aceptan niños de 2 años. El Castillo Baby es el más chico y el único que empieza al año; el Gusanitos es un recorrido corto con resbaladilla doble que también puede ir bajo techo si la altura libre lo permite; el Castillo de Princesas es el más vistoso y va sólo en exterior. Esta tabla compara los datos de cada ficha, para que veas de un golpe cuál cabe en tu caso:
 
 | Dato | Castillo Baby | Gusanitos | Castillo de Princesas |
 |---|---|---|---|
@@ -136,7 +136,7 @@ En la práctica: si tu hijo cumple 3 y la mayoría de sus invitados son compañe
 Una regla corta para decidir:
 
 - **La mayoría tiene de 1 a 3 años:** Castillo Baby, en interior o exterior.
-- **La mayoría tiene 3 años o más:** Gusanitos bajo techo, Castillo de Princesas en exterior.
+- **La mayoría tiene 3 años o más:** Gusanitos bajo techo (según altura libre, se confirma al cotizar), Castillo de Princesas en exterior.
 - **Hay de los dos grupos en cantidad parecida:** dos inflables, uno para cada grupo.
 
 No elijas pensando en la fiesta del año siguiente. Cada fiesta se resuelve con la edad de quienes van a brincar ese día.
@@ -156,7 +156,7 @@ Con dos inflables, uno por grupo. Si tu festejado tiene 2 años pero vienen herm
 | Combinación | Para quién | Dónde | Precio neto |
 |---|---|---|---|
 | Castillo Baby solo | Sólo niños de 1 a 3 años | Interior o exterior | $1,400 |
-| Castillo Baby + Gusanitos | Bebés y niños de 2 a 8 años | Interior o exterior | $1,400 + $1,600 |
+| Castillo Baby + Gusanitos | Bebés y niños de 2 a 8 años | Exterior; interior según altura libre | $1,400 + $1,600 |
 | Castillo Baby + Castillo de Princesas | Bebés y niños de 2 a 10 años | El de Princesas, sólo exterior | $1,400 + $1,800 |
 | Paquete fiesta bebés | Fiesta chica de bebés, con mesa y pintacaritas | Interior o exterior | $2,100 |
 

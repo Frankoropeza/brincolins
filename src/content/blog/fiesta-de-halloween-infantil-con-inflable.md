@@ -183,7 +183,7 @@ No existe un inflable "de Halloween" en el catálogo, y no hace falta: la temát
 | Muchos bebés y niños de 1 a 3 años | Castillo Baby | Compacto, 2.5 × 2 m, apto para interiores | $1,400 |
 | Grupo grande de primaria, jardín amplio | Extremo | Circuito de 8 m con doble carril para relevos | $2,500 |
 
-El [inflable Dragones Rojos](/inflables/dragones-rojos/) es el que más se presta a una tarde de monstruos amables: los dos dragones encajan con disfraces de criaturas y caballeros. Si la fiesta será en salón o terraza techada, el [inflable Gusanitos para interiores](/inflables/gusanitos/) evita depender del clima. Para ver más opciones con diseño llamativo, revisa la [categoría de inflables temáticos](/inflables/tematicos/).
+El [inflable Dragones Rojos](/inflables/dragones-rojos/) es el que más se presta a una tarde de monstruos amables: los dos dragones encajan con disfraces de criaturas y caballeros. Si la fiesta será en salón o terraza techada, el [inflable Gusanitos para interiores](/inflables/gusanitos/) evita depender del clima, si la altura libre del lugar lo permite (se confirma al cotizar). Para ver más opciones con diseño llamativo, revisa la [categoría de inflables temáticos](/inflables/tematicos/).
 
 ![Inflable Dragones Rojos instalado en el jardín de una casa en CDMX](/img/inflables/dragones-rojos/dragones-rojos-jardin-casa.avif "Dragones Rojos en el jardín de una casa")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")

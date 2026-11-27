@@ -42,7 +42,7 @@ En un family day de empresa, el área infantil se cubre con dos inflables: el Ex
 **Puntos clave**
 
 - Para cotizar, lo que importa es la lista de edades de los niños, no el total de invitados.
-- Si el venue es techado, el Extremo no entra: Gusanitos y Castillo Baby admiten interiores.
+- Si el venue es techado, el Extremo no entra: Gusanitos y Castillo Baby pueden ir en interior; en Gusanitos se confirma al cotizar según la altura libre del lugar.
 - Los inflables se cierran durante la comida y los turnos se separan por edad.
 - Cada inflable necesita un supervisor con nombre y turno, y una toma de 110 V a menos de 20 m.
 - Los colaboradores no brincan: participan como jueces, cronometristas o porra desde fuera.
@@ -98,7 +98,7 @@ Los más chicos no deben entrar a un circuito donde corren niños de 10. Para el
 
 ### Venue techado o evento grande
 
-Si el venue es bajo techo, el Extremo queda fuera. El [inflable Gusanitos](/inflables/gusanitos/), con túnel de entrada y resbaladilla doble, admite interiores, es para niños de 2 a 8 años y aguanta grupos de edades mezcladas. En eventos grandes al aire libre, el [Barco Pirata como segunda atracción](/inflables/barco-pirata/) reparte a los de 3 a 12 años entre dos inflables. Todos los modelos de recorrido están en la sección de [inflables con obstáculos para eventos](/inflables/con-obstaculos/).
+Si el venue es bajo techo, el Extremo queda fuera. El [inflable Gusanitos](/inflables/gusanitos/), con túnel de entrada y resbaladilla doble, puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar), es para niños de 2 a 8 años y aguanta grupos de edades mezcladas. En eventos grandes al aire libre, el [Barco Pirata como segunda atracción](/inflables/barco-pirata/) reparte a los de 3 a 12 años entre dos inflables. Todos los modelos de recorrido están en la sección de [inflables con obstáculos para eventos](/inflables/con-obstaculos/).
 
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")

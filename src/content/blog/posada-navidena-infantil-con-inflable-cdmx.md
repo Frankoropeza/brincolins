@@ -92,9 +92,9 @@ Si tu posada es en el oriente de la ciudad, te conviene revisar la [renta de inf
 
 ## ¿Qué inflable conviene para una posada con frío?
 
-Con frío o bajo techo te conviene el Gusanitos, porque es apto para interiores y cubre de 2 a 8 años; al aire libre, con niños de 3 a 8, también funcionan Dragones Rojos o Jungla. Lo que decide es si tienes techo con altura suficiente, que se confirma al cotizar, y qué edades vienen.
+Con frío o bajo techo te conviene el Gusanitos, porque puede ir en interior y cubre de 2 a 8 años; al aire libre, con niños de 3 a 8, también funcionan Dragones Rojos o Jungla. Lo que decide es si tienes techo con altura suficiente, que se confirma al cotizar, y qué edades vienen.
 
-Esta tabla compara los modelos que más sentido tienen en una posada. La conclusión práctica: si la posada va bajo techo, solo el Gusanitos y el Castillo Baby entran.
+Esta tabla compara los modelos que más sentido tienen en una posada. La conclusión práctica: si la posada va bajo techo, solo el Gusanitos y el Castillo Baby pueden entrar, según la altura libre del lugar.
 
 | Modelo | Medidas | Altura libre | ¿Interiores? | Edades | Precio neto |
 |---|---|---|---|---|---|
@@ -114,7 +114,7 @@ Además funciona con grupos de edades mezcladas, justo lo que reúne tu posada f
 
 ### Dragones Rojos si la posada es al aire libre
 
-En jardín o calle cerrada, con niños de 3 a 8 años, tienes a los [Dragones Rojos, el más rentado](/inflables/dragones-rojos/), a $1,600. Lleva dos dragones decorativos de unos 3 m, resbaladilla integrada y mallas de seguridad laterales. Es solo para exterior y pide 4.5 m libres. Revisa ramas, cables y lonas de puestos antes de apartar. Mira hacia arriba. Te ahorras sorpresas.
+En jardín o calle cerrada, con niños de 3 a 8 años, tienes a los [Dragones Rojos, el más rentado](/inflables/dragones-rojos/), a $1,600. Lleva dos dragones decorativos, resbaladilla integrada y mallas de seguridad laterales. Es solo para exterior y pide 4.5 m libres. Revisa ramas, cables y lonas de puestos antes de apartar. Mira hacia arriba. Te ahorras sorpresas.
 
 ![Inflable Dragones Rojos instalado en el jardín de una casa en CDMX](/img/inflables/dragones-rojos/dragones-rojos-jardin-casa.avif "Dragones Rojos en el jardín de una casa")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")

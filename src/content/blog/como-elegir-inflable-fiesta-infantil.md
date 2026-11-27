@@ -66,7 +66,7 @@ Antes de elegir el inflable más bonito del catálogo, **mide el espacio donde l
 
 Si ya tienes las medidas y las edades de los invitados, puedes comparar los ocho modelos en el [catálogo de inflables para fiestas](/inflables/) o en la [tabla de medidas de inflables](/blog/medidas-de-inflables-para-fiestas-tabla/). Aquí te explicamos cómo llegar a esa decisión.
 
-Una regla de oro: necesitas espacio libre alrededor del inflable en todos los costados. La medida del área se confirma al cotizar. Considera también la altura del modelo y la altura libre que pide: solo el Castillo Baby y el Gusanitos van bajo techo, y el resto requiere exterior. Los detalles están en la selección de [inflables pequeños para fiestas en interiores](/inflables/para-interiores/).
+Una regla de oro: necesitas espacio libre alrededor del inflable en todos los costados. La medida del área se confirma al cotizar. Considera también la altura del modelo y la altura libre que pide: solo el Castillo Baby y el Gusanitos pueden ir bajo techo (en el Gusanitos se confirma al cotizar según la altura libre del lugar), y el resto requiere exterior. Los detalles están en la selección de [inflables pequeños para fiestas en interiores](/inflables/para-interiores/).
 
 > **Tip:** mide largo, ancho y altura del espacio y compáralos con las dimensiones del inflable que te interesa. Deja siempre 1 m extra de cada lado.
 

@@ -18,7 +18,7 @@ La casa típica de Neza tiene patio de cemento, muchas veces con una parte techa
 1. **El área descubierta.** Si el inflable va al aire libre, mide sólo la parte del patio sin techo.
 2. **La altura bajo el techo.** Si va bajo lámina o losa, necesitas 3.2 m libres para el Castillo Baby; para el Gusanitos se confirma según la altura del lugar al cotizar. Los demás modelos piden 4.2 m o más y no caben bajo techo.
 
-Para fiestas de niños de 1 a 3 años, el [Castillo Baby](/inflables/mini-castillo/) es el más fácil de acomodar: mide 2.5 × 2 m. Para niños de 2 a 8 años en un espacio techado, el [Gusanitos](/inflables/gusanitos/) mide 5 × 3 m, tiene túnel de entrada, zona de brinco y resbaladilla doble, y es apto para interiores.
+Para fiestas de niños de 1 a 3 años, el [Castillo Baby](/inflables/mini-castillo/) es el más fácil de acomodar: mide 2.5 × 2 m. Para niños de 2 a 8 años en un espacio techado, el [Gusanitos](/inflables/gusanitos/) mide 5 × 3 m, tiene túnel de entrada, zona de brinco y resbaladilla doble, y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar).
 
 ### Azoteas
 

@@ -6,7 +6,7 @@
  * ocho modelos reciban enlaces desde el blog. Foto: una escena del modelo,
  * también fija por artículo, para no repetir siempre la misma.
  */
-import { PRICE_NOTE } from "@/data/inflables";
+import { PRICE_NOTE, interiorTexto } from "@/data/inflables";
 import { anchorInflable } from "@/data/anchors";
 import { ESCENAS_INFLABLES, modelosRecomendados, hashPost } from "@/data/escenasInflables";
 
@@ -38,7 +38,7 @@ const tarjetas = elegidos.map((i) => {
         </a>
         <div class="infd__info">
           <h3 class="infd__nombre">{i.name}</h3>
-          <p class="infd__datos">{i.size} · {i.ages} · {i.indoor ? "cabe en interiores" : "para exterior"}</p>
+          <p class="infd__datos">{i.size} · {i.ages} · {interiorTexto(i, "frase")}</p>
           <p class="infd__precio"><strong>{i.price}</strong> por evento <span>{PRICE_NOTE}</span></p>
           <a href={`/inflables/${i.slug}/`} class="btn btn-outline btn-sm infd__link">{anchor.full}</a>
         </div>

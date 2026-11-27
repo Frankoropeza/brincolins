@@ -68,7 +68,7 @@ En una fiesta safari el inflable es juego y también decoración: marca el tono 
 El **Jungla** es la opción principal. Su diseño incorpora animales de la selva, colores tropicales y vegetación que se suman a la decoración, y los niños sienten que brincan en medio de la jungla.
 
 - **Jungla ($1,600):** el modelo más pedido para fiestas safari, para niños de 3 a 8 años.
-- **[Gusanitos](/inflables/gusanitos/) ($1,600):** mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años, su paleta combina con el safari y funciona bajo techo si el espacio es viable.
+- **[Gusanitos](/inflables/gusanitos/) ($1,600):** mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años, su paleta combina con el safari y puede ir bajo techo si la altura libre del lugar lo permite (se confirma al cotizar).
 - **[Castillo Baby](/inflables/mini-castillo/) ($1,400):** si en la lista hay bebés de 1 a 3 años, es el modelo pensado para ellos.
 - **[Barco Pirata](/inflables/barco-pirata/) ($2,300):** si quieres darle un giro de expedición y descubrimiento con niños de hasta 12 años.
 

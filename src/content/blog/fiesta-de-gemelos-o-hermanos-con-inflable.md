@@ -146,7 +146,7 @@ El mayor puede acompañar al pequeño desde fuera del Castillo Baby, animándolo
 
 ## ¿Extremo, Gusanitos o Barco Pirata cuando los dos caben en el rango?
 
-Depende del tipo de fiesta: el Extremo gana si tus festejados son competitivos y tienen de 6 años en adelante; Gusanitos, si hay hermanos de 2 años o la fiesta es bajo techo; el Barco Pirata, si manda la temática. La tabla compara los modelos que mejor encajan en un festejo doble.
+Depende del tipo de fiesta: el Extremo gana si tus festejados son competitivos y tienen de 6 años en adelante; Gusanitos, si hay hermanos de 2 años o la fiesta es bajo techo con altura libre suficiente; el Barco Pirata, si manda la temática. La tabla compara los modelos que mejor encajan en un festejo doble.
 
 | Modelo | Medidas (largo × ancho × alto) | Edades | ¿Interiores? | Precio neto | A favor en una fiesta de hermanos |
 |---|---|---|---|---|---|
@@ -156,7 +156,7 @@ Depende del tipo de fiesta: el Extremo gana si tus festejados son competitivos y
 | Castillo de Princesas | 5 × 3.30 × 3 m | 2 a 10 años | No, sólo exterior | $1,800 | Torres decorativas y resbaladilla |
 | Castillo Baby | 2.5 × 2 × 2 m | 1 a 3 años | Sí | $1,400 | Espacio propio para el festejado más pequeño |
 
-La conclusión: si tus hijos van a competir, el doble carril no tiene sustituto. ¿Prefieren brincar y deslizarse que competir? El [inflable Gusanitos](/inflables/gusanitos/) funciona mejor con hermanos pequeños o en interiores. Más opciones de recorrido las tienes en los [inflables con obstáculos del catálogo](/inflables/con-obstaculos/).
+La conclusión: si tus hijos van a competir, el doble carril no tiene sustituto. ¿Prefieren brincar y deslizarse que competir? El [inflable Gusanitos](/inflables/gusanitos/) funciona mejor con hermanos pequeños o en interiores con altura libre suficiente, que se confirma al cotizar. Más opciones de recorrido las tienes en los [inflables con obstáculos del catálogo](/inflables/con-obstaculos/).
 
 ![Túneles naranja, tobogán y arcos morados del Extremo verde, azul y amarillo sobre pasto de un jardín](/img/inflables/extremo.avif)
 ![Inflable Extremo instalado en el patio de una escuela para la kermés](/img/inflables/extremo/extremo-kermes-escolar.avif "Extremo en una kermés escolar")

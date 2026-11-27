@@ -26,7 +26,7 @@ faqs:
   - question: "¿Se puede instalar un inflable sobre pasto sintético o adoquín?"
     answer: "Sí, siempre que la superficie esté plana y despejada, sin vidrio ni objetos punzantes. En adoquín el anclaje se hace con lastre o sacos; en pasto sintético depende de si el reglamento permite estacas. Avísalo al cotizar para que el equipo llegue con el material correcto."
   - question: "¿Puedo hacer la fiesta en el salón de usos múltiples con el Dragones Rojos?"
-    answer: "No, el Dragones Rojos es sólo para exterior y pide 4.5 m de altura libre. Para un salón techado funcionan el Gusanitos, que recibe niños de 2 a 8 años, o el Castillo Baby, para niños de 1 a 3 años. Las medidas del salón se revisan al cotizar."
+    answer: "No, el Dragones Rojos es sólo para exterior y pide 4.5 m de altura libre. Para un salón techado funcionan el Gusanitos, que recibe niños de 2 a 8 años y se confirma al cotizar según la altura libre, o el Castillo Baby, para niños de 1 a 3 años. Las medidas del salón se revisan al cotizar."
   - question: "¿Cuánto tarda la instalación del inflable en un área común?"
     answer: "La instalación del Dragones Rojos toma alrededor de 20 minutos desde que el equipo llega al área despejada. Si el recorrido desde el estacionamiento es largo o tiene escaleras, avísalo al cotizar para considerarlo en el horario de llegada."
   - question: "¿Qué hago si la administración cambia la fecha de la reserva?"
@@ -117,7 +117,7 @@ Te sirven el jardín con pasto, el pasto sintético y el adoquín o concreto pla
 | Estacionamiento | Depende | Que la administración lo cierre a los autos durante la fiesta |
 | Área con pendiente | Depende | El instalador decide en sitio si se puede nivelar |
 
-Si el único espacio disponible es techado, el [Gusanitos, con resbaladilla doble y apto para interiores](/inflables/gusanitos/), recibe niños de 2 a 8 años. Para bebés en un salón pequeño está el [Castillo Baby de 2.5 × 2 m](/inflables/mini-castillo/). Así tienes plan B y no pierdes la fiesta por el clima ni por el reglamento.
+Si el único espacio disponible es techado, el [Gusanitos, con resbaladilla doble y para interiores](/inflables/gusanitos/), recibe niños de 2 a 8 años; la instalación bajo techo se confirma al cotizar según la altura libre del lugar. Para bebés en un salón pequeño está el [Castillo Baby de 2.5 × 2 m](/inflables/mini-castillo/). Así tienes plan B y no pierdes la fiesta por el clima ni por el reglamento.
 
 ![Inflable Gusanitos instalado en el área verde común de una privada](/img/inflables/gusanitos/gusanitos-privada-condominio.avif "Gusanitos en el área común de una privada")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")

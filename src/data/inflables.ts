@@ -20,9 +20,12 @@ export interface Inflable {
   spaceRequired: string;
   /** Altura libre necesaria: alto del inflable + 0.7 m. Determina si cabe bajo techo. */
   heightClearance: string;
-  /** true si la altura libre requerida permite instalarlo en interiores
-      (salón, terraza techada, departamento con techo estándar de 2.4-3 m). */
-  indoor:      boolean;
+  /** true si la altura libre requerida (publicada en heightClearance) permite
+      instalarlo en interiores (salón, terraza techada, departamento con techo
+      estándar de 2.4-3 m). "confirmar" cuando no hay altura libre publicada que
+      lo respalde: la instalación bajo techo se confirma al cotizar según la
+      altura libre del lugar. Mostrarlo siempre con interiorTexto(). */
+  indoor:      boolean | "confirmar";
   ages:        string;
   capacity:    string;
   installTime: string;
@@ -88,7 +91,7 @@ export const INFLABLES: Inflable[] = [
     capacity:    "Se confirma al cotizar",
     installTime: "20 minutos",
     image:       "/img/inflables/dragones-rojos.avif",
-    description: "El inflable Dragones Rojos es el más rentado en CDMX. Con dos impresionantes dragones de 3 metros de altura, resbaladilla integrada y mallas de seguridad laterales.",
+    description: "El inflable Dragones Rojos es el más rentado en CDMX. Con dos dragones rojos, resbaladilla integrada y mallas de seguridad laterales.",
     category:    "mediano",
     active:      true,
   },
@@ -146,7 +149,9 @@ export const INFLABLES: Inflable[] = [
     size:        "5×3×2.80m",
     spaceRequired:   "Se confirma al cotizar",
     heightClearance: "Se confirma al cotizar",
-    indoor:      true,
+    // Mide 2.80 m de alto (igual que Dragones Rojos) y no tiene altura libre
+    // publicada: el uso en interior no se afirma, se confirma al cotizar.
+    indoor:      "confirmar",
     ages:        "2 a 8 años",
     capacity:    "Se confirma al cotizar",
     installTime: "20 minutos",
@@ -268,6 +273,20 @@ export const BADGE: Record<string, { label: string; color: string }> = {
   "castillo-blanco":    { label: "Bodas y XV",   color: "bodas"     },
 };
 
+/** Texto único para el dato «apto para interiores» según el formato donde se pinta. */
+export function interiorTexto(
+  i: Pick<Inflable, "indoor">,
+  forma: "ficha" | "tabla" | "chip" | "frase",
+): string {
+  const t = {
+    ficha: { si: "Sí", confirmar: "Se confirma al cotizar según la altura libre del lugar", no: "No, solo exteriores" },
+    tabla: { si: "Sí", confirmar: "Según altura libre (se confirma al cotizar)", no: "No" },
+    chip:  { si: "Apto bajo techo", confirmar: "Bajo techo: según altura libre", no: "Para exterior" },
+    frase: { si: "cabe en interiores", confirmar: "interior según altura libre", no: "para exterior" },
+  }[forma];
+  return i.indoor === "confirmar" ? t.confirmar : i.indoor ? t.si : t.no;
+}
+
 /** Ficha de specs lista para renderizar, en el mismo orden en todas las páginas. */
 export function getSpecRows(i: Inflable) {
   return [
@@ -277,6 +296,6 @@ export function getSpecRows(i: Inflable) {
     { label: "Edades",           value: i.ages },
     { label: "Capacidad",        value: i.capacity },
     { label: "Instalación",      value: i.installTime },
-    { label: "Apto interiores",  value: i.indoor ? "Sí" : "No, solo exteriores" },
+    { label: "Apto interiores",  value: interiorTexto(i, "ficha") },
   ];
 }

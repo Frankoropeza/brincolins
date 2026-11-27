@@ -47,7 +47,7 @@ Una fiesta spa para niñas con inflable se organiza en bloques: recepción, turn
 - Tres zonas separadas: juego activo, spa creativo y alimentos, sin cruces entre ellas.
 - Un horario de tres horas alterna energía y calma; el esmalte va después del último brinco.
 - Elige una o dos estaciones fáciles de vigilar, no cinco.
-- El castillo mide 5 × 3.30 × 3 m y pide 4.2 m de altura libre; en departamento, Castillo Baby o Gusanitos caben bajo techo.
+- El castillo mide 5 × 3.30 × 3 m y pide 4.2 m de altura libre; bajo techo, las opciones son Castillo Baby o Gusanitos, según la altura libre del lugar, que se confirma al cotizar.
 
 Una **fiesta spa para niñas** no tiene por qué ser una tarde entera frente a un espejo, ni un cumpleaños donde el inflable quede desconectado de lo demás. La combinación funciona cuando el brinco tiene un momento propio y las actividades de spa se acomodan antes o después, con una pausa real entre ambas.
 

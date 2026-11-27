@@ -124,18 +124,18 @@ Depende de quiénes vienen. En una reunión de Reyes suelen mezclarse primos de 
 | Modelo | Edades | Medidas | Precio neto | Cuándo elegirlo |
 |---|---|---|---|---|
 | Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | $1,400 | Si la mayoría son bebés; apto para interiores |
-| Gusanitos | 2 a 8 años | 5 × 3 × 2.80 m | $1,600 | Edades mezcladas; también apto bajo techo, útil si hace mucho frío |
+| Gusanitos | 2 a 8 años | 5 × 3 × 2.80 m | $1,600 | Edades mezcladas; bajo techo según altura libre, útil si hace mucho frío |
 | Dragones Rojos | 3 a 8 años | 5 × 3 × 2.80 m | $1,600 | Tema de castillo y dragones, va con coronas |
 | Jungla | 3 a 8 años | 5 × 3 × 2.50 m | $1,600 | Primos de preescolar y primaria |
 | Castillo de Princesas | 2 a 10 años | 5 × 3.30 × 3 m | $1,800 | Castillo para reyes y reinas, rango de edad amplio |
 | Barco Pirata | 3 a 12 años | 6 × 3.5 × 3.80 m | $2,300 | Muchos primos grandes y jardín amplio |
 
-Para una fiesta de Reyes con tema de corona y castillo, [Dragones Rojos, con dragones de 3 metros y resbaladilla](/inflables/dragones-rojos/) es una opción natural. Si prefieres comparar todos los modelos con forma de castillo, revisa el catálogo de [castillos inflables](/inflables/castillos/).
+Para una fiesta de Reyes con tema de corona y castillo, [Dragones Rojos, con dragones y resbaladilla](/inflables/dragones-rojos/) es una opción natural. Si prefieres comparar todos los modelos con forma de castillo, revisa el catálogo de [castillos inflables](/inflables/castillos/).
 
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")
 
-Si el frío te preocupa mucho, recuerda que el Gusanitos y el Castillo Baby son aptos para interiores. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar. Un garage techado o una terraza cubierta resuelven la tarde.
+Si el frío te preocupa mucho, recuerda que el Gusanitos y el Castillo Baby pueden ir en interiores. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar. Un garage techado o una terraza cubierta resuelven la tarde.
 
 ## ¿Y si la fiesta de Reyes es en la escuela o en la empresa?
 

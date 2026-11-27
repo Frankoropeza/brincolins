@@ -40,7 +40,7 @@ Una pijamada infantil con inflable funciona en tres tiempos: brinco por la tarde
 **Puntos clave**
 
 - El inflable es para la tarde: se recoge antes de la noche y nunca se usa para dormir.
-- Bajo techo, Gusanitos (2 a 8 años) o Castillo Baby (1 a 3 años); con jardín, también Barco Pirata, Castillo Blanco o Extremo para niños de hasta 12 años.
+- Bajo techo, Gusanitos (2 a 8 años, según la altura libre que se confirma al cotizar) o Castillo Baby (1 a 3 años); con jardín, también Barco Pirata, Castillo Blanco o Extremo para niños de hasta 12 años.
 - Una lista de qué llevar y un mensaje de reglas a las familias evita la mitad de los problemas de la noche.
 - El número de invitados lo deciden el espacio para dormir y los adultos que se quedan despiertos, no el tamaño de la sala.
 
@@ -232,11 +232,11 @@ En el jardín, la decoración va alrededor del inflable y no encima de él: glob
 4. **Dar azúcar y refresco tarde.** Guarda los dulces para la tarde de inflable.
 5. **Un solo adulto con un grupo grande.** Con 8 o más niños, dos adultos.
 6. **Mezclar el brinco con la comida.** Cuando hay pastel o cena, el inflable está cerrado.
-7. **Elegir un inflable de exterior para la sala.** Solo Gusanitos y Castillo Baby van bajo techo.
+7. **Elegir un inflable de exterior para la sala.** Solo Gusanitos y Castillo Baby pueden ir bajo techo, y en Gusanitos se confirma al cotizar según la altura libre del lugar.
 
 ## ¿Dónde hacer la pijamada en CDMX y Edomex?
 
-Casi siempre en casa, así que el tipo de vivienda define el inflable. En la [renta de inflables en Coyoacán](/cobertura/coyoacan/) y en la [renta de inflables en Benito Juárez](/cobertura/benito-juarez/) hay muchas casas con patio chico y departamentos, donde Gusanitos bajo techo o en el patio suele ser la opción que cabe. En la [renta de inflables en Naucalpan](/cobertura/naucalpan/) es más común el jardín de casa o el área común del fraccionamiento, donde también entran los grandes de exterior para niños de 9 a 12 años. En municipios distantes del Estado de México se suma un cargo de envío que te decimos al cotizar.
+Casi siempre en casa, así que el tipo de vivienda define el inflable. En la [renta de inflables en Coyoacán](/cobertura/coyoacan/) y en la [renta de inflables en Benito Juárez](/cobertura/benito-juarez/) hay muchas casas con patio chico y departamentos, donde Gusanitos en el patio, o bajo techo si la altura libre lo permite, suele ser la opción que cabe. En la [renta de inflables en Naucalpan](/cobertura/naucalpan/) es más común el jardín de casa o el área común del fraccionamiento, donde también entran los grandes de exterior para niños de 9 a 12 años. En municipios distantes del Estado de México se suma un cargo de envío que te decimos al cotizar.
 
 Si la pijamada es parte de un cumpleaños, el plan general de [ideas de fiesta por edad de 1 a 12 años](/blog/ideas-de-fiesta-por-edad-1-a-12-anos/) te ayuda a ajustar actividades al festejado.
 

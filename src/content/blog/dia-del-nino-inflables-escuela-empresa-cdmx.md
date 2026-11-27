@@ -124,7 +124,7 @@ Si hay maternal, guardería o hijos pequeños de colaboradores, el [Castillo Bab
 
 ### El grupo central: Jungla
 
-De 3 a 8 años es el grueso de casi cualquier festejo, entre preescolar y primaria baja. El Jungla es un brincolín temático con dinosaurios, palmeras y colores de selva, y sus medidas y fotos están en la ficha del modelo que enlazamos arriba. Si el evento tiene que quedar bajo techo, revisa [en qué se distinguen Jungla y Gusanitos](/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/), porque Gusanitos sí funciona en interiores.
+De 3 a 8 años es el grueso de casi cualquier festejo, entre preescolar y primaria baja. El Jungla es un brincolín temático con dinosaurios, palmeras y colores de selva, y sus medidas y fotos están en la ficha del modelo que enlazamos arriba. Si el evento tiene que quedar bajo techo, revisa [en qué se distinguen Jungla y Gusanitos](/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/), porque Gusanitos puede ir en interiores si la altura libre del lugar lo permite (se confirma al cotizar).
 
 ### Los grandes: Extremo
 

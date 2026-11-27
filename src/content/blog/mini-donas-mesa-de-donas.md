@@ -177,7 +177,7 @@ Pides la mesa de donas y el inflable en la misma cotización por WhatsApp, con u
 | Destacado + Gusanitos | $7,300 (50 a 100 personas) | $1,600 | Según zona |
 | Destacado + Castillo de Princesas | $7,300 (50 a 100 personas) | $1,800 | Según zona |
 
-El precio del inflable es neto e incluye instalación y recolección; con factura se agrega 16 % de IVA, y la fecha se aparta con 50 % de anticipo. En la [renta de inflables en Naucalpan](/cobertura/naucalpan/) son comunes las terrazas techadas y los jardines de fraccionamiento, donde el Gusanitos se adapta bien.
+El precio del inflable es neto e incluye instalación y recolección; con factura se agrega 16 % de IVA, y la fecha se aparta con 50 % de anticipo. En la [renta de inflables en Naucalpan](/cobertura/naucalpan/) son comunes las terrazas techadas y los jardines de fraccionamiento, donde el Gusanitos se adapta bien si la altura libre lo permite.
 
 ## ¿Qué pasa con las mini donas que sobran y cómo evitar que se echen a perder?
 

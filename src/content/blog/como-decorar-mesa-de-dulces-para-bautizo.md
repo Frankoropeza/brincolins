@@ -181,7 +181,7 @@ El motor del inflable necesita un contacto de 110 V a menos de 20 m, solo para �
 
 | Combinación | Mesa de dulces | Inflable | Notas |
 |---|---|---|---|
-| Bautizo familiar con niños chicos | Esencial (30-50 invitados), $3,800 más IVA | Gusanitos, $1,600 neto | Jardín o bajo techo alto |
+| Bautizo familiar con niños chicos | Esencial (30-50 invitados), $3,800 más IVA | Gusanitos, $1,600 neto | Jardín; bajo techo según altura libre |
 | Bautizo grande con jardín | Premium (50-100 invitados), $6,200 más IVA | Castillo Blanco, $2,600 neto | Inflable solo en exterior |
 | Bautizo de más de 100 invitados | Luxury, $10,500 más IVA (incluye stand para pastel) | Castillo Blanco, $2,600 neto | El pastel va por tu cuenta |
 

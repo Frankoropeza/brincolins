@@ -160,7 +160,7 @@ Pides la mesa y el inflable en la misma cotización por WhatsApp, con un solo co
 | Esencial + Jungla | $4,200 (30 a 50 personas) | $1,600 | Según zona |
 | Destacado + Gusanitos | $7,300 (50 a 100 personas) | $1,600 | Según zona |
 
-El precio del inflable es neto e incluye instalación y recolección; con factura se agrega 16 % de IVA, y la fecha se aparta con 50 % de anticipo. En la [renta de inflables en Tlalnepantla](/cobertura/tlalnepantla/) son comunes las posadas de privada y de patio techado, donde el Gusanitos y la mesa de cupcakes caben juntos.
+El precio del inflable es neto e incluye instalación y recolección; con factura se agrega 16 % de IVA, y la fecha se aparta con 50 % de anticipo. En la [renta de inflables en Tlalnepantla](/cobertura/tlalnepantla/) son comunes las posadas de privada y de patio techado, donde el Gusanitos y la mesa de cupcakes caben juntos si la altura libre lo permite.
 
 ## ¿Qué errores evitar con los cupcakes navideños?
 

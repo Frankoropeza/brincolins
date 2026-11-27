@@ -8,7 +8,7 @@
  * páginas de categoría (512 palabras, sin precios y sin fichas).
  * Todos los datos salen de inflables.ts — cero cifras a mano.
  */
-import { PRICE_NOTE } from "@/data/inflables";
+import { PRICE_NOTE, interiorTexto } from "@/data/inflables";
 import type { Inflable } from "@/data/inflables";
 
 interface Props {
@@ -44,7 +44,7 @@ const { inflables, caption } = Astro.props;
           <td>{i.heightClearance}</td>
           <td>{i.ages}</td>
           <td>{i.capacity}</td>
-          <td>{i.indoor ? "Sí" : "No"}</td>
+          <td>{interiorTexto(i, "tabla")}</td>
         </tr>
       ))}
     </tbody>

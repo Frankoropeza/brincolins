@@ -205,7 +205,7 @@ No hace falta que el recuerdo sea un objeto de la temática; basta con la presen
 - **Fiesta de bichitos:** frasco de cartón para "atrapar" insectos de juguete y un libro de insectos.
 - **Fiesta mexicana:** balero, lotería pequeña o un dulce típico.
 
-Los inflables con temática ayudan a que todo combine sin gastar de más en decoración. El [inflable Gusanitos](/inflables/gusanitos/), apto para interiores y para niños de 2 a 8 años, funciona bien con temas de jardín y bichitos; en la [categoría de inflables temáticos](/inflables/tematicos/) están los demás modelos por tema.
+Los inflables con temática ayudan a que todo combine sin gastar de más en decoración. El [inflable Gusanitos](/inflables/gusanitos/), para niños de 2 a 8 años y que puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar), funciona bien con temas de jardín y bichitos; en la [categoría de inflables temáticos](/inflables/tematicos/) están los demás modelos por tema.
 
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")

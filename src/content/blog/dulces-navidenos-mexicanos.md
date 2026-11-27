@@ -39,7 +39,7 @@ Los **dulces navideños mexicanos** de siempre son la colación, los buñuelos c
 - El ponche lleva tejocote, guayaba, caña, manzana, ciruela pasa, piloncillo y canela; con licor, aparte y marcado.
 - Calcula de 350 a 400 g de dulce por persona si hay aguinaldos.
 - La [mesa de dulces mexicanos](/servicios/mesas-de-dulces/mesa-de-dulces-mexicanos/) de MEDEDUL funciona para posadas desde $4,300 más IVA (30 a 50 personas).
-- El inflable Gusanitos puede ir bajo techo; se cierra en la procesión, la piñata y la cena.
+- El inflable Gusanitos puede ir bajo techo si la altura libre lo permite; se cierra en la procesión, la piñata y la cena.
 
 La posada infantil tiene un orden propio: se pide posada, se rompe la piñata, se cena y se reparten aguinaldos. Los dulces navideños acompañan cada paso, y cada uno tiene su cuidado: la colación es dura, el ponche está caliente y la fruta de la piñata pesa. Saber qué va en cada momento hace que la noche fluya y que el inflable sea una pausa segura, no un problema.
 

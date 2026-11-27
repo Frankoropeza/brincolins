@@ -113,7 +113,7 @@ export const CATEGORIAS: Categoria[] = [
     puntosClave: [
       "De 1 a 3 años: Castillo Baby ($1,400), único con paredes bajas y sin resbaladilla.",
       "De 2 a 10 años: Dragones Rojos, Jungla, Gusanitos ($1,600) y Castillo de Princesas ($1,800).",
-      "Castillo Baby y Gusanitos se pueden instalar bajo techo; los demás van al aire libre.",
+      "Castillo Baby se instala bajo techo; en Gusanitos el interior se confirma al cotizar según la altura libre del lugar. Los demás van al aire libre.",
       "Para fiestas con niños de 11 y 12 años conviene revisar los inflables grandes.",
     ],
     intro: [
@@ -328,12 +328,12 @@ export const CATEGORIAS: Categoria[] = [
     respuesta: "Para espacios reducidos rentamos dos inflables chicos: el Castillo Baby ($1,400), de 2.5×2×2 m para niños de 1 a 3 años, y Gusanitos ($1,600), de 5×3×2.80 m para 2 a 8 años. Ambos se instalan bajo techo (el Castillo Baby con 3.2 m de altura libre; en Gusanitos la altura se confirma al cotizar) e incluyen instalación y recolección.",
     puntosClave: [
       "Castillo Baby: el inflable más compacto y económico del catálogo.",
-      "Gusanitos: forma alargada para patios largos, pasillos de jardín o salones.",
+      "Gusanitos: forma alargada para patios largos, pasillos de jardín o salones con altura libre suficiente (se confirma al cotizar).",
       "Los dos funcionan en interiores: Castillo Baby con 3.2 m de altura libre; Gusanitos, según la altura del lugar al cotizar.",
       "Ideales para fiestas de pocos invitados o patios de casa.",
     ],
     intro: [
-      "Los inflables chicos resuelven el problema del espacio: el Castillo Baby y Gusanitos funcionan en patios pequeños, terrazas y salones donde un modelo grande no cabe.",
+      "Los inflables chicos resuelven el problema del espacio: el Castillo Baby y Gusanitos funcionan en patios pequeños y terrazas donde un modelo grande no cabe; en salón, Gusanitos se confirma según la altura libre del lugar.",
       "También son la opción lógica para fiestas de pocos invitados. Con un grupo reducido, un inflable grande no mejora la fiesta: sólo encarece la renta y complica la instalación.",
     ],
     guiaTitle: "Cómo elegir un inflable chico",
@@ -428,10 +428,10 @@ export const CATEGORIAS: Categoria[] = [
     badge: "Bajo techo",
     h1:   "Renta de inflables para interiores: los 2 modelos que caben en un salón",
     title: "Renta de inflables para interiores: desde $1,400",
-    description: "Inflables para salón o espacio techado: Castillo Baby $1,400 y Gusanitos $1,600, con instalación incluida. Revisa altura libre y requisitos.",
+    description: "Inflables para salón o espacio techado: Castillo Baby $1,400 y Gusanitos $1,600 (según altura libre), con instalación incluida. Revisa altura libre y requisitos.",
     keyword: "renta de inflables para interiores",
     anchor:  "inflables para interiores",
-    respuesta: "Sólo dos de nuestros inflables se instalan bajo techo: el Castillo Baby ($1,400), para 1 a 3 años, y Gusanitos ($1,600), para 2 a 8 años. El Castillo Baby necesita 3.2 m de altura libre; en Gusanitos la altura se confirma al cotizar. Ambos piden un acceso de 90 cm y una toma de 110 V a menos de 20 m. Incluyen instalación y recolección.",
+    respuesta: "Sólo dos de nuestros inflables pueden ir bajo techo: el Castillo Baby ($1,400), para 1 a 3 años, y Gusanitos ($1,600), para 2 a 8 años, cuya instalación en interior se confirma al cotizar. El Castillo Baby necesita 3.2 m de altura libre; en Gusanitos la altura se confirma al cotizar. Ambos piden un acceso de 90 cm y una toma de 110 V a menos de 20 m. Incluyen instalación y recolección.",
     puntosClave: [
       "Altura libre: 3.2 m para el Castillo Baby; en Gusanitos se confirma al cotizar. Se mide al punto más bajo del techo.",
       "Anclaje con contrapesos: nunca perforamos el piso.",
@@ -439,7 +439,7 @@ export const CATEGORIAS: Categoria[] = [
       "Precios de $1,400 y $1,600 por evento; traslado según zona.",
     ],
     intro: [
-      "De los ocho modelos del catálogo, sólo el Castillo Baby y Gusanitos son aptos para interiores. Funcionan en salones de fiestas, terrazas techadas y casas con techo alto.",
+      "De los ocho modelos del catálogo, sólo el Castillo Baby y Gusanitos pueden ir en interiores; en Gusanitos se confirma al cotizar según la altura libre del lugar. Funcionan en salones de fiestas, terrazas techadas y casas con techo alto.",
       "Es la primera pregunta de quien celebra en salón, y aquí está respondida con números: altura libre, ancho de acceso, tipo de piso y corriente necesaria para instalar un inflable bajo techo.",
     ],
     guiaTitle: "Requisitos para instalar un inflable bajo techo",
@@ -545,7 +545,7 @@ export const CATEGORIAS: Categoria[] = [
     puntosClave: [
       "Base de 5×3 m a 5×3.30 m y altura de 2.50 a 3 m.",
       "Precio de $1,600 a $1,800 por evento; traslado según zona.",
-      "Gusanitos es el único mediano que se instala bajo techo.",
+      "Gusanitos es el único mediano que puede ir bajo techo; se confirma al cotizar según la altura libre del lugar.",
       "Dragones Rojos es el modelo más rentado del catálogo.",
     ],
     intro: [
@@ -556,7 +556,7 @@ export const CATEGORIAS: Categoria[] = [
     guiaSub:   "Con medidas parecidas, deciden el tema y el techo.",
     guia: [
       "Tres de los cuatro comparten formato: Dragones Rojos mide 5×3×2.80 m, Castillo de Princesas 5×3.30×3 m y Jungla 5×3×2.50 m; los tres son de exterior y piden de 4.2 a 4.5 m de altura libre. Entre ellos decide la temática: Dragones Rojos es el más rentado y funciona con público mixto, el Castillo de Princesas es el favorito en cumpleaños de niña y la Jungla cubre safari, dinosaurios y naturaleza.",
-      "Gusanitos mide 5×3×2.80 m y es el único mediano apto para interiores; la altura libre se confirma según el lugar al cotizar. Su recorrido de túnel, brinco y resbaladilla doble reparte a los niños en lugar de concentrarlos en un solo punto. Si tu espacio es techado o alargado, Gusanitos es la respuesta directa; si es un jardín abierto, elige por tema.",
+      "Gusanitos mide 5×3×2.80 m y es el único mediano que puede ir en interiores; la instalación bajo techo se confirma al cotizar según la altura libre del lugar. Su recorrido de túnel, brinco y resbaladilla doble reparte a los niños en lugar de concentrarlos en un solo punto. Si tu espacio es alargado, o techado con altura libre suficiente, Gusanitos es la respuesta directa; si es un jardín abierto, elige por tema.",
     ],
     incluyeNota: "Los medianos son los que más se rentan en fin de semana: conviene apartar con anticipación en temporada alta.",
     guias: [
@@ -577,7 +577,7 @@ export const CATEGORIAS: Categoria[] = [
       { question: "¿Cuál es el inflable mediano más rentado?", answer: "Dragones Rojos. Combina resbaladilla integrada, mallas laterales y una temática que funciona con niños y niñas de 3 a 8 años." },
       { question: "¿Qué diferencia hay entre un mediano de $1,600 y uno de $1,800?", answer: "El Castillo de Princesas ($1,800) es un poco más ancho y alto, 5×3.30×3 m, y cubre un rango de edad más amplio, de 2 a 10 años. Los de $1,600 se diferencian entre sí por temática y tipo de juego." },
       { question: "¿Un inflable mediano sirve para una fiesta de 20 niños?", answer: "Sí, organizando turnos. La capacidad simultánea se confirma al cotizar. Si prefieres que todos brinquen a la vez, compara con un modelo grande." },
-      { question: "¿Algún inflable mediano se puede poner en un salón?", answer: "Gusanitos, que es apto para interiores; la altura del salón se confirma al cotizar. Dragones Rojos, Castillo de Princesas y Jungla son de exterior." },
+      { question: "¿Algún inflable mediano se puede poner en un salón?", answer: "Gusanitos, que puede ir en interiores; la instalación se confirma al cotizar según la altura libre del lugar. Dragones Rojos, Castillo de Princesas y Jungla son de exterior." },
     ],
     grupo: "tamano",
     prioridad: 3,
@@ -594,10 +594,10 @@ export const CATEGORIAS: Categoria[] = [
     description: "Circuitos inflables con obstáculos: Extremo de doble carril $2,500 y recorrido Gusanitos $1,600, con instalación. Para kermeses, escuelas y empresas. Cotiza.",
     keyword: "renta de inflables con obstáculos",
     anchor:  "inflables con obstáculos",
-    respuesta: "Rentamos dos inflables de recorrido: el Extremo ($2,500), un circuito de 8 metros con obstáculos y tobogán de doble carril para 3 a 12 años, y Gusanitos ($1,600), un recorrido corto de túnel, brinco y resbaladilla doble para 2 a 8 años que también se instala bajo techo. Ambos incluyen instalación, motor inflador y recolección.",
+    respuesta: "Rentamos dos inflables de recorrido: el Extremo ($2,500), un circuito de 8 metros con obstáculos y tobogán de doble carril para 3 a 12 años, y Gusanitos ($1,600), un recorrido corto de túnel, brinco y resbaladilla doble para 2 a 8 años que también puede ir bajo techo si la altura libre del lugar lo permite (se confirma al cotizar). Ambos incluyen instalación, motor inflador y recolección.",
     puntosClave: [
       "Extremo: carreras de dos participantes a la vez, al aire libre.",
-      "Gusanitos: túnel de entrada, zona de brinco y resbaladilla doble para niños pequeños, apto para interiores.",
+      "Gusanitos: túnel de entrada, zona de brinco y resbaladilla doble para niños pequeños; en interiores, según la altura libre del lugar.",
       "Precios de $1,600 y $2,500 por evento; traslado según zona.",
       "Ideales para kermeses, Día del Niño y eventos de empresa.",
     ],
@@ -609,7 +609,7 @@ export const CATEGORIAS: Categoria[] = [
     guiaSub:   "La edad y el lugar deciden cuál de los dos formatos funciona.",
     guia: [
       "El Extremo está hecho para competir. Sus 8 metros de pista con obstáculos terminan en un tobogán dividido en dos carriles, así que dos participantes recorren el trayecto al mismo tiempo. Ese formato genera público, turnos y ganadores, y por eso es el más contratado para kermeses escolares y eventos de empresa. Es de exterior y pide 4.5 m de altura libre.",
-      "Gusanitos aplica la misma lógica a una edad menor. Su túnel de entrada, la zona de brinco y la resbaladilla doble forman un recorrido de exploración, no una carrera: los niños de 2 a 8 años entran por un lado y bajan por el otro, lo que reparte al grupo. Es apto para interiores (la altura del lugar se confirma al cotizar), así que funciona en salones donde el Extremo no cabe. Si el evento es competitivo y al aire libre, Extremo; si es infantil o bajo techo, Gusanitos.",
+      "Gusanitos aplica la misma lógica a una edad menor. Su túnel de entrada, la zona de brinco y la resbaladilla doble forman un recorrido de exploración, no una carrera: los niños de 2 a 8 años entran por un lado y bajan por el otro, lo que reparte al grupo. Es apto para interiores (la altura del lugar se confirma al cotizar), así que funciona en salones donde el Extremo no cabe. Si el evento es competitivo y al aire libre, Extremo; si es infantil o bajo techo, Gusanitos, con la altura libre confirmada al cotizar.",
     ],
     incluyeNota: "En kermeses y eventos escolares instalamos el circuito antes de la llegada de los grupos para que los turnos arranquen a tiempo.",
     guias: [

@@ -5,7 +5,7 @@ import QuickNav from "@/components/QuickNav.astro";
 import Breadcrumbs from "@/components/Breadcrumbs.astro";
 import CtaBanner from "@/components/CtaBanner.astro";
 import SectionHeader from "@/components/SectionHeader.astro";
-import { INFLABLES_ACTIVOS } from "@/data/inflables";
+import { INFLABLES_ACTIVOS, interiorTexto } from "@/data/inflables";
 
 const title = "¿Cuánto cuesta rentar un inflable? De $1,400 a $2,600";
 const description = "Tabla de precios de los 8 inflables: de $1,400 a $2,600 por evento de 4 a 6 h con instalación y retiro. Envío por zona e IVA explicados. Cotiza hoy.";
@@ -297,7 +297,7 @@ const faqs = [
                 <td>{i.size.replace(/×/g, " × ")}</td>
                 <td>{i.ages}</td>
                 <td>{i.heightClearance}</td>
-                <td>{i.indoor ? "Sí" : "No"}</td>
+                <td>{interiorTexto(i, "tabla")}</td>
               </tr>
             ))}
           </tbody>

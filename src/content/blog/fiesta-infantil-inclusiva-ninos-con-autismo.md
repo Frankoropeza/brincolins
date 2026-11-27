@@ -149,7 +149,7 @@ No hay un inflable "para niños con autismo" y no conviene pensarlo así. Hay mo
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")
 
-Si la fiesta es bajo techo, revisa los [inflables aptos para interiores](/inflables/para-interiores/): sólo el Castillo Baby y Gusanitos lo son. El Castillo Baby es para niños de 1 a 3 años y ocupa 2.5 × 2 m.
+Si la fiesta es bajo techo, revisa los [inflables aptos para interiores](/inflables/para-interiores/): sólo el Castillo Baby y Gusanitos lo son, y en Gusanitos se confirma al cotizar según la altura libre del lugar. El Castillo Baby es para niños de 1 a 3 años y ocupa 2.5 × 2 m.
 
 | Necesidad que la familia identifica | Ajuste posible en la fiesta | Qué evitar |
 |---|---|---|

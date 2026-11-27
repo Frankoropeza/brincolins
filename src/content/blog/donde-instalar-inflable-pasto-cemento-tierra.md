@@ -172,7 +172,7 @@ Esta tabla compara la altura libre que pide cada inflable mediano y grande del c
 ![Dragones Rojos instalado sobre pasto sintético en una terraza urbana con estructura metálica al fondo](/img/inflables/dragones-rojos/dragones-detalle-exterior.avif)
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 
-Mide con cinta desde el piso hasta el punto más bajo de la rama o del cable. ¿Menos de 4.5 m? El Dragones Rojos no entra ahí. Con 4.2 m, la [Jungla, que mide 2.50 m de alto](/inflables/mini-jungla/), sí puede. En el otro extremo, el [inflable Barco Pirata](/inflables/barco-pirata/) pide 5.2 m y es de los que más espacio vertical necesitan. Si tu lugar es techado, el [Gusanitos, el mediano que va bajo techo](/inflables/gusanitos/), es la opción.
+Mide con cinta desde el piso hasta el punto más bajo de la rama o del cable. ¿Menos de 4.5 m? El Dragones Rojos no entra ahí. Con 4.2 m, la [Jungla, que mide 2.50 m de alto](/inflables/mini-jungla/), sí puede. En el otro extremo, el [inflable Barco Pirata](/inflables/barco-pirata/) pide 5.2 m y es de los que más espacio vertical necesitan. Si tu lugar es techado, el [Gusanitos, el mediano para bajo techo](/inflables/gusanitos/), es la opción si la altura libre del lugar lo permite (se confirma al cotizar).
 
 ![Inflable Jungla instalado sobre lona en el patio de cemento de una casa](/img/inflables/mini-jungla/mini-jungla-patio-cochera.avif "Jungla en un patio de cemento, sobre lona")
 ![Inflable Jungla instalado en el jardín de una casa en CDMX](/img/inflables/mini-jungla/mini-jungla-jardin-casa.avif "Jungla en el jardín de una casa")

@@ -24,7 +24,7 @@ faqs:
   - question: "¿Qué actividades hacer en una fiesta del espacio para niños?"
     answer: "La más completa es una misión de astronautas por etapas: registro con credencial, entrenamiento de gravedad cero, construcción de un cohete, exploración de planetas y viaje a la estación espacial, que es el inflable. Al final cada niño recibe un certificado de astronauta. Se adapta a cualquier edad cambiando la dificultad de cada etapa."
   - question: "¿Qué inflable combina con una fiesta del espacio?"
-    answer: "BRINCOLINS no tiene un inflable con forma de nave, pero Gusanitos, con su túnel de entrada, funciona como acceso a la estación espacial y es apto para interiores. Para niños de 1 a 3 años, el Castillo Baby también va bajo techo. Para niños mayores en exterior, el circuito Extremo se presta para un entrenamiento de astronautas por turnos."
+    answer: "BRINCOLINS no tiene un inflable con forma de nave, pero Gusanitos, con su túnel de entrada, funciona como acceso a la estación espacial y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar). Para niños de 1 a 3 años, el Castillo Baby también va bajo techo. Para niños mayores en exterior, el circuito Extremo se presta para un entrenamiento de astronautas por turnos."
   - question: "¿Puedo hacer la fiesta del espacio con inflable en un salón?"
     answer: "Sí, con un modelo apto para interiores. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar. Antes de reservar, mide del piso al obstáculo más bajo del salón, incluidas lámparas y vigas, y confirma que haya un contacto de 110 V a menos de 20 m."
   - question: "¿Qué colores usar en la decoración de una fiesta del espacio?"
@@ -35,7 +35,7 @@ faqs:
     answer: "El certificado de astronauta con el nombre del niño y una credencial de misión son los favoritos, porque se ganan durante la fiesta. Puedes sumar estrellas que brillan en la oscuridad, un cohete pequeño de cartón armado en la fiesta o una bolsita con dulces etiquetada como raciones espaciales."
 ---
 
-Una fiesta del espacio se arma como una misión de astronautas: los invitados reciben credencial al llegar, pasan por un entrenamiento por etapas, construyen su cohete, exploran planetas y terminan en el inflable, que funciona como estación espacial. Con Gusanitos o Castillo Baby se puede hacer bajo techo; con el Extremo, en jardín para niños mayores.
+Una fiesta del espacio se arma como una misión de astronautas: los invitados reciben credencial al llegar, pasan por un entrenamiento por etapas, construyen su cohete, exploran planetas y terminan en el inflable, que funciona como estación espacial. Con Gusanitos o Castillo Baby se puede hacer bajo techo (en Gusanitos, según la altura libre que se confirma al cotizar); con el Extremo, en jardín para niños mayores.
 
 **Puntos clave**
 
@@ -192,7 +192,7 @@ Cronograma para una fiesta de 3.5 a 4 horas, que cabe en el evento de 4 a 6 hora
 ## ¿Qué errores evitar en una fiesta del espacio?
 
 1. **Colgar planetas sobre el inflable.** Todo lo que cuelga va sobre mesas y paredes, nunca sobre el área de juego.
-2. **Elegir un modelo de exterior para un salón.** Solo Gusanitos y Castillo Baby son aptos para interiores.
+2. **Elegir un modelo de exterior para un salón.** Solo Gusanitos y Castillo Baby pueden ir en interiores, y en Gusanitos se confirma al cotizar según la altura libre del lugar.
 3. **Apagar todas las luces.** Las luces bajas ambientan, pero el área del inflable debe estar bien iluminada para supervisar.
 4. **Hacer etapas largas.** De 8 a 10 minutos por etapa es suficiente.
 5. **No medir el techo.** Una lámpara colgante a 3 m deja fuera a cualquier inflable que pida 3.2 m.
@@ -203,7 +203,7 @@ Si al festejado también le gustan los retos de acción, la [fiesta de superhér
 
 ## ¿Dónde hacer la fiesta del espacio en CDMX y Edomex?
 
-La fiesta del espacio se adapta a departamentos, salones y jardines, así que funciona en cualquier zona. En la [renta de inflables en Benito Juárez](/cobertura/benito-juarez/) y en la [renta de inflables en Cuauhtémoc](/cobertura/cuauhtemoc/) muchas fiestas son en departamentos, terrazas techadas y salones, donde Gusanitos y Castillo Baby son los modelos que más entran. En la [renta de inflables en Tlalpan](/cobertura/tlalpan/) hay más jardines, que permiten pensar en el Extremo para niños mayores.
+La fiesta del espacio se adapta a departamentos, salones y jardines, así que funciona en cualquier zona. En la [renta de inflables en Benito Juárez](/cobertura/benito-juarez/) y en la [renta de inflables en Cuauhtémoc](/cobertura/cuauhtemoc/) muchas fiestas son en departamentos, terrazas techadas y salones, donde Gusanitos y Castillo Baby son los modelos que más entran cuando la altura libre lo permite. En la [renta de inflables en Tlalpan](/cobertura/tlalpan/) hay más jardines, que permiten pensar en el Extremo para niños mayores.
 
 ## ¿Listo para lanzar la misión?
 

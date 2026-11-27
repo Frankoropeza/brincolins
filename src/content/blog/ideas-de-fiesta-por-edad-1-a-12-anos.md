@@ -116,7 +116,7 @@ La guía de [fiesta de 4 años](/blog/fiesta-de-4-anos-ideas-inflable-cdmx/) tra
 
 **Qué funciona:** juegos de una sola regla, como "cuando pare la música, te congelas". Los niños de 5 ya juegan en grupo, pero las reglas complicadas generan pleitos.
 
-**Inflable adecuado:** Dragones Rojos, de 3 a 8 años, el modelo más rentado del catálogo. Tiene dos dragones de 3 metros, resbaladilla integrada y mallas laterales. Mide 5×3×2.80 m.
+**Inflable adecuado:** Dragones Rojos, de 3 a 8 años, el modelo más rentado del catálogo. Tiene dos dragones, resbaladilla integrada y mallas laterales. Mide 5×3×2.80 m.
 
 **Actividades:** sillas musicales sin eliminación, carrera de costales, piñata por turnos de edad y bloques cortos de inflable.
 

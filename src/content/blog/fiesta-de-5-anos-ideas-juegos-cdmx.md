@@ -22,7 +22,7 @@ tags:
   - "cumpleaños infantil"
 faqs:
   - question: "¿Qué inflable rentar para un niño que cumple 5 años?"
-    answer: "Cualquier modelo cuyo rango de edad incluya los 5 años y quepa en tu espacio. Dragones Rojos y Jungla son para niños de 3 a 8 años y cuestan $1,600 cada uno por evento. Si la fiesta es bajo techo, el Gusanitos funciona en interiores y recibe niños de 2 a 8 años."
+    answer: "Cualquier modelo cuyo rango de edad incluya los 5 años y quepa en tu espacio. Dragones Rojos y Jungla son para niños de 3 a 8 años y cuestan $1,600 cada uno por evento. Si la fiesta es bajo techo, el Gusanitos recibe niños de 2 a 8 años y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar)."
   - question: "¿Cuánto debe durar una fiesta infantil de 5 años?"
     answer: "Entre tres y cuatro horas es un rango cómodo para esa edad. Menos tiempo se siente apresurado con la comida y el pastel; más tiempo, los niños se cansan y los turnos pierden orden. El inflable se renta por evento, así que no tienes que recortar la fiesta para ajustarla a un horario de renta."
   - question: "¿Cuántos niños pueden brincar a la vez en el Dragones Rojos?"
@@ -180,7 +180,7 @@ Los dos cuestan $1,600, reciben niños de 3 a 8 años y ocupan 5 × 3 m de plant
 
 ### Cuando su mundo son los dragones, los caballeros o los superhéroes
 
-El Dragones Rojos trae dos dragones decorativos de unos 3 m, resbaladilla y mallas laterales. Encaja con caballeros, superhéroes o ninguna temática en particular. Si no quieres decorar mucho, te sirve tal cual. Si su mundo son los héroes con capa, la [fiesta de superhéroes con academia de entrenamiento](/blog/fiesta-de-superheroes-con-inflable/) usa este mismo inflable rojo como prueba final.
+El Dragones Rojos trae dos dragones decorativos, resbaladilla y mallas laterales. Encaja con caballeros, superhéroes o ninguna temática en particular. Si no quieres decorar mucho, te sirve tal cual. Si su mundo son los héroes con capa, la [fiesta de superhéroes con academia de entrenamiento](/blog/fiesta-de-superheroes-con-inflable/) usa este mismo inflable rojo como prueba final.
 
 ### Cuando su mundo son los dinosaurios y los animales
 

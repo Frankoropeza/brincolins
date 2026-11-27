@@ -35,12 +35,12 @@ faqs:
     answer: "No, el precio de cada inflable es por evento y es el mismo cualquier día. Lo que cambia según la fecha es la disponibilidad: los fines de semana se llenan antes. El traslado sí depende de la zona y se confirma al cotizar por WhatsApp."
 ---
 
-Los tres inflables medianos de BRINCOLINS cuestan $1,600 netos por evento: Dragones Rojos y Jungla, de 3 a 8 años y solo para exterior, y Gusanitos, de 2 a 8 años y apto para interiores. Los tres ocupan 5 × 3 m de planta; lo que decide es la altura libre, el techo, la edad mínima y la temática.
+Los tres inflables medianos de BRINCOLINS cuestan $1,600 netos por evento: Dragones Rojos y Jungla, de 3 a 8 años y solo para exterior, y Gusanitos, de 2 a 8 años, que puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar). Los tres ocupan 5 × 3 m de planta; lo que decide es la altura libre, el techo, la edad mínima y la temática.
 
 **Puntos clave**
 
 - Altura libre: Jungla pide 4.2 m y Dragones Rojos 4.5 m; la del Gusanitos se confirma al cotizar.
-- Bajo techo solo entra Gusanitos; los otros dos son de exterior.
+- Bajo techo solo puede ir Gusanitos, según la altura libre que se confirma al cotizar; los otros dos son de exterior.
 - Con niños de 2 años, Gusanitos es el único de los tres que los recibe.
 - El paquete fiesta de $2,800 incluye Dragones Rojos o Jungla, no Gusanitos.
 - El total cambia por el traslado según zona; la factura agrega 16% de IVA.
@@ -53,7 +53,7 @@ Tienes tres opciones y las tres miden 5 × 3 m de planta: Dragones Rojos, Jungla
 
 ### Dragones Rojos
 
-El modelo más rentado del catálogo. Mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años y se instala en 20 minutos. Trae dos dragones decorativos de unos 3 m, resbaladilla integrada y mallas de seguridad laterales. Sólo exterior. La [galería y medidas del Dragones Rojos](/inflables/dragones-rojos/) te muestran el modelo armado.
+El modelo más rentado del catálogo. Mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años y se instala en 20 minutos. Trae dos dragones decorativos, resbaladilla integrada y mallas de seguridad laterales. Sólo exterior. La [galería y medidas del Dragones Rojos](/inflables/dragones-rojos/) te muestran el modelo armado.
 
 ### Jungla
 
@@ -82,10 +82,10 @@ Te cambian la altura libre, el uso en interiores, edad mínima, tiempo de instal
 | Edades | 3 a 8 años | 3 a 8 años | 2 a 8 años |
 | Instalación | 20 min | 15 min | 20 min |
 | Tipo de juego | Brincolín con resbaladilla | Brincolín temático | Túnel, brinco y resbaladilla doble |
-| Temática | Dos dragones de unos 3 m | Selva, dinosaurios y palmeras | Gusanos sonrientes y arcos de colores |
+| Temática | Dos dragones | Selva, dinosaurios y palmeras | Gusanos sonrientes y arcos de colores |
 | ¿Entra en el paquete fiesta? | Sí | Sí | No |
 
-Tres datos saltan a la vista. La altura libre: 4.2 m la Jungla y 4.5 m el Dragones Rojos; la del Gusanitos se confirma al cotizar. El techo: sólo el Gusanitos va bajo techo. La edad: el Gusanitos acepta niños desde los 2 años. Todo lo demás es cuestión de gusto.
+Tres datos saltan a la vista. La altura libre: 4.2 m la Jungla y 4.5 m el Dragones Rojos; la del Gusanitos se confirma al cotizar. El techo: sólo el Gusanitos puede ir bajo techo, si la altura libre lo permite. La edad: el Gusanitos acepta niños desde los 2 años. Todo lo demás es cuestión de gusto.
 
 ![Uno de los inflables medianos de $1,600, el Dragones Rojos, sobre pasto sintético entre edificios](/img/inflables/dragones-rojos/dragones-detalle-exterior.avif)
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")
@@ -94,7 +94,7 @@ Tres datos saltan a la vista. La altura libre: 4.2 m la Jungla y 4.5 m el Dragon
 
 ## ¿Cuál de los tres entra en el espacio que tienes?
 
-En un jardín sin nada encima caben los tres. Con ramas o cables entre 4.2 y 4.5 m, la Jungla sí y el Dragones Rojos no; el Gusanitos se confirma con tu medida. Bajo techo, sólo el Gusanitos. En planta ocupan lo mismo, así que el suelo rara vez decide; decide lo que tienes arriba y si el lugar es techado.
+En un jardín sin nada encima caben los tres. Con ramas o cables entre 4.2 y 4.5 m, la Jungla sí y el Dragones Rojos no; el Gusanitos se confirma con tu medida. Bajo techo, sólo el Gusanitos, y también con tu medida. En planta ocupan lo mismo, así que el suelo rara vez decide; decide lo que tienes arriba y si el lugar es techado.
 
 Esta segunda tabla cruza los escenarios más comunes con cada modelo. La conclusión práctica: mide la altura antes de enamorarte de una foto.
 
@@ -116,7 +116,7 @@ Mide con cinta desde el piso hasta el obstáculo más bajo sobre el área. ¿4.5
 
 ### Fiesta bajo techo o en área común
 
-Si es bajo techo, la decisión ya está tomada: Gusanitos. Si el espacio techado es muy pequeño, revisa los [inflables que funcionan en interiores](/inflables/para-interiores/). Y si la fiesta va en el jardín de tu conjunto, lee antes los [permisos para una fiesta infantil en unidad habitacional](/blog/fiesta-infantil-en-privada-o-condominio-cdmx/).
+Si es bajo techo, la única opción es Gusanitos, y se confirma al cotizar según la altura libre del lugar. Si el espacio techado es muy pequeño, revisa los [inflables que funcionan en interiores](/inflables/para-interiores/). Y si la fiesta va en el jardín de tu conjunto, lee antes los [permisos para una fiesta infantil en unidad habitacional](/blog/fiesta-infantil-en-privada-o-condominio-cdmx/).
 
 ![Persona de espaldas midiendo con cinta métrica la altura de una rama sobre el pasto de un jardín familiar](/img/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/escena-1.avif "Una rama a 4.3 m deja fuera a un modelo y no a otro: mide antes de elegir.")
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
@@ -217,7 +217,7 @@ Eso no lo vuelve la opción correcta para ti en todos los casos. ¿Tu espacio no
 
 Contesta cinco preguntas en orden y detente en la primera que te dé una respuesta. El orden va de lo que descarta a lo que sólo es gusto: primero el techo, luego la altura, después la edad y al final la temática.
 
-1. **¿La fiesta es bajo techo?** Si sí: Gusanitos.
+1. **¿La fiesta es bajo techo?** Si sí: Gusanitos, confirmando la altura libre al cotizar.
 2. **¿Hay menos de 4.5 m libres sobre el área?** Si sí: Jungla o Gusanitos, según la altura que tengas.
 3. **¿Vienen varios niños de 2 años?** Si sí: Gusanitos.
 4. **¿La temática es de animales o dinosaurios?** Si sí: Jungla.
@@ -228,7 +228,7 @@ Contesta cinco preguntas en orden y detente en la primera que te dé una respues
 El más común es decidir por la foto sin medir la altura libre; le siguen pensar que los tres van bajo techo y olvidar a los niños de 2 años. Revisa esta lista antes de apartar y te evitas cambiar de modelo a última hora:
 
 - **Decidir por la foto sin medir.** Los tres ocupan la misma planta, pero no piden la misma altura libre.
-- **Pensar que los tres van bajo techo.** Sólo el Gusanitos funciona en interiores; los otros dos son de exterior.
+- **Pensar que los tres van bajo techo.** Sólo el Gusanitos puede ir en interiores, según la altura libre del lugar; los otros dos son de exterior.
 - **Olvidar a los niños de 2 años.** Dragones Rojos y Jungla empiezan en 3; el Gusanitos, en 2.
 - **Buscar el paquete con Gusanitos.** El paquete fiesta sólo incluye Dragones Rojos o Jungla.
 - **No preguntar la capacidad.** Se confirma al cotizar, y con ella se organizan los turnos.

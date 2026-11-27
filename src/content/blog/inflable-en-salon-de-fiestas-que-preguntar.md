@@ -40,7 +40,7 @@ Antes de llevar un inflable a un salón de fiestas, pregunta si aceptan proveedo
 **Puntos clave**
 
 - Pregunta por el inflable antes de dejar el anticipo del salón, no después.
-- Si todo el salón es techado, solo hay dos opciones: Castillo Baby (1 a 3 años) y Gusanitos (2 a 8 años).
+- Si todo el salón es techado, solo hay dos opciones: Castillo Baby (1 a 3 años) y Gusanitos (2 a 8 años), este último según la altura libre que se confirma al cotizar.
 - El [Castillo de Princesas, modelo para exterior](/inflables/castillo-princesas/), necesita jardín o terraza descubierta con 4.2 m libres.
 - Horario de montaje, acceso de carga y control del tablero eléctrico se confirman en la visita.
 - El traslado se cobra según la zona del salón, no según dónde vives.
@@ -240,7 +240,7 @@ Una con estas preguntas, en este orden. Si el salón contesta todo con claridad,
 
 - **Firmar el salón y después preguntar por el inflable.** El orden correcto es al revés, porque después ya no puedes negociar.
 - **Medir el techo al centro.** La altura libre se mide en el punto más bajo, con lámparas y vigas incluidas.
-- **Suponer que cualquier inflable entra bajo techo.** Sólo el Castillo Baby y Gusanitos se instalan en interiores.
+- **Suponer que cualquier inflable entra bajo techo.** Sólo el Castillo Baby y Gusanitos pueden ir en interiores, y en Gusanitos se confirma al cotizar según la altura libre.
 - **Olvidar el horario de recolección.** Si hay otra fiesta después, el desmontaje también tiene hora.
 
 ¿Comparas el salón contra hacerla en casa? El [costo de una fiesta de princesas en tu jardín](/blog/cuanto-cuesta-fiesta-de-princesas-en-casa/) te da las partidas para comparar con números. Y si el salón tiene jardín y dudas entre dos modelos, compara las fichas del Castillo de Princesas y de [Dragones Rojos](/inflables/dragones-rojos/).

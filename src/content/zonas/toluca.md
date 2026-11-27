@@ -73,7 +73,7 @@ Si la fiesta es de bebés y niños de 1 a 3 años, con el Castillo Baby se puede
 |---|---|
 | Jardín amplio, muchos niños de 3 a 12 años | Barco Pirata o Extremo |
 | Fiesta de niña de 2 a 10 años en jardín | Castillo de Princesas |
-| Salón o espacio techado | Castillo Baby o Gusanitos |
+| Salón o espacio techado | Castillo Baby o Gusanitos (según altura libre, se confirma al cotizar) |
 | Evento formal con decoración clara | Castillo Blanco |
 
 ### Siguiente paso

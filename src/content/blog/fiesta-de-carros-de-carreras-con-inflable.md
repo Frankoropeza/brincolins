@@ -138,7 +138,7 @@ Si dudas entre el circuito y un brincolín tradicional, la comparación entre [c
 
 ### ¿Y si no cabe el Extremo?
 
-Si tu patio no tiene 8 m de largo libres con holgura, el [inflable Gusanitos](/inflables/gusanitos/) es la alternativa: túnel de entrada, zona de brinco y resbaladilla doble, 5 × 3 m de base, para niños de 2 a 8 años y apto para interiores. En la historia de la carrera, es el túnel de la pista. Puedes ver otros modelos que caben en patios medianos en la categoría de [inflables medianos](/inflables/medianos/).
+Si tu patio no tiene 8 m de largo libres con holgura, el [inflable Gusanitos](/inflables/gusanitos/) es la alternativa: túnel de entrada, zona de brinco y resbaladilla doble, 5 × 3 m de base, para niños de 2 a 8 años y que puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar). En la historia de la carrera, es el túnel de la pista. Puedes ver otros modelos que caben en patios medianos en la categoría de [inflables medianos](/inflables/medianos/).
 
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")

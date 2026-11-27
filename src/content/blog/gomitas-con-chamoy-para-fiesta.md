@@ -200,7 +200,7 @@ Nadie entra al inflable con gomitas, dulces, chicles ni comida. Brincar con una 
 
 ### Quién lo usa
 
-El [inflable Dragones Rojos](/inflables/dragones-rojos/) es para niños de 3 a 8 años, mide 5 × 3 × 2.80 m, tiene resbaladilla integrada y mallas laterales, y va en exterior: no se instala bajo techo. Si la fiesta es en salón o terraza techada, el [inflable Gusanitos](/inflables/gusanitos/) sí puede ir en interior: mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años y es un recorrido corto con túnel verde de entrada, zona de brinco bajo arcos y resbaladilla doble con dos gusanos. Funciona muy bien con grupos de edades mezcladas.
+El [inflable Dragones Rojos](/inflables/dragones-rojos/) es para niños de 3 a 8 años, mide 5 × 3 × 2.80 m, tiene resbaladilla integrada y mallas laterales, y va en exterior: no se instala bajo techo. Si la fiesta es en salón o terraza techada, el [inflable Gusanitos](/inflables/gusanitos/) puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar): mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años y es un recorrido corto con túnel verde de entrada, zona de brinco bajo arcos y resbaladilla doble con dos gusanos. Funciona muy bien con grupos de edades mezcladas.
 
 Ojo con el cruce de edades: los niños de 2 a 5 años brincan, pero sus gomitas van sin chamoy ni chile.
 
@@ -218,7 +218,7 @@ Un solo contacto: BRINCOLINS coordina el inflable y la fuente de chamoy de MEDED
 |---|---|---|
 | Fuente de chamoy | Esencial, 20 a 40 invitados | $3,200 más IVA |
 | Inflable | Dragones Rojos, 3 a 8 años, exterior | $1,600 neto por evento |
-| Inflable | Gusanitos, 2 a 8 años, interior o exterior | $1,600 neto por evento |
+| Inflable | Gusanitos, 2 a 8 años, exterior; interior según altura libre | $1,600 neto por evento |
 | Traslado | Según tu zona | Se confirma al cotizar |
 
 Los precios del inflable incluyen instalación y recolección; con factura se agrega 16 % de IVA. La fecha se aparta con 50 % de anticipo.

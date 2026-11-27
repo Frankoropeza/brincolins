@@ -108,7 +108,7 @@ El montaje es rápido si haces la preparación antes. La mañana de la fiesta: l
 Para no olvidar nada del resto del cumpleaños (platos, velas, encendedor, extensiones, bolsas de basura), usa la [lista de cosas para fiesta infantil](/blog/lista-de-cosas-para-fiesta-infantil-checklist/), que va por categorías y por días.
 
 ![Detalle de una mesa de botanas sencilla sobre mantel liso amarillo: tazones de vidrio iguales con cacahuate japonés, frituras de maíz, chicharrón de harina y pretzels, una canasta alta con palomitas, vasos transparentes con bastones de pepino, limones partidos y etiquetas en blanco, luz natural de tarde, encuadre en diagonal](/img/blog/mesa-de-botanas-sencilla/escena-1.avif "Seis botanas en recipientes iguales: la mesa se ve ordenada sin decoración extra")
-![Patio de una casa en la Ciudad de México con una mesa de botanas sencilla a la sombra de una pared, y al fondo, a varios metros sobre el piso del patio, el inflable Dragones Rojos con dos dragones rojos de tres metros, resbaladilla y mallas laterales, niños de espaldas fuera de foco](/img/blog/mesa-de-botanas-sencilla/escena-2.avif "Mesa contra la pared con sombra e inflable en el centro del patio, sin cruzar filas")
+![Patio de una casa en la Ciudad de México con una mesa de botanas sencilla a la sombra de una pared, y al fondo, a varios metros sobre el piso del patio, el inflable Dragones Rojos con dos dragones rojos, resbaladilla y mallas laterales, niños de espaldas fuera de foco](/img/blog/mesa-de-botanas-sencilla/escena-2.avif "Mesa contra la pared con sombra e inflable en el centro del patio, sin cruzar filas")
 
 ## ¿Cuánto calcular de cada botana para 30 invitados?
 
@@ -156,7 +156,7 @@ Una mesa sencilla y un inflable son la combinación más común en cumpleaños. 
 
 **Horarios.** La botana seca se abre desde la llegada. El inflable trabaja por turnos, con un adulto en la entrada que revisa que nadie entre con comida, dulces, chicles, paletas con palito ni vasos. Durante la comida y el pastel el inflable se cierra; después de comer, unos minutos de descanso antes de volver a brincar.
 
-**Quién lo usa.** El [inflable Dragones Rojos](/inflables/dragones-rojos/) mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años y tiene dos dragones de 3 m, resbaladilla integrada y mallas laterales; va en exterior, no bajo techo. El [inflable Gusanitos](/inflables/gusanitos/) mide 5 × 3 × 2.80 m y es para niños de 2 a 8 años: se entra por un túnel verde, se brinca bajo los arcos y se baja por una resbaladilla doble con dos gusanos. Gusanitos sí puede ir en interior, como un salón o una terraza techada, y la altura del lugar se confirma al cotizar; es buena opción si la fiesta es en salón o si hay niños de 2 años.
+**Quién lo usa.** El [inflable Dragones Rojos](/inflables/dragones-rojos/) mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años y tiene dos dragones, resbaladilla integrada y mallas laterales; va en exterior, no bajo techo. El [inflable Gusanitos](/inflables/gusanitos/) mide 5 × 3 × 2.80 m y es para niños de 2 a 8 años: se entra por un túnel verde, se brinca bajo los arcos y se baja por una resbaladilla doble con dos gusanos. Gusanitos sí puede ir en interior, como un salón o una terraza techada, y la altura del lugar se confirma al cotizar; es buena opción si la fiesta es en salón o si hay niños de 2 años.
 
 **Corriente.** El motor del inflable necesita un contacto de 110 V cercano y para él solo. No lo compartas en una extensión delgada con una máquina de palomitas, la bocina o el refrigerador. Si algo de la mesa necesita corriente, va en otro contacto.
 
@@ -169,7 +169,7 @@ Una mesa sencilla y un inflable son la combinación más común en cumpleaños. 
 
 Los precios del inflable son netos por evento, con instalación y recolección; con factura se agrega 16 % de IVA. La fecha se aparta con 50 % de anticipo.
 
-En zonas con casas de patio y salones de fiestas pequeños, como en la [renta de inflables en Iztacalco](/cobertura/iztacalco/), Gusanitos suele resolver los espacios techados y Dragones Rojos los patios abiertos.
+En zonas con casas de patio y salones de fiestas pequeños, como en la [renta de inflables en Iztacalco](/cobertura/iztacalco/), Gusanitos suele resolver los espacios techados con altura libre suficiente (se confirma al cotizar) y Dragones Rojos los patios abiertos.
 
 ## ¿Qué errores evitar en una mesa de botanas sencilla?
 

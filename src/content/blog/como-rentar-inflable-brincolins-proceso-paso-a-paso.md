@@ -67,7 +67,7 @@ Con esas tres respuestas podemos orientarte en pocos minutos.
 
 ## ¿Qué espacio y qué conexión eléctrica necesitas?
 
-**El espacio.** Cada inflable tiene dimensiones específicas y necesitas **al menos 1 metro adicional en cada lado** para que los niños suban y bajen con seguridad. Mide largo, ancho y altura disponibles; en interiores manda la altura, y solo el Castillo Baby y el Gusanitos entran bajo techo. En exterior, verifica que no haya ramas bajas ni cables. Lo más rápido es mandar fotos del espacio por WhatsApp. Las medidas de cada modelo están en la [tabla de medidas de inflables](/blog/medidas-de-inflables-para-fiestas-tabla/).
+**El espacio.** Cada inflable tiene dimensiones específicas y necesitas **al menos 1 metro adicional en cada lado** para que los niños suban y bajen con seguridad. Mide largo, ancho y altura disponibles; en interiores manda la altura, y solo el Castillo Baby y el Gusanitos pueden entrar bajo techo, y en el Gusanitos se confirma al cotizar según la altura libre. En exterior, verifica que no haya ramas bajas ni cables. Lo más rápido es mandar fotos del espacio por WhatsApp. Las medidas de cada modelo están en la [tabla de medidas de inflables](/blog/medidas-de-inflables-para-fiestas-tabla/).
 
 **La luz.** Todos los inflables necesitan electricidad para el soplador:
 

@@ -122,7 +122,7 @@ La selección completa para espacios reducidos está en el [catálogo de inflabl
 
 El Gusanitos mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años, se instala en 15 a 30 minutos y cuesta $1,600 por evento. Su forma alargada se acomoda en patios angostos y jardines entre bardas. Tiene túnel de entrada, zona de brinco bajo arcos y resbaladilla doble; si dudas entre tipos de inflable, lee la [comparativa entre circuito y brincolín](/blog/circuito-de-tuneles-vs-brincolin/).
 
-¿Tu patio tiene volado o techo? El Gusanitos también es apto para interiores. Para esos casos, sobre todo en temporada de lluvias, revisa la guía de [inflable bajo techo cuando llueve](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/).
+¿Tu patio tiene volado o techo? El Gusanitos también puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar). Para esos casos, sobre todo en temporada de lluvias, revisa la guía de [inflable bajo techo cuando llueve](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/).
 
 ### Castillo Baby: la mitad de largo
 

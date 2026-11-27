@@ -152,7 +152,7 @@ La mesa y el inflable son las dos cosas que más atraen a los niños. Si se colo
 
 Para esta mesa, los dos modelos que mejor funcionan son:
 
-- El [inflable Dragones Rojos](/inflables/dragones-rojos/): mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años, tiene dos dragones de 3 metros, resbaladilla integrada y mallas laterales. Va solo en exterior. Hace pareja natural con una mesa en rojo, amarillo y negro, con gomitas de colores fuertes.
+- El [inflable Dragones Rojos](/inflables/dragones-rojos/): mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años, tiene dos dragones, resbaladilla integrada y mallas laterales. Va solo en exterior. Hace pareja natural con una mesa en rojo, amarillo y negro, con gomitas de colores fuertes.
 - El [inflable Castillo de Princesas](/inflables/castillo-princesas/): mide 5 × 3.30 × 3 m, es para niños de 2 a 10 años, en rosa y azul turquesa con torres, resbaladilla y mallas. También va solo en exterior. Acompaña bien una mesa en rosa palo, lila y blanco con malvaviscos y galletas de coronas.
 
 Ninguno de los dos va bajo techo: necesitan jardín, patio o terraza descubierta, con superficie plana.

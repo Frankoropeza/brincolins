@@ -147,7 +147,7 @@ Dinosaurios, palmeras y animales salvajes. El [inflable Jungla](/inflables/mini-
 
 ### Dragones y caballeros
 
-El inflable Dragones Rojos, de 3 a 8 años, con dos dragones de 3 m y resbaladilla, convierte el patio en un castillo medieval.
+El inflable Dragones Rojos, de 3 a 8 años, con dos dragones y resbaladilla, convierte el patio en un castillo medieval.
 
 - **Paleta:** rojo, dorado y gris piedra.
 - **Decoración clave:** escudos de cartón, banderines medievales y espadas de espuma.

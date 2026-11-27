@@ -36,7 +36,7 @@ faqs:
   - question: "¿Cómo organizo los turnos si hay niños nerviosos y niños muy activos?"
     answer: "Abre primero un turno pequeño y tranquilo, con edades cercanas y una persona adulta observando la entrada y la resbaladilla. Después deja pasar al grupo más activo. Mantén una opción paralela, como dibujo o burbujas, para que nadie tenga que esperar dentro de la fila ni entrar sólo porque los demás lo hacen."
   - question: "¿Gusanitos se puede instalar bajo techo?"
-    answer: "Sí, Gusanitos es apto para interiores; si cabe en tu lugar se confirma al cotizar, según la altura hasta el punto más bajo del techo. También requiere piso plano, despejado y sin objetos punzantes, además de una toma de 110 V a menos de 20 m. El espacio y la ruta de acceso se confirman al cotizar."
+    answer: "Puede ir bajo techo si la altura libre lo permite; si cabe en tu lugar se confirma al cotizar, según la altura hasta el punto más bajo del techo. También requiere piso plano, despejado y sin objetos punzantes, además de una toma de 110 V a menos de 20 m. El espacio y la ruta de acceso se confirman al cotizar."
 ---
 
 Si hay un **niño con miedo al inflable**, no lo metas ni lo convenzas con presión. Deja que observe, pregúntale qué le inquieta y ofrécele una prueba breve con salida fácil. El [inflable Gusanitos, de recorrido corto](/inflables/gusanitos/) para 2 a 8 años, puede ayudar porque la entrada y la salida se ven desde fuera: un túnel para entrar y una resbaladilla para bajar. Entrar siempre es decisión del niño.

@@ -7,7 +7,7 @@
  * y el contenido editorial de data/productos.ts. Las URLs no cambian:
  * /inflables/<slug>/ se genera igual que antes.
  */
-import { INFLABLES, getSpecRows, REQ_POWER, REQ_SURFACE, REQ_ADULT, PRICE_NOTE_LONG } from "@/data/inflables";
+import { INFLABLES, getSpecRows, interiorTexto, REQ_POWER, REQ_SURFACE, REQ_ADULT, PRICE_NOTE_LONG } from "@/data/inflables";
 import { PRODUCTOS_PAGINAS } from "@/data/productos";
 import PageLayout from "@/layouts/PageLayout.astro";
 import QuickNav from "@/components/QuickNav.astro";
@@ -179,7 +179,7 @@ const sidebarIndice = [
           <div class="hero__specs">
             <span class="hero__spec">Medidas: {canon.size}</span>
             <span class="hero__spec">Edad: {canon.ages}</span>
-            <span class="hero__spec">{canon.indoor ? "Apto bajo techo" : "Para exterior"}</span>
+            <span class="hero__spec">{interiorTexto(canon, "chip")}</span>
             <span class="hero__spec">{canon.price} MXN, 4 a 6 horas</span>
           </div>
           <div class="hero__ctas">
@@ -231,7 +231,7 @@ const sidebarIndice = [
         copy2={canon.indoor
           ? (alturaConCifra
             ? `Con ${canon.heightClearance} de altura libre, es uno de los dos modelos aptos para bajo techo: funciona en salones, terrazas cubiertas y departamentos cuyo techo alcance esa altura.`
-            : `Es uno de los dos modelos aptos para bajo techo. La instalación en interiores se confirma al cotizar según la altura y las condiciones del lugar: mándanos la altura del techo, medida al punto más bajo.`)
+            : `Puede ir bajo techo sólo si la altura libre del lugar lo permite: la instalación en interiores se confirma al cotizar según la altura libre y las condiciones del lugar. Mándanos la altura del techo, medida al punto más bajo.`)
           : `Por su altura necesita instalarse al aire libre o en un salón con techo alto. Si tu evento es bajo techo, compara la altura del techo con la altura del modelo y confirma el espacio de instalación al cotizar.`}
       />
 
@@ -281,7 +281,7 @@ const sidebarIndice = [
             <h2 class="pq__title">¿Para quién es {elN}?</h2>
             <ul class="pq__chips" role="list">
               <li>{canon.ages}</li>
-              <li>{canon.indoor ? "Apto bajo techo" : "Para exterior"}</li>
+              <li>{interiorTexto(canon, "chip")}</li>
               <li>Montaje en {canon.installTime}</li>
             </ul>
             <p>{detalle.paraQuien}</p>

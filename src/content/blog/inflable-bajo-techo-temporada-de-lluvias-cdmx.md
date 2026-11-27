@@ -22,7 +22,7 @@ tags:
   - "gusanitos"
 faqs:
   - question: "¿Qué inflable se puede poner dentro de una casa?"
-    answer: "Sólo dos modelos del catálogo son aptos para interiores: el Gusanitos, para niños de 2 a 8 años, y el Castillo Baby, para niños de 1 a 3 años. El Castillo Baby pide 3.2 m de altura libre en toda el área de instalación; en el Gusanitos se confirma según la altura del lugar al cotizar. Los otros seis modelos se instalan únicamente al aire libre."
+    answer: "Sólo dos modelos del catálogo pueden ir en interiores: el Gusanitos, para niños de 2 a 8 años, y el Castillo Baby, para niños de 1 a 3 años. El Castillo Baby pide 3.2 m de altura libre en toda el área de instalación; en el Gusanitos se confirma según la altura del lugar al cotizar. Los otros seis modelos se instalan únicamente al aire libre."
   - question: "¿Se puede instalar un inflable dentro de una carpa?"
     answer: "Sí, siempre que la carpa deje la altura libre del modelo en las orillas y bajo los travesaños, no sólo en el pico central. La carpa se renta con otro proveedor; pídele esa medida y compártela al cotizar para confirmar que el inflable entra sin rozar la lona."
   - question: "¿Cuándo es la temporada de lluvias en la Ciudad de México?"
@@ -32,7 +32,7 @@ faqs:
   - question: "¿Qué superficie necesita un inflable en interiores?"
     answer: "Una superficie plana y despejada, sin vidrio ni objetos punzantes. El concreto de un garage, la loseta de una terraza o el piso de un salón funcionan bien si están limpios y sin desniveles. Si hay un escalón o una jardinera empotrada, descríbelo al cotizar."
   - question: "¿Puedo rentar dos inflables para el mismo espacio techado?"
-    answer: "Sí, cuando el espacio lo permite. El Gusanitos y el Castillo Baby son los dos aptos para interiores, así que pueden compartir techo y cubrir juntos de 1 a 8 años. La altura y el espacio libre que necesita cada uno se confirman al cotizar con tus medidas."
+    answer: "Sí, cuando el espacio lo permite. El Gusanitos y el Castillo Baby son los dos que pueden ir en interiores, así que pueden compartir techo y cubrir juntos de 1 a 8 años. La altura y el espacio libre que necesita cada uno se confirman al cotizar con tus medidas."
 ---
 
 Para la temporada de lluvias en CDMX, el inflable bajo techo indicado es el Gusanitos (2 a 8 años, $1,600) o el Castillo Baby (1 a 3 años, $1,400). Los dos piden una toma de 110 V a menos de 20 m y piso plano; el Castillo Baby necesita 3.2 m de altura libre medidos en el punto más bajo del techo, y en el Gusanitos la altura se confirma según el lugar al cotizar. Los otros seis modelos son solo para exterior.
@@ -76,7 +76,7 @@ Fíjate en la Jungla. Es más baja que el Gusanitos y aun así va sólo al aire 
 
 ### Gusanitos: túnel, brinco y resbaladilla bajo techo
 
-El [Gusanitos, el recorrido corto que entra bajo techo](/inflables/gusanitos/), mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años y se instala en 20 minutos. Los niños entran por un túnel verde, brincan bajo arcos morados y turquesa y bajan por una resbaladilla doble con dos gusanos amarillos. Bajo techo eso ayuda, porque el grupo se reparte a lo largo de sus 5 m en lugar de amontonarse en un solo punto.
+El [Gusanitos, el recorrido corto para bajo techo](/inflables/gusanitos/), mide 5 × 3 × 2.80 m (su instalación en interior se confirma al cotizar según la altura libre del lugar), es para niños de 2 a 8 años y se instala en 20 minutos. Los niños entran por un túnel verde, brincan bajo arcos morados y turquesa y bajan por una resbaladilla doble con dos gusanos amarillos. Bajo techo eso ayuda, porque el grupo se reparte a lo largo de sus 5 m en lugar de amontonarse en un solo punto.
 
 También funciona con grupos de edades mezcladas, que es justo lo que junta una fiesta familiar en casa. Si tu lista va de primos de 2 años a compañeros de 8, organiza turnos por edad antes de armar el programa. También es el inflable que mejor encaja en una [pijamada infantil con inflable bajo techo](/blog/pijamada-infantil-con-inflable-ideas/), siempre usado por la tarde y recogido antes de dormir.
 

@@ -49,7 +49,7 @@ Una opción práctica es la casa de algún familiar con jardín, o el área com�
 
 ### Lluvia y temporada
 
-De junio a septiembre llueve casi todas las tardes en el Valle de México y los patios empedrados del centro se vuelven resbalosos. Si tu fiesta cae en esos meses, programa el inflable en la mañana o busca un espacio techado con altura suficiente. Los modelos aptos bajo techo son el Castillo Baby y los Gusanitos; están en la categoría de [inflables para interiores](/inflables/para-interiores/).
+De junio a septiembre llueve casi todas las tardes en el Valle de México y los patios empedrados del centro se vuelven resbalosos. Si tu fiesta cae en esos meses, programa el inflable en la mañana o busca un espacio techado con altura suficiente. Los modelos que pueden ir bajo techo son el Castillo Baby y los Gusanitos (en los Gusanitos se confirma al cotizar según la altura libre del lugar); están en la categoría de [inflables para interiores](/inflables/para-interiores/).
 
 ### Cómo elegir rápido
 

@@ -103,7 +103,7 @@ No es lo mismo vestir a un bebé que gatea en el inflable chico que a un niño d
 - **De 7 a 9 años:** ropa deportiva o casual con elástico. Si hay resbaladilla alta, el pantalón largo protege de raspones en las rodillas.
 - **De 10 a 12 años:** les importa cómo se ven. Mezclilla suave, pants de moda o short con playera funcionan. Recuérdales vaciar las bolsas: a esta edad ya traen celular.
 
-Si el festejado o los invitados están en la primera infancia, un inflable como [Gusanitos, para niños de 2 a 8 años](/inflables/gusanitos/), apto para interiores, funciona bien. Para niños más grandes que buscan retos, el [circuito Extremo](/inflables/extremo/) pide ropa que permita trepar y deslizarse, con pantalón largo de preferencia. Todos los modelos por edad están en la categoría de [inflables para niños](/inflables/para-ninos/).
+Si el festejado o los invitados están en la primera infancia, un inflable como [Gusanitos, para niños de 2 a 8 años](/inflables/gusanitos/), que puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar), funciona bien. Para niños más grandes que buscan retos, el [circuito Extremo](/inflables/extremo/) pide ropa que permita trepar y deslizarse, con pantalón largo de preferencia. Todos los modelos por edad están en la categoría de [inflables para niños](/inflables/para-ninos/).
 
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")
