@@ -151,7 +151,7 @@ export const INFLABLES: Inflable[] = [
     capacity:    "Se confirma al cotizar",
     installTime: "20 minutos",
     image:       "/img/inflables/gusanitos.avif",
-    description: "El inflable Gusanitos es un recorrido corto: los niños entran por un túnel verde, brincan bajo los arcos y bajan por una resbaladilla doble con dos gusanos sonrientes. Con 5 metros de largo es el de mayor alcance del catálogo mediano y funciona muy bien con grupos de edades mezcladas.",
+    description: "El inflable Gusanitos es un recorrido corto: los niños entran por un túnel verde, brincan bajo los arcos y bajan por una resbaladilla doble con dos gusanos sonrientes. Mide 5 metros de largo, como los demás modelos medianos, y funciona muy bien con grupos de edades mezcladas.",
     category:    "mediano",
     active:      true,
     gallery: [
@@ -263,7 +263,7 @@ export const BADGE: Record<string, { label: string; color: string }> = {
   "mini-jungla":        { label: "Aventura",     color: "jungla"    },
   "gusanitos":          { label: "Tropical",     color: "jungla"    },
   "mini-castillo":      { label: "Para bebés",   color: "castillo"  },
-  "barco-pirata":       { label: "El más grande", color: "pirata"   },
+  "barco-pirata":       { label: "Pirata",       color: "pirata"   },
   "extremo":            { label: "Obstáculos",   color: "extremo"   },
   "castillo-blanco":    { label: "Bodas y XV",   color: "bodas"     },
 };
