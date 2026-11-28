@@ -8,7 +8,7 @@
  *  - Cada función devuelve un objeto listo para JSON.stringify().
  */
 
-import { SITE_URL, SITE_NAME, PHONE_TEL, EMAIL, SAME_AS } from "@/data/site";
+import { SITE_URL, SITE_NAME, PHONE_TEL, SAME_AS } from "@/data/site";
 
 const SITE = SITE_URL;
 const LOGO = `${SITE}/img/brincolins-logo.png`;
@@ -57,7 +57,6 @@ export function buildOrganizationSchema() {
     "logo": { "@type": "ImageObject", "url": LOGO },
     "description": "Renta de inflables para fiestas infantiles en CDMX y Estado de México. Más de 20 años de experiencia. Entrega, instalación y recolección incluidas.",
     "telephone": PHONE_TEL,
-    "email": EMAIL,
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Ciudad de México",
@@ -89,7 +88,6 @@ export function buildLocalBusinessSchema() {
     "image": OG,
     "description": "Empresa líder en renta de inflables y brincolines para fiestas infantiles en CDMX y Estado de México. Más de 20 años de experiencia, entrega e instalación incluida.",
     "telephone": PHONE_TEL,
-    "email": EMAIL,
     "priceRange": "$1400-$2600",
     "currenciesAccepted": "MXN",
     "paymentAccepted": "Transferencia, Tarjeta, Efectivo",

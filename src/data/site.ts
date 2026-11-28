@@ -9,7 +9,8 @@ export const SITE_NAME  = "BRINCOLINS";
 export const PHONE      = "55 3128 1706";
 export const PHONE_TEL  = "+525531281706";   // formato tel: / schema
 export const WHATSAPP   = "525531281706";  // E.164 sin "+" — WhatsApp exige código de país
-export const EMAIL      = "info@brincolins.com";
+// Sin EMAIL: brincolins.com no tiene registro MX (verificado 2026-11-27); un correo en ese
+// dominio se pierde. Canales vigentes: teléfono, WhatsApp y formulario.
 
 /* ──────────────────────────────────────────────────────────────
    Captura de leads — Web3Forms

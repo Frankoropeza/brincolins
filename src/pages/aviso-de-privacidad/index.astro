@@ -1,6 +1,6 @@
 ---
 import LegalLayout from "@/components/LegalLayout.astro";
-import { EMAIL, PHONE, PHONE_TEL } from "@/data/site";
+import { PHONE, PHONE_TEL } from "@/data/site";
 
 const title = "Aviso de privacidad de BRINCOLINS";
 const description = "Aviso de privacidad de BRINCOLINS: qué datos personales recabamos al cotizar la renta de un inflable, para qué los usamos y cómo ejercer tus derechos ARCO.";
@@ -27,7 +27,6 @@ const description = "Aviso de privacidad de BRINCOLINS: qué datos personales re
     Puedes contactarnos para cualquier asunto relacionado con tus datos personales en:
   </p>
   <ul>
-    <li>Correo: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
     <li>Teléfono y WhatsApp: <a href={`tel:${PHONE_TEL}`}>{PHONE}</a></li>
   </ul>
 
@@ -59,7 +58,7 @@ const description = "Aviso de privacidad de BRINCOLINS: qué datos personales re
     Adicionalmente, y sólo si no te opones, podemos usar tus datos de contacto para
     recordarte fechas próximas o informarte de promociones. <strong>Puedes negarte a
     estas finalidades secundarias en cualquier momento</strong> respondiendo "BAJA" a
-    cualquier mensaje o escribiéndonos a <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. Negarte
+    cualquier mensaje o escribiéndonos al WhatsApp <a href={`tel:${PHONE_TEL}`}>{PHONE}</a>. Negarte
     no afecta el servicio que contrataste.
   </p>
 
@@ -104,9 +103,9 @@ const description = "Aviso de privacidad de BRINCOLINS: qué datos personales re
 
   <div class="legal-key">
     <p>
-      <strong>Cómo ejercer tus derechos:</strong> escríbenos a
-      <a href={`mailto:${EMAIL}`}>{EMAIL}</a> o al WhatsApp
-      <a href={`tel:${PHONE_TEL}`}>{PHONE}</a> indicando qué derecho quieres ejercer y
+      <strong>Cómo ejercer tus derechos:</strong> escríbenos al WhatsApp
+      <a href={`tel:${PHONE_TEL}`}>{PHONE}</a> o envía tu solicitud desde el
+      <a href="/contacto/">formulario de contacto</a> indicando qué derecho quieres ejercer y
       sobre qué datos. Para poder atenderte necesitamos verificar tu identidad, así que
       te pediremos confirmar el número de teléfono con el que nos contactaste.
       <strong>Te respondemos en un máximo de 20 días hábiles</strong> y el trámite es gratuito.

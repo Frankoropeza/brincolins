@@ -4,13 +4,11 @@ import { WHATSAPP, PHONE_TEL, SOCIAL_PROFILES } from '../data/site';
 export interface Props {
   phone?: string;
   whatsapp?: string;
-  email?: string;
 }
 
 const {
   phone = "55 3128 1706",
   whatsapp = WHATSAPP,
-  email = "info@brincolins.com",
 } = Astro.props;
 
 const waHref = `https://wa.me/${whatsapp}?text=${encodeURIComponent("Hola BRINCOLINS, quiero información sobre renta de inflables.")}`;
@@ -46,10 +44,6 @@ const socials = [
         <div class="footer__contact-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
           <a href={waHref} target="_blank" rel="nofollow noopener noreferrer">WhatsApp: {phone}</a>
-        </div>
-        <div class="footer__contact-item">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-mail"/></svg>
-          <a href={`mailto:${email}`} data-noptimize="1"><Fragment set:html={`<!--email_off-->${email}<!--/email_off-->`} /></a>
         </div>
         <div class="footer__contact-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-clock"/></svg>
