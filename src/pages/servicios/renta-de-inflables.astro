@@ -39,7 +39,8 @@ const proceso = [
   { n: "1", img: "/img/proceso/proceso-elige-inflable.avif", title: "Elige tu inflable", desc: "Explora el catálogo y selecciona el inflable ideal para tu fiesta, edad y espacio disponible." },
   { n: "2", img: "/img/proceso/proceso-cotiza-whatsapp.avif", title: "Cotiza por WhatsApp", desc: "Envíanos fecha, dirección y modelo. Te respondemos con precio y disponibilidad en minutos." },
   { n: "3", img: "/img/proceso/proceso-aparta-fecha.avif", title: "Aparta tu fecha", desc: "Reserva con un anticipo del 50%. Aceptamos transferencia, depósito y efectivo." },
-  { n: "4", img: "/img/proceso/proceso-disfruta-fiesta.avif", title: "Disfruta tu fiesta", desc: "Llegamos puntuales, instalamos todo y al terminar recogemos. Tú solo disfruta el evento." },
+  // origen: ilustración generada con IA (Codex), 2026-11-30 — renta-inflable-instalacion-motor-jardin
+  { n: "4", img: "/img/proceso/renta-inflable-instalacion-motor-jardin.avif", alt: "Instalador conectando el motor de un inflable genérico con resbaladilla sobre lona en el jardín de una casa", title: "Disfruta tu fiesta", desc: "Llegamos puntuales, instalamos todo y al terminar recogemos. Tú solo disfruta el evento." },
 ];
 
 const pricingPackages = [
@@ -250,7 +251,7 @@ const faqs = [
         {proceso.map(p => (
           <div class="why-card">
             <div class="why-card__img">
-              <img class="img-cover" src={p.img} alt={p.title} width="400" height="225" loading="lazy" />
+              <img class="img-cover" src={p.img} alt={p.alt ?? p.title} width="400" height="225" loading="lazy" />
               <span class="proc-num">{p.n}</span>
             </div>
             <div class="why-card__body">

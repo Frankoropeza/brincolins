@@ -95,6 +95,8 @@ export interface Categoria {
   color:       string;
   /** Imagen representativa para la tarjeta del hub */
   image:       string;
+  /** Alt de la imagen de la tarjeta (opcional; sin él la tarjeta usa alt vacío) */
+  imageAlt?:   string;
 }
 
 export const CATEGORIAS: Categoria[] = [
@@ -151,7 +153,9 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "publico",
     prioridad: 1,
     color: "castillo",
-    image: "/img/inflables/dragones-rojos.avif",
+    // origen: ilustración generada con IA (Codex), 2026-11-30 — inflables-para-ninos-jardin-fiesta (inflable genérico, no es un modelo del catálogo)
+    image: "/img/inflables/categorias/inflables-para-ninos-jardin-fiesta.avif",
+    imageAlt: "Inflable genérico pequeño de colores lisos en el jardín de una casa durante una fiesta infantil",
   },
   {
     slug: "castillos",
@@ -204,7 +208,9 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "tipo",
     prioridad: 1,
     color: "princesas",
-    image: "/img/inflables/castillo-princesas.avif",
+    // origen: ilustración generada con IA (Codex), 2026-11-30 — castillo-inflable-torres-redondas-jardin (inflable genérico, no es un modelo del catálogo)
+    image: "/img/inflables/categorias/castillo-inflable-torres-redondas-jardin.avif",
+    imageAlt: "Castillo inflable genérico rosa y azul con torres de punta en el jardín de una casa",
   },
   {
     slug: "grandes",
@@ -257,7 +263,9 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "tamano",
     prioridad: 1,
     color: "pirata",
-    image: "/img/inflables/barco-pirata.avif",
+    // origen: ilustración generada con IA (Codex), 2026-11-30 — inflable-grande-generico-jardin-amplio (inflable genérico, no es un modelo del catálogo)
+    image: "/img/inflables/categorias/inflable-grande-generico-jardin-amplio.avif",
+    imageAlt: "Inflable grande genérico con doble carril de resbaladilla en un jardín amplio",
   },
   {
     slug: "para-adultos",
@@ -472,7 +480,9 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "publico",
     prioridad: 2,
     color: "castillo",
-    image: "/img/inflables/gusanitos.avif",
+    // origen: ilustración generada con IA (Codex), 2026-11-30 — inflable-para-interiores-salon-techo-bajo (inflable genérico, no es un modelo del catálogo)
+    image: "/img/inflables/categorias/inflable-para-interiores-salon-techo-bajo.avif",
+    imageAlt: "Inflable genérico de baja altura con resbaladilla bajo el techo de una terraza cubierta",
   },
   {
     slug: "brincolines",
@@ -527,7 +537,9 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "tipo",
     prioridad: 2,
     color: "castillo",
-    image: "/img/inflables/castillo-blanco.avif",
+    // origen: ilustración generada con IA (Codex), 2026-11-30 — brincolin-inflable-cubo-patio (inflable genérico, no es un modelo del catálogo)
+    image: "/img/inflables/categorias/brincolin-inflable-cubo-patio.avif",
+    imageAlt: "Brincolín inflable tipo cubo con redes laterales en un patio de concreto con plantas",
   },
 
   /* ─────────────────── P3 ─────────────────── */
@@ -582,7 +594,9 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "tamano",
     prioridad: 3,
     color: "jungla",
-    image: "/img/inflables/mini-jungla.avif",
+    // origen: ilustración generada con IA (Codex), 2026-11-30 — inflable-mediano-resbaladilla-jardin (inflable genérico, no es un modelo del catálogo)
+    image: "/img/inflables/categorias/inflable-mediano-resbaladilla-jardin.avif",
+    imageAlt: "Inflable mediano genérico con área de brinco y resbaladilla en un jardín",
   },
   {
     slug: "con-obstaculos",
@@ -635,7 +649,9 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "tipo",
     prioridad: 3,
     color: "extremo",
-    image: "/img/inflables/extremo.avif",
+    // origen: ilustración generada con IA (Codex), 2026-11-30 — inflable-circuito-obstaculos-generico (inflable genérico, no es un modelo del catálogo)
+    image: "/img/inflables/categorias/inflable-circuito-obstaculos-generico.avif",
+    imageAlt: "Inflable de circuito de obstáculos genérico con túnel y postes en el jardín de una casa",
   },
   {
     slug: "tematicos",

@@ -34,7 +34,7 @@ const tarjetas = CATEGORIAS.map((c) => {
   const desde = items.length
     ? items.reduce((m, i) => (i.priceNumber < m.priceNumber ? i : m)).price
     : "";
-  return { cat: c, destacados: items.slice(0, 3), total: items.length, desde, image: c.image };
+  return { cat: c, destacados: items.slice(0, 3), total: items.length, desde, image: c.image, imageAlt: c.imageAlt ?? "" };
 });
 
 const faqs = [
@@ -168,10 +168,10 @@ const hubSchema = {
       />
 
       <div class="cat-grid">
-        {tarjetas.map(({ cat, destacados, total, desde, image }) => (
+        {tarjetas.map(({ cat, destacados, total, desde, image, imageAlt }) => (
           <article class={`cat-card cat-card--${cat.color}`}>
             <a class="cat-card__media" href={`/inflables/${cat.slug}/`} tabindex="-1" aria-hidden="true">
-              <ResponsiveInflatableImage src={image} alt="" loading="lazy" width={720} height={405} sizes="(max-width: 430px) calc(100vw - 2rem), (max-width: 1024px) calc((100vw - 6rem) / 2), 378px" />
+              <ResponsiveInflatableImage src={image} alt={imageAlt} loading="lazy" width={720} height={405} sizes="(max-width: 430px) calc(100vw - 2rem), (max-width: 1024px) calc((100vw - 6rem) / 2), 378px" />
               <span class="cat-card__badge">{cat.badge}</span>
             </a>
             <div class="cat-card__body">
