@@ -166,7 +166,7 @@ El inflable es para uso en seco: con lluvia, granizo, tormenta eléctrica o vien
 
 El costo de una fiesta en jardín depende del tamaño del evento y de lo que elijas. Los presupuestos que mejor funcionan no son los más altos, sino los mejor repartidos.
 
-Los precios de inflable son netos: si necesitas factura se agrega 16% de IVA. En municipios del Edomex el envío va de $150 a $600 y en algunas alcaldías del sur y oriente de la CDMX de $100 a $200, según la distancia. Consulta el cargo de tu zona en la [página de cobertura](/cobertura/).
+Los precios de inflable son netos: si necesitas factura se agrega 16% de IVA. En municipios del Edomex el envío va de $150 a $600 y en algunas alcaldías del sur y oriente de la CDMX de $100 a $200, según la distancia. Consulta el cargo de tu zona en [Zonas de cobertura de renta de inflables](/cobertura/).
 
 | Concepto | Fiesta íntima (hasta 25 invitados) | Fiesta mediana (25 a 50) | Fiesta grande (más de 50) |
 |---|---|---|---|

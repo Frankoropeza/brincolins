@@ -142,7 +142,7 @@ Tu piso tiene que estar parejo, sin piedras, sin pendiente y sin agua. Si tienes
 
 ### En salón o bajo techo
 
-El Castillo Baby pide 3.2 m de altura libre, medidos hasta el punto más bajo, incluidas lámparas y trabes. Si vas a hacer la recepción en casa, la guía para [saber si tu techo da para un inflable](/blog/inflable-para-departamento-altura-techo-cdmx/) explica dónde medir y qué hacer si no alcanza. ¿Tu salón es rentado? Pregunta al encargado si permite inflables antes de pagar el lugar.
+El Castillo Baby pide 3.2 m de altura libre, medidos hasta el punto más bajo, incluidas lámparas y trabes. Si vas a hacer la recepción en casa, la guía [Inflable para departamento en CDMX: cómo saber si cabe según la altura de tu techo](/blog/inflable-para-departamento-altura-techo-cdmx/) explica dónde medir y qué hacer si no alcanza. ¿Tu salón es rentado? Pregunta al encargado si permite inflables antes de pagar el lugar.
 
 ## ¿Y si llueve o hace frío el día del bautizo?
 

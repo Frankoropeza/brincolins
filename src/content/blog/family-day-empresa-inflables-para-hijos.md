@@ -84,7 +84,7 @@ La conclusión te cabe en dos líneas. ¿Tu venue es exterior? Extremo más Cast
 
 ### Extremo: el eje del área infantil
 
-Es un circuito de 8 metros con pista de obstáculos, tobogán doble y doble carril para competencias. Permite carreras entre los hijos de distintas áreas y mueve la fila rápido. Se instala en 30 minutos. La galería y lo que incluye la renta están en la [ficha técnica del circuito Extremo](/inflables/extremo/).
+Es un circuito de 8 metros con pista de obstáculos, tobogán doble y doble carril para competencias. Permite carreras entre los hijos de distintas áreas y mueve la fila rápido. Se instala en 30 minutos. La galería y lo que incluye la renta están en la ficha técnica del [circuito Extremo](/inflables/extremo/).
 
 ![Pista larga del Extremo sobre pasto para el family day de una empresa, con edificios al fondo](/img/inflables/extremo/extremo-pista-obstaculos.avif)
 ![Inflable Extremo instalado sobre lona en el patio de cemento de una casa](/img/inflables/extremo/extremo-patio-cochera.avif "Extremo en un patio de cemento, sobre lona")

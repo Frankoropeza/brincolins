@@ -71,7 +71,7 @@ Si tu festejado quiere una temática con más historia, la [fiesta ninja con est
 
 Porque convierte la atracción en competencia y tú no tienes que inventar nada. Dos niños arrancan al mismo tiempo, cada uno por su carril, cruzan la pista de obstáculos y bajan por el tobogán doble. Gana quien toca el piso primero. Así de claro.
 
-El Extremo mide **8 × 4.5 × 3.50 m**, pide **4.5 m de altura libre**, se instala en **30 minutos** y es sólo para exterior. Su rango es de **3 a 12 años**, así que el grupo de 5.º cae justo en la parte alta, donde el formato competitivo rinde más: ya tienen coordinación para el recorrido completo y les importa el resultado. Las fotos y lo que incluye la renta las tienes en la [ficha del circuito Extremo](/inflables/extremo/).
+El Extremo mide **8 × 4.5 × 3.50 m**, pide **4.5 m de altura libre**, se instala en **30 minutos** y es sólo para exterior. Su rango es de **3 a 12 años**, así que el grupo de 5.º cae justo en la parte alta, donde el formato competitivo rinde más: ya tienen coordinación para el recorrido completo y les importa el resultado. Las fotos y lo que incluye la renta las tienes en la ficha del [circuito Extremo](/inflables/extremo/).
 
 ![Frente del Extremo para una fiesta de 10 años, con dos túneles, tobogán azul y arcos morados](/img/inflables/extremo/extremo-carrera-cdmx.avif)
 ![Inflable Extremo instalado sobre lona en el patio de cemento de una casa](/img/inflables/extremo/extremo-patio-cochera.avif "Extremo en un patio de cemento, sobre lona")

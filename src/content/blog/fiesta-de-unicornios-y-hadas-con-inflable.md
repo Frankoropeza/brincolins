@@ -226,7 +226,7 @@ El [Castillo Blanco para bodas, bautizos y XV años](/inflables/castillo-blanco/
 ![Inflable Castillo Blanco instalado en un jardín de eventos junto a las mesas de la fiesta](/img/inflables/castillo-blanco/castillo-blanco-jardin-eventos.avif "Castillo Blanco en un jardín de eventos")
 ![Inflable Castillo Blanco instalado en el jardín de una casa en CDMX](/img/inflables/castillo-blanco/castillo-blanco-jardin-casa.avif "Castillo Blanco en el jardín de una casa")
 
-¿Dudas entre los tres castillos del catálogo? La [tabla de los castillos rosa, blanco y para bebés](/blog/castillos-inflables-comparativa-princesas-blanco-baby/) los pone lado a lado por tipo de evento. Y si dudas entre el castillo rosa y el modelo rojo, compara edades y altura en la [ficha de Dragones Rojos](/inflables/dragones-rojos/): es de 3 a 8 años y pide 4.5 m libres.
+¿Dudas entre los tres castillos del catálogo? La [tabla de los castillos rosa, blanco y para bebés](/blog/castillos-inflables-comparativa-princesas-blanco-baby/) los pone lado a lado por tipo de evento. Y si dudas entre el castillo rosa y el modelo rojo, compara edades y altura en la ficha de [Dragones Rojos](/inflables/dragones-rojos/): es de 3 a 8 años y pide 4.5 m libres.
 
 ![Inflable Dragones Rojos instalado en el jardín de una casa en CDMX](/img/inflables/dragones-rojos/dragones-rojos-jardin-casa.avif "Dragones Rojos en el jardín de una casa")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")

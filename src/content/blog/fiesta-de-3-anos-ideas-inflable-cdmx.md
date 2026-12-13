@@ -88,7 +88,7 @@ Porque su rango de edad va de 2 a 10 años, y es el único del catálogo con ese
 
 ### Lo que trae el castillo y cuánto cuesta
 
-Es rosa, con torres decorativas, resbaladilla y mallas de seguridad laterales. Lo instalamos en unos 20 minutos y cuesta **$1,800** netos por evento, con instalación y recolección incluidas. Antes de decidir, revisa la [ficha con fotos y medidas del castillo rosa](/inflables/castillo-princesas/). Hay dos datos que tienes que comprobar en tu casa.
+Es rosa, con torres decorativas, resbaladilla y mallas de seguridad laterales. Lo instalamos en unos 20 minutos y cuesta **$1,800** netos por evento, con instalación y recolección incluidas. Antes de decidir, revisa la ficha de [Castillo de Princesas](/inflables/castillo-princesas/) con fotos y medidas. Hay dos datos que tienes que comprobar en tu casa.
 
 #### Medidas y altura libre
 

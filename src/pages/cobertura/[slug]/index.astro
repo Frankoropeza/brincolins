@@ -383,16 +383,16 @@ const serviceSchema = {
         />
         <div class="grid-3 narrow--wide">
           {zone.inflablesRec.map(rec => (
-            <a href={rec.href} class="inflable-rec-card">
+            <article class="inflable-rec-card">
               <div class="inflable-rec-card__head">
                 <span class="inflable-rec-card__tag">{rec.tag}</span>
               </div>
               <div class="inflable-rec-card__body">
                 <h3 class="inflable-rec-card__name">{rec.name}</h3>
                 <p class="inflable-rec-card__desc">{rec.desc}</p>
-                <span class="inflable-rec-card__cta">{anchorInflableHref(rec.href) ?? A.catalogo.full} →</span>
               </div>
-            </a>
+              <a href={rec.href} class="inflable-rec-card__cta">{anchorInflableHref(rec.href) ?? A.catalogo.full}</a>
+            </article>
           ))}
         </div>
       </div>
@@ -446,7 +446,7 @@ const serviceSchema = {
     /* ── Inflables recomendados (el color de datos se ignora: pastel por posición) ── */
     .inflable-rec-card {
       display: block;
-      text-decoration: none;
+      position: relative;
       border-radius: var(--r-card);
       overflow: hidden;
       border: 1px solid var(--c-line);
@@ -458,7 +458,7 @@ const serviceSchema = {
       transform: translateY(-4px);
       box-shadow: var(--shadow-lg);
     }
-    .inflable-rec-card:focus-visible,
+    .inflable-rec-card:focus-within,
     .zone-hub-card:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; }
     .inflable-rec-card__head {
       height: 88px;
@@ -496,9 +496,16 @@ const serviceSchema = {
       margin-bottom: 12px;
     }
     .inflable-rec-card__cta {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px 18px 20px;
       font-size: 0.875rem;
       font-weight: 700;
       color: var(--c-primary-text);
+      text-decoration: none;
     }
 
     /* ── Zonas hijas de las páginas hub ── */

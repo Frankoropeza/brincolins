@@ -57,14 +57,14 @@ El modelo más rentado del catálogo. Mide 5 × 3 × 2.80 m, es para niños de 3
 
 ### Jungla
 
-Aventura tropical con dinosaurios, palmeras y colores de selva. Mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y se instala en 15 minutos. Es el más bajo de los tres. También es sólo para exterior. Tienes más fotos en la [ficha de la Jungla](/inflables/mini-jungla/).
+Aventura tropical con dinosaurios, palmeras y colores de selva. Mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y se instala en 15 minutos. Es el más bajo de los tres. También es sólo para exterior. Tienes más fotos en la ficha de [Jungla](/inflables/mini-jungla/).
 
 ![Inflable Jungla instalado sobre lona en el patio de cemento de una casa](/img/inflables/mini-jungla/mini-jungla-patio-cochera.avif "Jungla en un patio de cemento, sobre lona")
 ![Inflable Jungla instalado en el jardín de una casa en CDMX](/img/inflables/mini-jungla/mini-jungla-jardin-casa.avif "Jungla en el jardín de una casa")
 
 ### Gusanitos
 
-Recorrido corto: túnel verde de entrada, zona de brinco bajo arcos morados y turquesa y resbaladilla doble con dos gusanos amarillos. Mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años, se instala en 20 minutos y es el único de los tres que funciona en interiores. Revisa la [ficha del Gusanitos con sus fotos](/inflables/gusanitos/).
+Recorrido corto: túnel verde de entrada, zona de brinco bajo arcos morados y turquesa y resbaladilla doble con dos gusanos amarillos. Mide 5 × 3 × 2.80 m, es para niños de 2 a 8 años, se instala en 20 minutos y es el único de los tres que funciona en interiores. Revisa la ficha de [Gusanitos](/inflables/gusanitos/) con sus fotos.
 
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")

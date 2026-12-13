@@ -77,8 +77,8 @@ const guias = blog
 
 const ctaBarItems = [
   { label: "Cotizar ahora", href: "/contacto/", icon: "cotizar" },
-  { label: "Ver galería", href: "#galeria", icon: "galeria" },
-  { label: "Ver precios", href: "#precios", icon: "precios" },
+  { label: `Galería de ${canon.name}`, href: "#galeria", icon: "galeria" },
+  { label: `Precios de renta de ${canon.name}`, href: "#precios", icon: "precios" },
   { label: "WhatsApp", href: `https://wa.me/525531281706?text=${encodeURIComponent(`Hola BRINCOLINS, me interesa rentar ${elN}.`)}`, icon: "whatsapp" },
 ];
 
@@ -366,7 +366,7 @@ const sidebarIndice = [
             <h3 class="vs__title">¿{canon.name} o {detalle.comparacion.nombre}?</h3>
             <p>{detalle.comparacion.texto}</p>
           </div>
-          <a class="btn btn-outline vs__btn" href={`/inflables/${detalle.comparacion.slug}/`}>Ver la renta {delDe(detalle.comparacion.nombre)} →</a>
+          <a class="btn btn-outline vs__btn" href={`/inflables/${detalle.comparacion.slug}/`}>Renta {delDe(detalle.comparacion.nombre)}</a>
         </aside>
 
         {zonas.length > 0 && (

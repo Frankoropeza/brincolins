@@ -145,7 +145,7 @@ Esta tabla compara las combinaciones posibles con precios netos de catálogo. Lo
 ![Inflable Castillo Baby instalado en el jardín de una casa en CDMX](/img/inflables/mini-castillo/mini-castillo-jardin-casa.avif "Castillo Baby en el jardín de una casa")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")
 
-¿Dudas entre el castillo y el modelo del paquete fiesta? Revisa la [ficha de Dragones Rojos con medidas y edades](/inflables/dragones-rojos/): mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años y cuesta $1,600 por separado. Y para ver los tres castillos con sus precios, la [comparativa de castillos con precios y medidas](/blog/castillos-inflables-comparativa-princesas-blanco-baby/) los pone lado a lado.
+¿Dudas entre el castillo y el modelo del paquete fiesta? Revisa la ficha de [Dragones Rojos](/inflables/dragones-rojos/): mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años y cuesta $1,600 por separado. Y para ver los tres castillos con sus precios, la [comparativa de castillos con precios y medidas](/blog/castillos-inflables-comparativa-princesas-blanco-baby/) los pone lado a lado.
 
 ![Inflable Castillo de Princesas instalado en el jardín de una casa en CDMX](/img/inflables/castillo-princesas/castillo-princesas-jardin-casa.avif "Castillo de Princesas en el jardín de una casa")
 ![Inflable Castillo de Princesas instalado en el área verde común de una privada](/img/inflables/castillo-princesas/castillo-princesas-privada-condominio.avif "Castillo de Princesas en el área común de una privada")

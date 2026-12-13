@@ -5,6 +5,7 @@
  * Precios y fotos salen de src/data/inflables.ts (nada a mano).
  */
 import { getInflableBySlug, PRICE_NOTE } from "@/data/inflables";
+import { A } from "@/data/anchors";
 
 interface Props {
   /** Slugs de inflables a recomendar (3) */
@@ -27,7 +28,7 @@ const inflables = slugs.map(getInflableBySlug).filter((i) => i !== undefined);
           Mientras los adultos disfrutan la mesa, los niños tienen dónde jugar. Cotizas los dos en el mismo mensaje y
           coordinamos que lleguen el mismo día, cada uno con su equipo de montaje.
         </p>
-        <a href="/inflables/" class="btn btn-outline">Ver los inflables</a>
+        <a href="/inflables/" class="btn btn-outline">{A.catalogo.full}</a>
       </div>
       <div class="combo__grid">
         {inflables.map((i) => (
