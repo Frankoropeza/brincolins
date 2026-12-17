@@ -110,6 +110,9 @@ function bodyFigures() {
 }
 
 export default defineConfig({
+  // Astro 7 cambió el default a 'jsx' (quita espacios entre texto y elementos en
+  // línea, como React). true conserva el comportamiento de Astro 6.
+  compressHTML: true,
   site: "https://brincolins.com",
   markdown: {
     rehypePlugins: [externalLinks, bodyFigures],
