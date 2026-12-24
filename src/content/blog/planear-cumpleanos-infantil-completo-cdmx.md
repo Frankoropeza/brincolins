@@ -164,7 +164,7 @@ Todos los modelos con medidas y fotos están en el [catálogo de inflables](/inf
 
 ## ¿Qué temática elegir?
 
-La temática ordena la decoración, la mesa de dulces y hasta el inflable. Las tendencias del próximo año están en [temáticas de fiesta infantil para 2027](/blog/tematicas-fiesta-infantil-tendencias-2027/). Estas son las guías por tema:
+La temática ordena la decoración, la mesa de dulces y hasta el inflable. Las tendencias están en [temáticas de fiesta infantil](/blog/tematicas-fiesta-infantil-tendencias-2027/). Estas son las guías por tema:
 
 | Temática | Guía |
 |---|---|

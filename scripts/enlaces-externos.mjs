@@ -1,4 +1,4 @@
-import { SITE_URL, SAME_AS } from '../src/data/site.ts';
+import { PHONE_TEL, WHATSAPP, SITE_URL, SAME_AS } from '../src/data/site.ts';
 
 // Dominios del portafolio enlazados por BRINCOLINS, con o sin www.
 const dominios = new Set([
@@ -17,14 +17,16 @@ export const relPortafolio = 'noopener external';
 export function tipoEnlace(href, base = SITE_URL) {
   const url = URL.parse(href, base);
   if (!url) return 'texto';
-  if (['tel:', 'mailto:'].includes(url.protocol)) return 'contacto';
+  if (url.protocol === 'tel:') return url.href === `tel:${PHONE_TEL}` ? 'contacto' : 'texto';
+  // La configuración del sitio no tiene correo de contacto habilitado.
   if (!['http:', 'https:'].includes(url.protocol)) return 'texto';
   const host = normalizar(url.hostname);
   if (host === new URL(SITE_URL).hostname) return 'interno';
   if (dominios.has(host)) return 'portafolio';
-  if (url.hostname === 'wa.me' || SAME_AS.includes(url.href)) return 'contacto';
-  if (['maps.google.com', 'maps.app.goo.gl'].includes(url.hostname) ||
-      (host === 'google.com' && /^\/maps(?:\/|$)/.test(url.pathname))) return 'contacto';
+  if (url.hostname === 'wa.me') {
+    return url.origin === 'https://wa.me' && !url.username && !url.password && url.pathname === `/${WHATSAPP}` ? 'contacto' : 'texto';
+  }
+  if (SAME_AS.includes(url.href)) return 'contacto';
   return 'texto';
 }
 
@@ -52,6 +54,11 @@ export function externalLinks() {
         props.target ??= '_blank';
       } else if (tipo === 'texto') {
         const url = URL.parse(props.href, SITE_URL);
+        const etiqueta = { 'tel:': 'Teléfono', 'mailto:': 'Correo' }[url?.protocol];
+        if (etiqueta) return { type: 'text', value: `${etiqueta}: ${url.pathname}` };
+        if (url?.hostname === 'wa.me' && /^\/\d+$/.test(url.pathname)) {
+          return { type: 'text', value: `WhatsApp: +${url.pathname.slice(1)}` };
+        }
         let texto = textoVisible(child).trim().replace(/^[↗→]\s*|\s*[↗→]+$/gu, '').trim();
         if (!texto || texto === url?.hostname || /^(?:https?:\/\/|\/\/|www\.)\S+$/i.test(texto) || texto === url?.host + url?.pathname) {
           texto = props.title || url?.hostname || texto;

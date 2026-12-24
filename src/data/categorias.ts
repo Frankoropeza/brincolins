@@ -682,7 +682,7 @@ export const CATEGORIAS: Categoria[] = [
     ],
     incluyeNota: "Coordinamos con tu decorador el punto de instalación para que el inflable quede donde mejor luce en las fotos.",
     guias: [
-      { href: "/blog/tematicas-fiesta-infantil-tendencias-2027/", anchor: "temáticas de fiesta infantil en tendencia para 2027" },
+      { href: "/blog/tematicas-fiesta-infantil-tendencias-2027/", anchor: "temáticas de fiesta infantil en tendencia" },
       { href: "/blog/fiesta-de-sirenas-y-piratas-con-inflable/", anchor: "fiesta de sirenas y piratas con inflable" },
       { href: "/blog/fiesta-de-dinosaurios-con-inflable-cdmx/", anchor: "fiesta de dinosaurios con inflable" },
       { href: "/blog/decoracion-completa-fiesta-infantil-cdmx-globos-inflable/", anchor: "decoración de fiesta infantil con globos e inflable" },

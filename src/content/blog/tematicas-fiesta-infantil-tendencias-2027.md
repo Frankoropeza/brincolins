@@ -1,8 +1,8 @@
 ---
-title: "Temáticas de fiesta infantil 2027: ideas y paletas"
-h1: "Temáticas de fiesta infantil para 2027: selección editorial de ideas nuevas y clásicas, con inflable, decoración y paleta"
-description: "Temáticas de fiesta infantil para 2027: ideas nuevas y clásicas con el inflable que combina, decoración clave y paleta de cada una. Elige la tuya."
-excerpt: "Una selección editorial de temáticas para fiestas infantiles en 2027, con el inflable que mejor combina, la decoración que hace el trabajo pesado y la paleta de cada una."
+title: "Temáticas de fiesta infantil: ideas y paletas"
+h1: "Temáticas de fiesta infantil: selección editorial de ideas nuevas y clásicas, con inflable, decoración y paleta"
+description: "Temáticas de fiesta infantil: ideas nuevas y clásicas con el inflable que combina, decoración clave y paleta de cada una. Elige la tuya."
+excerpt: "Una selección editorial de temáticas para fiestas infantiles, con el inflable que mejor combina, la decoración que hace el trabajo pesado y la paleta de cada una."
 publishDate: "2026-11-04"
 updatedDate: "2026-11-06"
 category: "Ideas"
@@ -15,7 +15,7 @@ intro:
   - "Esta es una selección editorial, no un ranking: temáticas que vemos funcionar bien en fiestas con inflable, algunas nuevas y otras clásicas que siguen vigentes, con la paleta y la decoración que las hacen ver completas."
 tags:
   - "temáticas de fiesta infantil"
-  - "ideas de cumpleaños 2027"
+  - "ideas de cumpleaños"
   - "decoración de fiesta infantil"
   - "paleta de colores"
   - "inflables temáticos"
@@ -32,7 +32,7 @@ faqs:
     answer: "Unas tres semanas antes de la fiesta es buen momento: te da margen para cotizar pastel, piñata y decoración. El inflable conviene apartarlo antes, en cuanto tengas fecha y lugar, porque los fines de semana se llenan primero."
 ---
 
-Las temáticas de fiesta infantil que proponemos para 2027 mezclan ideas frescas (espacio, océano, mini olimpiadas, jardín de hadas, granja) con clásicos que siguen funcionando (princesas, piratas, dinosaurios, dragones). La clave es elegir una paleta de tres colores y un inflable que combine con la temática y quepa en tu espacio.
+Las temáticas de fiesta infantil que proponemos mezclan ideas frescas (espacio, océano, mini olimpiadas, jardín de hadas, granja) con clásicos que siguen funcionando (princesas, piratas, dinosaurios, dragones). La clave es elegir una paleta de tres colores y un inflable que combine con la temática y quepa en tu espacio.
 
 **Puntos clave**
 
@@ -43,7 +43,7 @@ Las temáticas de fiesta infantil que proponemos para 2027 mezclan ideas frescas
 
 ## ¿Cómo leer esta selección de temáticas?
 
-No tenemos datos de búsquedas ni encuestas para decir qué temática será "la más pedida" de 2027, así que no lo vamos a inventar. Lo que sí podemos ofrecer es criterio: qué temáticas se integran bien con un inflable, cuáles se resuelven con poca decoración y cuáles aguantan fiestas de edades mezcladas.
+No tenemos datos de búsquedas ni encuestas para decir qué temática será "la más pedida", así que no lo vamos a inventar. Lo que sí podemos ofrecer es criterio: qué temáticas se integran bien con un inflable, cuáles se resuelven con poca decoración y cuáles aguantan fiestas de edades mezcladas.
 
 Para cada temática encontrarás:
 
@@ -52,7 +52,7 @@ Para cada temática encontrarás:
 3. **La decoración clave:** las dos o tres piezas que hacen el trabajo pesado.
 4. **Una idea de actividad** que conecte con la temática.
 
-## ¿Qué temáticas nuevas proponemos para 2027?
+## ¿Qué temáticas nuevas proponemos?
 
 ### Misión espacial
 

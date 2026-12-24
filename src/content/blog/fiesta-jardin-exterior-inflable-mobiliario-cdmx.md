@@ -17,7 +17,7 @@ tags:
   - "renta inflables CDMX"
   - "fiesta jardin exterior cdmx"
   - "mesas picnic cdmx"
-  - "inflable jardin cdmx 2026"
+  - "inflable jardin cdmx"
   - "organizar fiesta exterior cdmx"
 faqs:
   - question: "¿Cuál es la mejor época del año para una fiesta en el jardín en CDMX?"

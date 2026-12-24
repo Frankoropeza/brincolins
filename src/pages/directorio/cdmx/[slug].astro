@@ -7,7 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs.astro";
  *
  * AGENTS.md:
  *  ✅ Hero siempre 2 columnas
- *  ✅ CTAs → /cotizar/ (para inflables); llamada directa al salón
+ *  ✅ CTAs → /cotizar/ (para inflables)
  *  ✅ CSS scoped
  *  ✅ Cero animaciones de entrada
  */
@@ -18,7 +18,7 @@ import CtaBanner from "@/components/CtaBanner.astro";
 import VenueCard from "@/components/VenueCard.astro";
 import ProductCard from "@/components/ProductCard.astro";
 import { SALONES_CDMX } from "@/data/directorio";
-import { SITE_URL } from "@/data/site";
+import { PHONE, PHONE_TEL, SITE_URL } from "@/data/site";
 
 export async function getStaticPaths() {
   return SALONES_CDMX.map(salon => ({
@@ -105,12 +105,6 @@ const articulos = [
   { slug: "como-rentar-inflable-brincolins-proceso-paso-a-paso", title: "Rentar un inflable por primera vez: guía" },
 ];
 
-// ── Helper telefónico ─────────────────────────────────────────────
-const telClean = salon.phone.replace(/\s/g, "");
-const telHref  = `tel:+52${telClean}`;
-const waMsg    = encodeURIComponent(`Hola, me interesa información sobre su salón ${salon.name} para una fiesta infantil.`);
-const waHref   = `https://wa.me/52${telClean}?text=${waMsg}`;
-const mapsHref = `https://www.google.com/maps/search/${salon.gmapsQuery}`;
 ---
 
 <PageLayout
@@ -145,11 +139,9 @@ const mapsHref = `https://www.google.com/maps/search/${salon.gmapsQuery}`;
             Salón de fiestas infantiles en {salon.zone}, CDMX. {salon.highlight}.
             Capacidad para {salon.capacity}. Paquetes todo incluido con juegos, alimentos, decoración y más.
           </p>
+          <p>Teléfono y WhatsApp del salón: +52 {salon.phone}</p>
           <div class="hero__ctas">
-            <a href={telHref} class="btn btn-primary btn-lg">Llamar al salón</a>
-            <a href={waHref} class="btn btn-wa btn-lg" target="_blank" rel="nofollow noopener noreferrer">
-              WhatsApp del salón
-            </a>
+            <a href={`tel:${PHONE_TEL}`} class="btn btn-primary btn-lg">Llamar a BRINCOLINS · {PHONE}</a>
           </div>
         </div>
         <div class="hero__copy">
@@ -197,10 +189,8 @@ const mapsHref = `https://www.google.com/maps/search/${salon.gmapsQuery}`;
                   <td class="salon-ficha__value">{salon.address}</td>
                 </tr>
                 <tr>
-                  <td class="salon-ficha__label">Teléfono</td>
-                  <td class="salon-ficha__value">
-                    <a href={telHref} class="salon-ficha__link">{salon.phone}</a>
-                  </td>
+                  <td class="salon-ficha__label">Teléfono y WhatsApp</td>
+                  <td class="salon-ficha__value">+52 {salon.phone}</td>
                 </tr>
                 <tr>
                   <td class="salon-ficha__label">Horario</td>
@@ -224,11 +214,6 @@ const mapsHref = `https://www.google.com/maps/search/${salon.gmapsQuery}`;
                 </tr>
               </tbody>
             </table>
-            </div>
-            <div class="salon-ficha__actions">
-              <a href={telHref} class="btn btn-primary">Llamar ahora</a>
-              <a href={waHref} class="btn btn-wa" target="_blank" rel="nofollow noopener noreferrer">WhatsApp</a>
-              <a href={mapsHref} class="btn btn-outline" target="_blank" rel="noopener noreferrer">Google Maps</a>
             </div>
           </div>
 
@@ -286,11 +271,7 @@ const mapsHref = `https://www.google.com/maps/search/${salon.gmapsQuery}`;
             <div class="sidebar-card__cta-badge">Contacto directo</div>
             <p class="sidebar-card__title">¿Te interesa {salon.name}?</p>
             <p class="sidebar-card__text">Consulta disponibilidad y precios directamente con el salón.</p>
-            <a href={telHref} class="btn btn-primary btn-sm sidebar-card__btn">{salon.phone}</a>
-            <a href={waHref} class="btn btn-wa btn-sm sidebar-card__btn"
-               target="_blank" rel="nofollow noopener noreferrer">WhatsApp directo</a>
-            <a href={mapsHref} class="btn btn-outline btn-sm sidebar-card__btn"
-               target="_blank" rel="noopener noreferrer">Google Maps</a>
+            <p>Teléfono y WhatsApp: +52 {salon.phone}</p>
           </div>
 
           <div class="sidebar-card">
@@ -405,15 +386,10 @@ const mapsHref = `https://www.google.com/maps/search/${salon.gmapsQuery}`;
        .salon-ficha__table-wrap {
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
-      margin-bottom: 1.5rem;
     }
     .salon-ficha__table { width: 100%; min-width: 380px; border-collapse: collapse; margin-bottom: 0; font-size: 0.875rem; }
     .salon-ficha__label { padding: 0.5rem 1rem 0.5rem 0; font-weight: 700; color: var(--c-ink); white-space: nowrap; vertical-align: top; width: 140px; border-bottom: 1px solid var(--c-line); }
     .salon-ficha__value { padding: 0.5rem 0; color: var(--c-ink-60); line-height: 1.5; border-bottom: 1px solid var(--c-line); }
-    .salon-ficha__link { color: var(--c-primary-text); text-decoration: none; font-weight: 700; }
-    .salon-ficha__link:hover { text-decoration: underline; }
-    .salon-ficha__actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-    @media (max-width: 640px) { .salon-ficha__actions { flex-direction: column; } .salon-ficha__actions .btn { width: 100%; justify-content: center; text-align: center; } }
     .salon-editorial { margin-bottom: 2rem; }
     .salon-editorial__heading { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.03em; font-size: 1.3rem; margin: 0 0 1rem; }
     .salon-editorial__subheading { font-family: var(--font-head); font-weight: 800; font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }

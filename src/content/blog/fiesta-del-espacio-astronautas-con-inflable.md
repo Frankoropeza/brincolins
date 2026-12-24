@@ -48,7 +48,7 @@ Una fiesta del espacio se arma como una misión de astronautas: los invitados re
 
 Porque mezcla dos cosas que a los niños les encantan: aventura y descubrimiento. Un niño de 4 años quiere ponerse el casco y volar; uno de 9 quiere saber cuál es el planeta más grande y armar un cohete que de verdad salga disparado. La misma fiesta del espacio atiende a los dos.
 
-También es una temática que no pasa de moda y no divide al grupo. Niñas y niños se integran igual, no hay pleito por quién es qué personaje y la decoración se reutiliza en otras fiestas. Si estás comparando temáticas, la selección de [temáticas de fiesta infantil para 2027](/blog/tematicas-fiesta-infantil-tendencias-2027/) incluye la misión espacial entre las propuestas nuevas.
+También es una temática que no pasa de moda y no divide al grupo. Niñas y niños se integran igual, no hay pleito por quién es qué personaje y la decoración se reutiliza en otras fiestas. Si estás comparando temáticas, la selección de [temáticas de fiesta infantil](/blog/tematicas-fiesta-infantil-tendencias-2027/) incluye la misión espacial entre las propuestas nuevas.
 
 ### ¿Para qué edades conviene?
 
