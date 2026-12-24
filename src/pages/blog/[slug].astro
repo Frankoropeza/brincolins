@@ -73,6 +73,7 @@ const esc = (s: unknown) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;
 const mdInline = (s: unknown) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 const fechaFmt = new Date(d.publishDate).toLocaleDateString("es-MX", { year: "numeric", month: "long", day: "numeric" });
 
+const CoverContainer = d.heroCaption ? "figure" : "div";
 const heading = d.h1 || d.title;
 const SITE = "https://brincolins.com";
 const canonical = `${SITE}/blog/${post.id}/`;
@@ -166,10 +167,11 @@ const howToSchema = d.howto
   <!-- PORTADA -->
   {d.heroImage && (
     <section class="art-cover-wrap">
-      <div class="container art-shell">
+      <CoverContainer class="container art-shell">
         <img src={d.heroImage} alt={d.heroImageAlt || heading} width="1200" height="675" loading="eager" fetchpriority="high"
              class="art-cover" />
-      </div>
+        {d.heroCaption && <figcaption>{d.heroCaption}</figcaption>}
+      </CoverContainer>
     </section>
   )}
 

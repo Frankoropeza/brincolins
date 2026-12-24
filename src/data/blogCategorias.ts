@@ -20,6 +20,7 @@ export const BLOG_CATEGORIA: Record<string, string> = {
   "elegir-empresa-renta-inflables-profesional-cdmx":       "brincolines",
 
   /* Fiestas infantiles por edad */
+  "posada-de-empresa-con-hijos-inflable-y-detalle-para-colaboradores": "para-ninos",
   "como-elegir-inflable-fiesta-infantil":                  "para-ninos",
   "coordinacion-proveedores-fiesta-infantil-cdmx":         "para-ninos",
   "ideas-fiesta-infantil-cdmx":                            "para-ninos",
