@@ -21,6 +21,7 @@ export const BLOG_CATEGORIA: Record<string, string> = {
 
   /* Fiestas infantiles por edad */
   "posada-de-empresa-con-hijos-inflable-y-detalle-para-colaboradores": "para-ninos",
+  "estacion-de-hot-dogs-en-fiesta-infantil-con-inflable": "para-ninos",
   "como-elegir-inflable-fiesta-infantil":                  "para-ninos",
   "coordinacion-proveedores-fiesta-infantil-cdmx":         "para-ninos",
   "ideas-fiesta-infantil-cdmx":                            "para-ninos",
