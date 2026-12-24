@@ -201,7 +201,7 @@ Es la edad de la pizza, los tacos de un solo guisado y las salchichas. Comen rá
 
 ### De 9 a 12 años
 
-Los preadolescentes comen casi como adultos, sobre todo después de una tarde de inflable o de retos. Para este grupo usa las cantidades altas de cada rango y considera una segunda ronda de botana a media tarde. También prefieren servirse solos: una barra de tacos o de hot dogs funciona mejor que platos armados.
+Los preadolescentes comen casi como adultos, sobre todo después de una tarde de inflable o de retos. Para este grupo usa las cantidades altas de cada rango y considera una segunda ronda de botana a media tarde. También prefieren servirse solos: una barra de tacos o de hot dogs funciona mejor que platos armados. Una [barra de hot dogs en fiesta infantil](/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/) les permite elegir complementos mientras los más pequeños reciben sus platos en la mesa.
 
 ### Bebidas en días de calor
 

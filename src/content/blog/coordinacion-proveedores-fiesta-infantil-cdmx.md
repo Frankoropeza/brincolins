@@ -63,7 +63,7 @@ Proveedores como Palomita.mx ofrecen máquinas de palomitas y snacks para evento
 
 ### 3. Comida principal
 
-Taquiza, pizzas o hot dogs: la comida principal suele servirse entre una hora y hora y media después del inicio, cuando los niños ya tienen hambre y los adultos llevan un rato de pie. Puede ser servicio externo o preparación casera. Lo importante es que llegue a tiempo: ni tan pronto que se enfríe ni tan tarde que los niños se desesperen. Para calcular cantidades, revisa [cuánta comida por niño preparar](/blog/cuanta-comida-por-nino-fiesta-infantil/).
+Taquiza, pizzas o hot dogs: la comida principal suele servirse entre una hora y hora y media después del inicio, cuando los niños ya tienen hambre y los adultos llevan un rato de pie. Puede ser servicio externo o preparación casera. Lo importante es que llegue a tiempo: ni tan pronto que se enfríe ni tan tarde que los niños se desesperen. Para calcular cantidades, revisa [cuánta comida por niño preparar](/blog/cuanta-comida-por-nino-fiesta-infantil/). Si el menú incluye una [estación de hot dogs casera o con operador](/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/), acuerden quién avisará al adulto del inflable cuando esté lista la primera tanda.
 
 ### 4. Pastel y dulces
 

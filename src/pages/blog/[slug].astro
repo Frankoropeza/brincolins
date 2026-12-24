@@ -25,9 +25,6 @@ const d = post.data;
 const { Content, headings } = await render(post);
 /* Índice: solo H2, y solo si el artículo es lo bastante largo para necesitarlo. */
 const toc = headings.filter((h) => h.depth === 2);
-const fechaAct = d.updatedDate && d.updatedDate !== d.publishDate
-  ? new Date(d.updatedDate).toLocaleDateString("es-MX", { year: "numeric", month: "long", day: "numeric" })
-  : null;
 
 // ── Artículos relacionados (mismo servicio, misma categoría, luego recientes) ──
 const all = (await getCollection("blog")).filter((p) => !p.data.draft);
@@ -71,11 +68,11 @@ const masArticulos = [...related, ...all.filter((p) => p.id !== post.id && !rela
 // ── Helpers ──
 const esc = (s: unknown) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const mdInline = (s: unknown) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-const fechaFmt = new Date(d.publishDate).toLocaleDateString("es-MX", { year: "numeric", month: "long", day: "numeric" });
 
 const CoverContainer = d.heroCaption ? "figure" : "div";
 const heading = d.h1 || d.title;
 const SITE = "https://brincolins.com";
+const esGuiaHotDogs = post.id === "estacion-de-hot-dogs-en-fiesta-infantil-con-inflable";
 const canonical = `${SITE}/blog/${post.id}/`;
 
 // ── WordCount desde el cuerpo Markdown crudo ──
@@ -87,10 +84,10 @@ const blogSchema = {
   "@type": ["Article", "BlogPosting"],
   "headline": d.title,
   "description": d.description,
-  "image": d.heroImage ? `${SITE}${d.heroImage}` : `${SITE}/img/og-brincolins.jpg`,
-  "datePublished": d.publishDate,
-  "dateModified": d.updatedDate || d.publishDate,
-  "author": { "@type": "Organization", "@id": `${SITE}/#org`, "name": d.author || "BRINCOLINS", "url": SITE },
+  "image": esGuiaHotDogs
+    ? [d.heroImage, ...["figura-1.avif", "figura-2.avif"].map((file) => `/img/blog/${post.id}/${file}`)].map((path) => `${SITE}${path}`)
+    : d.heroImage ? `${SITE}${d.heroImage}` : `${SITE}/img/og-brincolins.jpg`,
+  "author": { "@id": `${SITE}/#org` },
   "publisher": { "@id": `${SITE}/#org` },
   "mainEntityOfPage": { "@type": "WebPage", "@id": canonical },
   "articleSection": d.category,
@@ -125,6 +122,8 @@ const howToSchema = d.howto
   canonical={canonical}
   ogImage={d.heroImage || "/img/og-brincolins.jpg"}
   pageType="page"
+  faqTitle={esGuiaHotDogs && d.faqs?.length ? "Preguntas frecuentes sobre esta guía" : undefined}
+  faqSubtitle={esGuiaHotDogs && d.faqs?.length ? "Respuestas breves sobre la estación de hot dogs y la pausa del inflable." : undefined}
   faqItems={d.faqs ?? []}
 >
   <script type="application/ld+json" set:html={JSON.stringify(blogSchema)} />
@@ -143,9 +142,6 @@ const howToSchema = d.howto
           <div class="art-hero__meta">
             {d.readTime && (<><span>{d.readTime} lectura</span><span class="art-hero__sep">·</span></>)}
             <a href="/nosotros/" class="art-hero__author">{d.author}</a>
-            <span class="art-hero__sep">·</span>
-            <time datetime={d.publishDate}>{fechaFmt}</time>
-            {fechaAct && (<><span class="art-hero__sep">·</span><span>Actualizado: <time datetime={d.updatedDate}>{fechaAct}</time></span></>)}
           </div>
           {d.excerpt && <p class="hero__desc">{d.excerpt}</p>}
           <div class="hero__ctas">

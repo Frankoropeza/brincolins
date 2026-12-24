@@ -115,7 +115,7 @@ Llega lista, casi todos los niños la comen y no requiere cocina. Pide al menos 
 
 ### Hot dogs
 
-Rinden mucho y se preparan en tandas: salchichas hervidas o a la plancha, pan tibio y una barra de complementos (jitomate, cebolla, catsup, mostaza, mayonesa, jalapeños para adultos). Los niños de 9 a 12 años disfrutan servirse solos en una barra.
+Rinden mucho y se preparan en tandas: salchichas hervidas o a la plancha, pan tibio y una barra de complementos (jitomate, cebolla, catsup, mostaza, mayonesa, jalapeños para adultos). Los niños de 9 a 12 años disfrutan servirse solos en una barra. La guía de la [estación de hot dogs en una fiesta infantil con inflable](/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/) explica cómo coordinar esas tandas con la pausa del juego.
 
 ### Sándwiches y bocadillos
 
