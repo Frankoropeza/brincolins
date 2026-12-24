@@ -4,24 +4,7 @@ import { readdirSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
 
-/* Los enlaces externos escritos en Markdown salían sin `rel` ni `target`:
-   los mismos dominios aliados (mededul.com, pantalla-led.com, mesaspicnic.com)
-   sí llevaban rel="noopener noreferrer" cuando se escribían en .astro, así que
-   el tratamiento dependía de dónde se hubiera redactado el enlace.
-   Plugin propio en vez de rehype-external-links para no añadir dependencia. */
-function externalLinks() {
-  const isExternal = (h) => /^https?:\/\//i.test(h) && !/^https?:\/\/(www\.)?brincolins\.com/i.test(h);
-  return (tree) => {
-    const walk = (node) => {
-      if (node.type === "element" && node.tagName === "a" && isExternal(node.properties?.href ?? "")) {
-        node.properties.rel = ["nofollow", "noopener", "noreferrer"];
-        node.properties.target = "_blank";
-      }
-      (node.children ?? []).forEach(walk);
-    };
-    walk(tree);
-  };
-}
+import { externalLinks } from "./scripts/enlaces-externos.mjs";
 
 /* Imágenes del cuerpo Markdown (blog y guías de zona): sin width/height el
    navegador no reserva espacio y hay CLS. Se leen las dimensiones reales de

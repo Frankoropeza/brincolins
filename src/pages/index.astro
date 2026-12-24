@@ -690,7 +690,7 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
                 <div>
                   <p class="testi-card__name">{t.name}</p>
                   {t.isPartner
-                    ? <a href={t.partnerUrl} target="_blank" rel="noopener noreferrer" class="testi-card__loc testi-card__loc--link">{t.location}</a>
+                    ? <a href={t.partnerUrl} target="_blank" rel={t.partnerUrl ? "noopener external" : "noopener noreferrer"} class="testi-card__loc testi-card__loc--link">{t.location}</a>
                     : <p class="testi-card__loc">{t.location}</p>
                   }
                 </div>
