@@ -6,10 +6,11 @@ interface Props {
   excerpt:   string;
   readTime:  string;
   image?:    string;
+  imageSrcset?: string;
   featured?: boolean;
 }
 
-const { slug, category, title, excerpt, readTime, image, featured } = Astro.props;
+const { slug, category, title, excerpt, readTime, image, imageSrcset, featured } = Astro.props;
 
 /* Sistema «Patio de aire»: el badge de categoría pasó de color saturado con
    texto calculado por textOn() a pill pastel con texto tinta (contraste
@@ -33,7 +34,9 @@ const tone = `tone-${CAT_TONE[category] ?? 'durazno'}`;
 <article class={`blog-card${featured ? ' blog-card--featured' : ''}`}>
   <div class="blog-card__thumb-link">
     {image
-      ? <img src={image} alt={title} width="800" height="450" loading="lazy" class="blog-card__img" />
+      ? <img src={image} srcset={imageSrcset}
+             sizes={imageSrcset ? "auto, (max-width: 700px) 100vw, (max-width: 880px) 50vw, calc((100vw - 360px) / 3)" : undefined}
+             alt={title} width="800" height="450" loading="lazy" class="blog-card__img" />
       : <div class={`blog-card__fallback ${tone}`} />
     }
     <span class={`blog-card__cat ${tone}`}>{category}</span>

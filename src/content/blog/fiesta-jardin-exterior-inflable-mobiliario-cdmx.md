@@ -9,6 +9,10 @@ category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
 heroImage: "/img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/jardin-para-fiesta-con-banderines-y-mesas-picnic.avif"
+heroImageSrcset: >-
+  /img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/jardin-para-fiesta-con-banderines-y-mesas-picnic-480w.avif 480w,
+  /img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/jardin-para-fiesta-con-banderines-y-mesas-picnic-720w.avif 720w,
+  /img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/jardin-para-fiesta-con-banderines-y-mesas-picnic.avif 1200w
 heroImageAlt: "Jardín de una casa en la Ciudad de México preparado para una fiesta infantil, con mesas de madera tipo picnic a la sombra"
 intro:
   - "Si vas a organizar una fiesta infantil en la **Ciudad de México** y tienes acceso a un jardín, una terraza amplia o un parque privado, tienes buena parte del trabajo hecho. Una **fiesta en exterior** da espacio para que los niños corran, luz natural para las fotos, menos restricciones de ruido y un ambiente de convivencia que un salón cerrado difícilmente iguala."

@@ -17,6 +17,7 @@ const blog = defineCollection({
     author: z.string().default('Equipo BRINCOLINS'),
     readTime: z.string().optional(),
     heroImage: z.string().optional(),
+    heroImageSrcset: z.string().optional(),
     heroImageAlt: z.string().optional(),
     heroCaption: z.string().optional(),
     galleryImages: z.array(z.string()).optional(),

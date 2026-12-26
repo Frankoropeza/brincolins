@@ -164,7 +164,9 @@ const howToSchema = d.howto
   {d.heroImage && (
     <section class="art-cover-wrap">
       <CoverContainer class="container art-shell">
-        <img src={d.heroImage} alt={d.heroImageAlt || heading} width="1200" height="675" loading="eager" fetchpriority="high"
+        <img src={d.heroImage} srcset={d.heroImageSrcset}
+             sizes={d.heroImageSrcset ? "calc(100vw - 2 * clamp(1rem, 3vw, 2.5rem))" : undefined}
+             alt={d.heroImageAlt || heading} width="1200" height="675" loading="eager" fetchpriority="high"
              class="art-cover" />
         {d.heroCaption && <figcaption>{d.heroCaption}</figcaption>}
       </CoverContainer>

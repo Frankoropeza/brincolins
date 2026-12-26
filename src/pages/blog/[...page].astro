@@ -80,6 +80,7 @@ const toCard = (p: typeof allPosts[number]) => ({
   excerpt:  p.data.excerpt || p.data.description,
   readTime: p.data.readTime || "6 min",
   image:    p.data.heroImage,
+  imageSrcset: p.data.heroImageSrcset,
 });
 const pageCards = page.data.map(toCard);
 

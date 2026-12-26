@@ -28,7 +28,7 @@ const total = images.length;
             alt={img.alt}
             width="1200"
             height="675"
-            loading={i === 0 ? "eager" : "lazy"}
+            loading="lazy"
             decoding="async"
           />
           <span class="gp__zoom" aria-hidden="true">
@@ -56,7 +56,7 @@ const total = images.length;
     </div>
 
     <figure class="gp__stage">
-      <img data-gp-img src={images[0]?.src} alt={images[0]?.alt} width="1200" height="675" />
+      <img data-gp-img loading="lazy" decoding="async" src={images[0]?.src} alt={images[0]?.alt} width="1200" height="675" />
       <figcaption data-gp-cap>{images[0]?.alt}</figcaption>
     </figure>
 
