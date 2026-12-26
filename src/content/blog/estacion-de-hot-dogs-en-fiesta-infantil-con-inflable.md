@@ -9,7 +9,7 @@ author: "Equipo BRINCOLINS"
 readTime: "9 min"
 heroImage: "/img/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/portada.avif"
 heroImageAlt: "Jardín de fiesta infantil con un inflable tipo castillo colorido al fondo y una estación de hot dogs bajo sombra con barra de toppings, pan, servilletas y mesa con mantel crema"
-heroCaption: "Estación de hot dogs en jardín con inflable al fondo. Imagen ilustrativa."
+heroCaption: "Estación de hot dogs en jardín con inflable al fondo."
 intro:
   - "Esta guía explica dónde poner la barra, quién atiende la plancha y cuándo pausar el inflable para comer."
   - "¿Les conviene preparar los hot dogs en casa o recibir a un operador que se encargue de servirlos?"
@@ -72,7 +72,7 @@ A los niños de 4 a 8 años les convienen porciones individuales servidas al mis
 
 Los de 9 a 12 años suelen disfrutar más una barra de hot dogs donde ellos mismos elijan jitomate, cebolla y aderezos. Dejen los jalapeños aparte para los adultos. Si vienen hermanos de distintas edades, atiendan a los pequeños en sus asientos mientras los mayores terminan sus panes en la barra. Ambas edades pueden compartir la misma pausa.
 
-![Barra casera de hot dogs sobre mesa con mantel crema en un jardín, con plancha eléctrica con salchichas, canasta de pan con pinzas, recipientes de jitomate, cebolla y jalapeños aparte, aderezos y un castillo inflable desenfocado al fondo](/img/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/figura-1.avif "Barra casera en jardín con plancha, pan y complementos separados del paso al inflable. Imagen ilustrativa.")
+![Barra casera de hot dogs sobre mesa con mantel crema en un jardín, con plancha eléctrica con salchichas, canasta de pan con pinzas, recipientes de jitomate, cebolla y jalapeños aparte, aderezos y un castillo inflable desenfocado al fondo](/img/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/figura-1.avif "Barra casera en jardín con plancha, pan y complementos separados del paso al inflable.")
 
 | Decisión | En casa | Con operador |
 | --- | --- | --- |
@@ -136,6 +136,6 @@ Al elegir dónde comer, miren cuántas mesas caben bajo cubierta con las sillas 
 
 En CDMX, de noviembre a mayo suele ser mejor época para festejar afuera. De junio a octubre conviene elegir horario de mañana y prever un toldo o una carpa para las mesas. Si están organizando la fiesta en el Estado de México, revisen el espacio bajo cubierta del jardín donde se reunirán antes de decidir la [renta de mobiliario para fiestas](/servicios/mobiliario-para-fiestas/).
 
-![Mesa infantil con mantel crema y sillas chicas bajo un toldo blanco en un jardín soleado, con platos de hot dogs, servilletas, vasos de colores, bote de basura a un lado y un castillo inflable al fondo sobre el pasto](/img/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/figura-2.avif "Mesa infantil bajo toldo a varios metros del inflable, con bote de basura junto al área de comida. Imagen ilustrativa.")
+![Mesa infantil con mantel crema y sillas chicas bajo un toldo blanco en un jardín soleado, con platos de hot dogs, servilletas, vasos de colores, bote de basura a un lado y un castillo inflable al fondo sobre el pasto](/img/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/figura-2.avif "Mesa infantil bajo toldo a varios metros del inflable, con bote de basura junto al área de comida.")
 
 Para una fiesta en CDMX y Edomex, consulten el catálogo de [inflables para fiestas infantiles](/inflables/) y envíen fecha, zona, edades y medidas del espacio libre al pedir su [cotización de inflable para la fiesta](/cotizar/). La renta de BRINCOLINS incluye instalación, motor con extensión, sanitización antes del evento y recolección. El traslado depende de la zona.
