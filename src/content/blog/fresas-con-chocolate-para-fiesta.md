@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chocolate"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/fresas-con-chocolate-para-fiesta/portada.avif"
+heroImage: "/img/blog/fresas-con-chocolate-para-fiesta/fresas-con-chocolate-en-base-de-dos-niveles.avif"
 heroImageAlt: "Fresas con chocolate para fiesta acomodadas en una base blanca de dos niveles, unas bañadas en chocolate con leche y otras en chocolate blanco con hilos de chocolate oscuro, sobre mesa con mantel claro en el jardín de una casa de la Ciudad de México, luz suave de tarde, encuadre lateral"
 intro:
   - "Las fresas con chocolate son de los postres que más rápido desaparecen en una fiesta. Gustan a niños y adultos, se ven bien en la mesa y no necesitan cubiertos. El problema llega cuando se preparan sin plan: se bañan muy temprano, sudan en el refrigerador, se derriten al sol o alcanzan para la mitad de los invitados."
@@ -122,8 +122,8 @@ Chocolate de cobertura con manteca de cacao. Queda fluido al fundirse y seca con
 
 Toma cada fresa por las hojas o con un palillo, métela en el chocolate hasta cubrir dos tercios, gírala para que escurra el exceso y colócala sobre papel encerado. Si quieres decorar, pasa un tenedor con chocolate de otro color por encima para hacer hilos. Deja secar en un lugar fresco, no al sol.
 
-![Detalle de fresas con hojas recién bañadas en chocolate con leche y chocolate blanco con hilos oscuros, secándose sobre papel encerado en la barra de una cocina en la Ciudad de México, un recipiente de vidrio con chocolate fundido al fondo, luz de ventana, encuadre cenital](/img/blog/fresas-con-chocolate-para-fiesta/escena-1.avif "Fresas secas, chocolate de cobertura y papel encerado: lo único que necesitas para bañarlas en casa")
-![Jardín amplio de una casa en el Estado de México con una mesa de postres con base de fresas con chocolate bajo sombra de árbol, mantel claro, y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa con torres decorativas y mallas, sin personas, luz de tarde](/img/blog/fresas-con-chocolate-para-fiesta/escena-2.avif "Las fresas a la sombra y lejos del castillo: se comen en la mesa y se brinca con las manos limpias")
+![Detalle de fresas con hojas recién bañadas en chocolate con leche y chocolate blanco con hilos oscuros, secándose sobre papel encerado en la barra de una cocina en la Ciudad de México, un recipiente de vidrio con chocolate fundido al fondo, luz de ventana, encuadre cenital](/img/blog/fresas-con-chocolate-para-fiesta/fresas-decoradas-con-chocolate-blanco-y-oscuro.avif "Fresas secas, chocolate de cobertura y papel encerado: lo único que necesitas para bañarlas en casa")
+![Jardín amplio de una casa en el Estado de México con una mesa de postres con base de fresas con chocolate bajo sombra de árbol, mantel claro, y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa con torres decorativas y mallas, sin personas, luz de tarde](/img/blog/fresas-con-chocolate-para-fiesta/fresas-con-chocolate-y-castillo-inflable-rosa.avif "Las fresas a la sombra y lejos del castillo: se comen en la mesa y se brinca con las manos limpias")
 
 ## ¿Cómo conservar las fresas con chocolate hasta la fiesta?
 

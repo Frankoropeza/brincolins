@@ -8,13 +8,13 @@ updatedDate: "2026-11-04"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/ideas-fiesta-infantil-cdmx/portada.avif"
+heroImage: "/img/blog/ideas-fiesta-infantil-cdmx/jardin-con-pinata-globos-y-papel-picado.avif"
 heroImageAlt: "Jardín de una casa en la Ciudad de México decorado para una fiesta infantil, con mesa de pastel, globos y piñata"
 galleryImages:
-  - "/img/blog/ideas-fiesta-infantil-cdmx/img1.avif"
-  - "/img/blog/ideas-fiesta-infantil-cdmx/img2.avif"
-  - "/img/blog/ideas-fiesta-infantil-cdmx/img3.avif"
-  - "/img/blog/ideas-fiesta-infantil-cdmx/img4.avif"
+  - "/img/blog/ideas-fiesta-infantil-cdmx/castillo-inflable-azul-y-amarillo-con-globos.avif"
+  - "/img/blog/ideas-fiesta-infantil-cdmx/costura-de-inflable-azul-y-amarillo.avif"
+  - "/img/blog/ideas-fiesta-infantil-cdmx/inflable-de-pastel-con-globos-en-salon.avif"
+  - "/img/blog/ideas-fiesta-infantil-cdmx/brincolin-rosa-con-resbaladilla-en-patio.avif"
 intro:
   - "Planear una **fiesta infantil en la Ciudad de México** puede abrumar con tantas opciones: salones, jardines, azoteas, temáticas, menús y entretenimiento. En **BRINCOLINS** llevamos inflables a cumpleaños en colonias como Coyoacán, Narvarte, Del Valle y Polanco, y en municipios del **Estado de México**, así que sabemos qué suele funcionar y qué complica el día."
   - "Esta guía reúne **10 ideas prácticas** para organizar un cumpleaños infantil sin gastar de más: de la temática a los tiempos, el menú y el inflable adecuado para cada edad. Al final tendrás un plan claro; si prefieres, escríbenos por **WhatsApp** y te ayudamos a armar tu **fiesta en CDMX**."
@@ -165,7 +165,7 @@ Los papás también necesitan su espacio: sillas, mesa y una botana lejos del ru
 
 Eso sí, que la zona de adultos tenga vista al inflable y no quede de espaldas a los niños. Asigna a un adulto por turno para vigilar la entrada y la salida del brincolín, y rota cada media hora para que nadie se quede sin comer.
 
-![Zona de descanso para adultos con sillas y mesa a la sombra, con vista despejada al área de juego del jardín](/img/blog/ideas-fiesta-infantil-cdmx/escena-1.avif "La zona de adultos funciona mejor a la sombra y con vista directa al área de juego.")
+![Zona de descanso para adultos con sillas y mesa a la sombra, con vista despejada al área de juego del jardín](/img/blog/ideas-fiesta-infantil-cdmx/mesa-y-sillas-bajo-arbol-en-jardin.avif "La zona de adultos funciona mejor a la sombra y con vista directa al área de juego.")
 ![Inflable Castillo de Princesas instalado en el patio de una escuela para la kermés](/img/inflables/castillo-princesas/castillo-princesas-kermes-escolar.avif "Castillo de Princesas en una kermés escolar")
 
 ## 10. Contrata con anticipación

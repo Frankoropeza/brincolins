@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Castillo Baby"
 author: "Equipo BRINCOLINS"
 readTime: "15 min"
-heroImage: "/img/blog/fiesta-de-2-anos-ideas-inflable-cdmx/portada.avif"
+heroImage: "/img/blog/fiesta-de-2-anos-ideas-inflable-cdmx/mesa-infantil-con-sillas-y-globos-pastel.avif"
 heroImageAlt: "Patio de casa preparado para una fiesta de 2 años, con mesa infantil baja, globos en tonos suaves y un inflable pequeño al fondo"
 galleryImages:
   - "/img/inflables/mini-castillo/mini-castillo-renta-cdmx.avif"
@@ -126,7 +126,7 @@ La pintacaritas viene sólo dentro de un paquete; no se vende por separado. Con 
 
 Una manta grande con pelotas suaves, bloques de espuma y cuentos resuelve los ratos en que el inflable está cerrado. Para quien se cansa antes, es el lugar de descanso sin salir de la fiesta.
 
-![Manta grande extendida en el patio con pelotas suaves, bloques de espuma y cuentos de cartón para niños pequeños](/img/blog/fiesta-de-2-anos-ideas-inflable-cdmx/escena-1.avif "Una zona de juego en el piso sostiene los ratos en que el inflable está cerrado")
+![Manta grande extendida en el patio con pelotas suaves, bloques de espuma y cuentos de cartón para niños pequeños](/img/blog/fiesta-de-2-anos-ideas-inflable-cdmx/tapete-infantil-con-bloques-pelotas-y-cuentos.avif "Una zona de juego en el piso sostiene los ratos en que el inflable está cerrado")
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")
 
 #### Música y burbujas

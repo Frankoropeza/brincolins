@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "baby-shower"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/que-lleva-una-mesa-de-dulces-para-baby-shower/portada.avif"
+heroImage: "/img/blog/que-lleva-una-mesa-de-dulces-para-baby-shower/mesa-para-baby-shower-con-globos-y-recuerdos.avif"
 heroImageAlt: "Mesa de dulces para baby shower completa en un salón de la Ciudad de México, vista de frente: frascos de vidrio a distintas alturas con malvaviscos y grageas en crema y verde salvia, stand de cupcakes, galletas de biberón, bolsitas de recuerdo etiquetadas y arco de globos crema al fondo, luz suave"
 intro:
   - "Cuando empiezas a planear la mesa de dulces del baby shower, la lista crece sola: gomitas, chocolates, cupcakes, galletas, macarons, bolsitas. Lo difícil es saber qué es indispensable, qué sobra y cuánto comprar de cada cosa sin quedarte corta ni regalar kilos al final."
@@ -88,8 +88,8 @@ Una mesa casera para 20 a 30 invitadas se ve completa con cinco a ocho variedade
 
 Si la mesa es de niña o de niño y quieres una versión mínima, las guías de [mesa de dulces sencilla para baby shower de niña](/blog/mesa-de-dulces-baby-shower-nina-sencilla/) y de [mesa de dulces sencilla para baby shower de niño](/blog/mesa-de-dulces-baby-shower-nino-sencilla/) tienen paletas y presupuesto.
 
-![Detalle de dulces para mesa de dulces de baby shower en una terraza de Tlalpan: frascos de vidrio con malvaviscos blancos, grageas perla y ositos de goma verde salvia, chocolates envueltos en papel dorado sobre una charola de madera clara, macarons crema al frente, luz natural suave de mañana, encuadre cerrado](/img/blog/que-lleva-una-mesa-de-dulces-para-baby-shower/escena-1.avif "Dulces elegidos por color: malvaviscos, grageas, gomitas y chocolates en la misma paleta")
-![Sala amplia de una casa en la Ciudad de México con techo alto: la mesa de dulces de baby shower en crema y salvia contra la pared y, a varios metros sobre un piso despejado, el inflable Castillo Baby, pequeño, de colores y con techo de castillo, sin personas, luz de tarde por la ventana](/img/blog/que-lleva-una-mesa-de-dulces-para-baby-shower/escena-2.avif "El Castillo Baby cabe en interiores: la mesa queda en su pared y los bebés brincan aparte")
+![Detalle de dulces para mesa de dulces de baby shower en una terraza de Tlalpan: frascos de vidrio con malvaviscos blancos, grageas perla y ositos de goma verde salvia, chocolates envueltos en papel dorado sobre una charola de madera clara, macarons crema al frente, luz natural suave de mañana, encuadre cerrado](/img/blog/que-lleva-una-mesa-de-dulces-para-baby-shower/malvaviscos-blancos-con-gomitas-verdes-y-chocolates-dorados.avif "Dulces elegidos por color: malvaviscos, grageas, gomitas y chocolates en la misma paleta")
+![Sala amplia de una casa en la Ciudad de México con techo alto: la mesa de dulces de baby shower en crema y salvia contra la pared y, a varios metros sobre un piso despejado, el inflable Castillo Baby, pequeño, de colores y con techo de castillo, sin personas, luz de tarde por la ventana](/img/blog/que-lleva-una-mesa-de-dulces-para-baby-shower/mesa-para-baby-shower-con-castillo-inflable.avif "El Castillo Baby cabe en interiores: la mesa queda en su pared y los bebés brincan aparte")
 
 ## ¿Qué postres van en una mesa de dulces de baby shower?
 

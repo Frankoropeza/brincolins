@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chamoy"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/que-es-una-chamoyada/portada.avif"
+heroImage: "/img/blog/que-es-una-chamoyada/chamoyadas-con-mango-en-vasos-escarchados.avif"
 heroImageAlt: "Chamoyada de mango en vasos transparentes con borde escarchado de chile, capas rojas de chamoy y cubos de mango fresco encima, sobre mantel mexicano de rayas en un jardín de Coyoacán, luz de media tarde, encuadre cerrado a la altura de la mesa"
 intro:
   - "La chamoyada es de las cosas que todos piden en una fiesta mexicana y que pocos saben preparar bien para treinta personas. Sale aguada, se derrite en diez minutos o pica tanto que los niños la dejan en la mesa. Y cuando hay inflable, además, termina pegajosa en la lona si nadie pone reglas."
@@ -109,8 +109,8 @@ Para una chamoyada de vaso mediano, la secuencia es siempre la misma.
 - Licúa en tandas pequeñas: la licuadora llena se calienta y deja trozos.
 - Ten los vasos escarchados listos antes de licuar.
 
-![Detalle de chamoyadas en vasos transparentes con borde rojo de chile, rayas de chamoy por dentro y granizado de mango coronado con cubos frescos, junto a chile en polvo y limones partidos sobre madera clara en una terraza de la Ciudad de México, encuadre cenital](/img/blog/que-es-una-chamoyada/escena-1.avif "El chamoy va en tres lugares: el borde, las paredes del vaso y entre capas del granizado")
-![Jardín en el Estado de México con una fuente de chamoy sobre mantel mexicano a la sombra de un árbol, charolas con gomitas y mango, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios, niños de espaldas fuera de foco, luz de tarde](/img/blog/que-es-una-chamoyada/escena-2.avif "La estación de chamoy a la sombra y a varios metros del inflable Jungla: las filas no se cruzan")
+![Detalle de chamoyadas en vasos transparentes con borde rojo de chile, rayas de chamoy por dentro y granizado de mango coronado con cubos frescos, junto a chile en polvo y limones partidos sobre madera clara en una terraza de la Ciudad de México, encuadre cenital](/img/blog/que-es-una-chamoyada/chamoyadas-de-mango-con-chile-y-limon.avif "El chamoy va en tres lugares: el borde, las paredes del vaso y entre capas del granizado")
+![Jardín en el Estado de México con una fuente de chamoy sobre mantel mexicano a la sombra de un árbol, charolas con gomitas y mango, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios, niños de espaldas fuera de foco, luz de tarde](/img/blog/que-es-una-chamoyada/fuente-de-chamoy-con-mango-e-inflable-selvatico.avif "La estación de chamoy a la sombra y a varios metros del inflable Jungla: las filas no se cruzan")
 
 ## ¿Chamoyada en vaso o fuente de chamoy: qué conviene en una fiesta?
 

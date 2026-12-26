@@ -88,7 +88,7 @@ Cuando la escuela no tiene espacio o no permite inflables, el festejo se mueve a
 - **Que la superficie sea plana.** Sin vidrio, piedras sueltas ni objetos punzantes.
 - **Que haya acceso para el equipo.** Y una toma de corriente cerca del área.
 
-![Patio cívico de una escuela con área a cielo abierto, sillas acomodadas para la ceremonia y un templete con flores blancas](/img/blog/graduacion-kinder-primaria-con-inflable/escena-1.avif "Antes de apartar, confirma con la dirección qué área del patio queda a cielo abierto y dónde está la toma de corriente.")
+![Patio cívico de una escuela con área a cielo abierto, sillas acomodadas para la ceremonia y un templete con flores blancas](/img/blog/graduacion-kinder-primaria-con-inflable/patio-escolar-con-sillas-y-templete.avif "Antes de apartar, confirma con la dirección qué área del patio queda a cielo abierto y dónde está la toma de corriente.")
 ![Inflable Castillo Blanco instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-blanco/castillo-blanco-patio-cochera.avif "Castillo Blanco en un patio de cemento, sobre lona")
 
 ## ¿Por qué un castillo blanco encaja con toga, birrete y fotos de grupo?

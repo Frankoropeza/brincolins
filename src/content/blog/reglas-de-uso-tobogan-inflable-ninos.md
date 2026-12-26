@@ -133,8 +133,8 @@ Todo lo que pueda golpear, romperse o atorarse. Si tienes una caja o una manta, 
 
 Ese último punto pesa en las fiestas temáticas. En una [fiesta de sirenas y piratas con el barco de escenario](/blog/fiesta-de-sirenas-y-piratas-con-inflable/), todos quieren subir con el disfraz completo. La capa y la espada esperan afuera. Si se lo dices desde la invitación, nadie llora.
 
-![Caja de cartón junto a la entrada de un inflable en un jardín, con zapatos infantiles, lentes y una capa de disfraz dentro](/img/blog/reglas-de-uso-tobogan-inflable-ninos/escena-1.avif "Una caja a la vista del adulto evita que zapatos y accesorios entren al tobogán.")
-![Adulto de espaldas parado a un costado de la salida de un tobogán inflable en un jardín amplio, con el pasto libre frente a la llegada](/img/blog/reglas-de-uso-tobogan-inflable-ninos/escena-2.avif "La llegada del tobogán va hacia el lado más despejado, lejos de mesas y caminos.")
+![Caja de cartón junto a la entrada de un inflable en un jardín, con zapatos infantiles, lentes y una capa de disfraz dentro](/img/blog/reglas-de-uso-tobogan-inflable-ninos/caja-con-zapatos-y-disfraces-junto-al-inflable.avif "Una caja a la vista del adulto evita que zapatos y accesorios entren al tobogán.")
+![Adulto de espaldas parado a un costado de la salida de un tobogán inflable en un jardín amplio, con el pasto libre frente a la llegada](/img/blog/reglas-de-uso-tobogan-inflable-ninos/adulto-junto-a-resbaladilla-inflable-en-jardin.avif "La llegada del tobogán va hacia el lado más despejado, lejos de mesas y caminos.")
 
 ## ¿Cómo se arman los turnos por edad y tamaño?
 

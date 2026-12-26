@@ -222,7 +222,7 @@ La excavación es la actividad que más ensucia, así que su lugar depende del p
 
 Tres reglas sirven en cualquier espacio. La arena no se acerca al inflable, porque los niños la meten en los zapatos y luego a la lona. Pon una cubeta con agua o un trapo húmedo para sacudir manos antes de entrar al brincolín. Y al final, la arena se cubre: si queda destapada, el lunes es arenero de gatos.
 
-![Tina con arena sobre una lona en un jardín, con brochas y dinosaurios de plástico a medio enterrar](/img/blog/fiesta-de-dinosaurios-con-inflable-cdmx/escena-1.avif "El arenero va sobre una lona y lejos de la entrada del inflable.")
+![Tina con arena sobre una lona en un jardín, con brochas y dinosaurios de plástico a medio enterrar](/img/blog/fiesta-de-dinosaurios-con-inflable-cdmx/excavacion-de-dinosaurios-en-tina-con-arena.avif "El arenero va sobre una lona y lejos de la entrada del inflable.")
 ![Inflable Jungla instalado en el patio de una escuela para la kermés](/img/inflables/mini-jungla/mini-jungla-kermes-escolar.avif "Jungla en una kermés escolar")
 
 Si no sabes cómo se comporta tu piso con un inflable, la guía de [instalación en pasto, cemento o tierra](/blog/donde-instalar-inflable-pasto-cemento-tierra/) resuelve las dudas típicas.

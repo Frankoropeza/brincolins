@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-dulces-inflable-cumpleanos-cdmx/portada.avif"
+heroImage: "/img/blog/mesa-dulces-inflable-cumpleanos-cdmx/mesa-de-dulces-con-arco-multicolor-pastel.avif"
 heroImageAlt: "Mesa de dulces decorada en el jardín de una casa de la Ciudad de México, lista antes de que lleguen los invitados"
 intro:
   - "En una fiesta infantil, **mesa de dulces e inflable** cubren momentos distintos: uno es movimiento y el otro es pausa, color y elección. Los niños brincan, se cansan, salen a tomar agua, se acercan a la mesa y vuelven a su turno. Funcionan juntos cuando cada uno tiene su lugar y su horario."
@@ -116,7 +116,7 @@ El error más común es poner la mesa de dulces justo enfrente de la salida del 
 
 Si además vas a rentar mesas y sillas para los invitados, el acomodo completo está en la sección de [mobiliario para fiestas](/servicios/mobiliario-para-fiestas/).
 
-![Mesa de dulces a la sombra en un patio, separada por un pasillo libre de la zona de juego infantil al fondo](/img/blog/mesa-dulces-inflable-cumpleanos-cdmx/escena-1.avif "La mesa a la sombra y lejos de la salida del juego: así no se cruzan los dos flujos.")
+![Mesa de dulces a la sombra en un patio, separada por un pasillo libre de la zona de juego infantil al fondo](/img/blog/mesa-dulces-inflable-cumpleanos-cdmx/mesa-de-dulces-bajo-sombrilla-en-jardin.avif "La mesa a la sombra y lejos de la salida del juego: así no se cruzan los dos flujos.")
 ![Inflable Castillo Baby instalado en el área verde común de una privada](/img/inflables/mini-castillo/mini-castillo-privada-condominio.avif "Castillo Baby en el área común de una privada")
 
 ### ¿Cuándo abrir la mesa de dulces?

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "bautizo"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/como-decorar-mesa-de-dulces-para-bautizo/portada.avif"
+heroImage: "/img/blog/como-decorar-mesa-de-dulces-para-bautizo/mesa-blanca-para-bautizo-con-pastel-y-cruz.avif"
 heroImageAlt: "Ideas de mesa de dulces para bautizo en un salón con ventanales: fondo de tela blanca con una cruz de madera clara, mantel blanco hasta el piso, frascos de vidrio a tres alturas con peladillas y malvaviscos, pastel blanco pequeño en stand al centro y flores blancas a un lado, luz natural, encuadre frontal"
 intro:
   - "Una mesa de dulces de bautizo se ve bien o se ve improvisada por el orden en que se arma, más que por los dulces que lleva. Si se empieza por los frascos y al final se busca dónde poner la cruz, todo queda amontonado. Y si se monta con prisa porque la familia ya viene de la iglesia, se nota en las fotos."
@@ -113,8 +113,8 @@ Llena los frascos de atrás hacia adelante. Alterna los dulces blancos con los d
 
 Las etiquetas con el nombre del bebé al final, cuando cada frasco ya está en su lugar. Las flores en jarrón bajo a un lado, sin que suelten polen ni pétalos sobre dulces destapados. Los bolos a un costado de la mesa o en una charola aparte, para que no estorben las fotos. Y un bote de basura discreto junto a la mesa.
 
-![Detalle del montaje de una mesa de dulces para bautizo en un salón: frascos de vidrio a tres alturas con peladillas blancas y malvaviscos, etiquetas blancas lisas con filo dorado, galletas glaseadas de paloma en base de cristal y una flor blanca, luz natural de ventana, encuadre cerrado](/img/blog/como-decorar-mesa-de-dulces-para-bautizo/escena-1.avif "Tres alturas y etiquetas al final: así la mesa no se ve amontonada")
-![Jardín de una casa en el Estado de México con una mesa de dulces blanca a la sombra de una pérgola y, a varios metros sobre el pasto, el inflable Gusanitos con túnel verde de entrada, arcos de colores y resbaladilla doble con dos gusanos, niños de espaldas fuera de foco, luz de mediodía](/img/blog/como-decorar-mesa-de-dulces-para-bautizo/escena-2.avif "La mesa a la sombra y lejos de la resbaladilla: cada zona con su propio paso")
+![Detalle del montaje de una mesa de dulces para bautizo en un salón: frascos de vidrio a tres alturas con peladillas blancas y malvaviscos, etiquetas blancas lisas con filo dorado, galletas glaseadas de paloma en base de cristal y una flor blanca, luz natural de ventana, encuadre cerrado](/img/blog/como-decorar-mesa-de-dulces-para-bautizo/peladillas-blancas-y-galletas-de-paloma-para-bautizo.avif "Tres alturas y etiquetas al final: así la mesa no se ve amontonada")
+![Jardín de una casa en el Estado de México con una mesa de dulces blanca a la sombra de una pérgola y, a varios metros sobre el pasto, el inflable Gusanitos con túnel verde de entrada, arcos de colores y resbaladilla doble con dos gusanos, niños de espaldas fuera de foco, luz de mediodía](/img/blog/como-decorar-mesa-de-dulces-para-bautizo/mesa-de-dulces-con-inflable-en-forma-gusanito.avif "La mesa a la sombra y lejos de la resbaladilla: cada zona con su propio paso")
 
 ## ¿Qué ideas de decoración funcionan en una mesa de dulces de bautizo?
 

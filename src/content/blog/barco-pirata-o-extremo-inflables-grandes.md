@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Barco Pirata"
 author: "Equipo BRINCOLINS"
 readTime: "14 min"
-heroImage: "/img/blog/barco-pirata-o-extremo-inflables-grandes/portada.avif"
+heroImage: "/img/blog/barco-pirata-o-extremo-inflables-grandes/jardin-amplio-con-pasto-y-carpa-blanca.avif"
 heroImageAlt: "Jardín amplio con pasto parejo y árboles altos, listo para instalar un inflable grande"
 galleryImages: []
 intro:
@@ -95,7 +95,7 @@ El barco necesita 5.2 m de altura libre; el Extremo, 4.5 m. Esa diferencia desca
 
 Mide desde el piso hasta el primer obstáculo encima del área: cable, rama, toldo o alero. Hazlo en el punto exacto, no en el centro del jardín. En la ficha del barco tienes los requisitos de suelo, altura y acceso, y en la [tabla de medidas de inflables](/blog/medidas-de-inflables-para-fiestas-tabla/) puedes comparar todos los modelos.
 
-![Persona de espaldas midiendo con cinta métrica la altura entre el pasto y la rama de un árbol en un jardín amplio](/img/blog/barco-pirata-o-extremo-inflables-grandes/escena-1.avif "Mide la altura libre en el punto exacto donde irá el inflable, no al centro del jardín")
+![Persona de espaldas midiendo con cinta métrica la altura entre el pasto y la rama de un árbol en un jardín amplio](/img/blog/barco-pirata-o-extremo-inflables-grandes/medicion-de-altura-bajo-rama-con-flexometro.avif "Mide la altura libre en el punto exacto donde irá el inflable, no al centro del jardín")
 ![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-kermes-escolar.avif "Barco Pirata en una kermés escolar")
 
 ### Cuando no alcanza para ninguno

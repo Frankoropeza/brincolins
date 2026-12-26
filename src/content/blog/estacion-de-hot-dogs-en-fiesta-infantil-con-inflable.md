@@ -7,7 +7,7 @@ publishDate: "2026-12-24"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/estacion-de-hot-dogs-en-fiesta-infantil-con-inflable/estacion-de-hot-dogs-con-castillo-inflable.avif"
 heroImageAlt: "Jardín de fiesta infantil con un inflable tipo castillo colorido al fondo y una estación de hot dogs bajo sombra con barra de toppings, pan, servilletas y mesa con mantel crema"
 heroCaption: "Estación de hot dogs en jardín con inflable al fondo."
 intro:

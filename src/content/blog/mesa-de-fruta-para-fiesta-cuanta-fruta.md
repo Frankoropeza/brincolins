@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-frutas"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/portada.avif"
+heroImage: "/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/mesa-de-fruta-picada-con-vasos-y-bascula.avif"
 heroImageAlt: "Mesa de fruta para fiesta en un jardín de la Ciudad de México: filas de vasos transparentes con fruta picada de sandía, melón, piña y mango, una charola grande de fruta sobre hielo, báscula de cocina a un lado, mantel blanco, sombra de árbol y luz suave de mañana"
 intro:
   - "La pregunta más común antes de una fiesta con fruta es cuánta comprar. Si compras de menos, a media tarde la mesa queda vacía; si compras de más, terminas regalando sandías. Y en la báscula del mercado todo se complica, porque una piña pesa mucho más de lo que rinde en vasos."
@@ -104,8 +104,8 @@ Los números del ejemplo son solo para mostrar la cuenta: pesa tus propios vasos
 
 Reparte la fruta limpia entre cinco o seis frutas, dando más peso a las favoritas (sandía, mango, fresa) y menos a las de color o acompañamiento (kiwi, uva). Así nada sobra por exceso de una sola.
 
-![Detalle de fruta picada para fiesta en una cocina de casa en la Ciudad de México: recipientes transparentes tapados con cubos de sandía, melón, piña y mango, una báscula de cocina con un vaso lleno de fruta, cáscaras en un tazón aparte, luz natural de ventana, encuadre cerrado](/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/escena-1.avif "Pesar un vaso lleno es la forma más fiable de saber cuántos kilos comprar")
-![Jardín de una casa en el Estado de México con una mesa de fruta a la sombra de un árbol, vasos de fruta sobre charolas con hielo y, a varios metros al fondo, el inflable Barco Pirata con mástil, velas y tobogán sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/escena-2.avif "La fruta en frío y a la sombra, lejos de la salida del tobogán")
+![Detalle de fruta picada para fiesta en una cocina de casa en la Ciudad de México: recipientes transparentes tapados con cubos de sandía, melón, piña y mango, una báscula de cocina con un vaso lleno de fruta, cáscaras en un tazón aparte, luz natural de ventana, encuadre cerrado](/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/fruta-picada-en-recipientes-con-bascula.avif "Pesar un vaso lleno es la forma más fiable de saber cuántos kilos comprar")
+![Jardín de una casa en el Estado de México con una mesa de fruta a la sombra de un árbol, vasos de fruta sobre charolas con hielo y, a varios metros al fondo, el inflable Barco Pirata con mástil, velas y tobogán sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/vasos-de-fruta-con-barco-inflable-al-fondo.avif "La fruta en frío y a la sombra, lejos de la salida del tobogán")
 
 ## ¿Vasos de fruta, fruta picada en charola o charola de fruta entera?
 

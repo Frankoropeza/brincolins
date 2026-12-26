@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "stand-para-pastel"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/pastel-para-boda-civil/portada.avif"
+heroImage: "/img/blog/pastel-para-boda-civil/pastel-blanco-de-un-piso-con-eucalipto.avif"
 heroImageAlt: "Pastel de boda civil de un piso, cuadrado, con betún blanco liso y una rama de flores blancas y eucalipto en una esquina, sobre un stand floral sencillo con mantel de lino, en la terraza de una casa en la Ciudad de México, luz suave de tarde, encuadre frontal"
 intro:
   - "La boda civil suele ser más pequeña que la religiosa: la familia cercana, los testigos y un grupo de amigos en casa, en un jardín o en el salón privado de un restaurante. El pastel también cambia de escala, y aparecen las dudas: si alcanza con un piso, si conviene cuadrado o redondo y cómo hacer que un pastel pequeño luzca en la foto."
@@ -86,8 +86,8 @@ El pastel cuadrado de boda civil funciona muy bien en bodas pequeñas de estilo 
 
 Las porciones que rinde cada forma dependen del tamaño y del corte; confírmalo con tu pastelero antes de decidir solo por estética.
 
-![Detalle de un pastel de boda civil redondo de dos pisos con betún marfil texturizado, flores frescas blancas y hojas verdes entre los pisos, sobre stand de cristal con base dorada, mantel de lino crudo, luz natural de ventana en un comedor, encuadre cerrado de tres cuartos](/img/blog/pastel-para-boda-civil/escena-1.avif "Dos pisos con flores frescas entre ellos: un pastel sencillo que se ve formal en la foto")
-![Jardín de una casa en la Ciudad de México con la mesa del pastel de boda civil a la sombra de un árbol, mantel blanco y stand floral, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco de 5 por 7 metros, luz de tarde, sin personas](/img/blog/pastel-para-boda-civil/escena-2.avif "El Castillo Blanco combina con la decoración de la boda y queda lejos de la mesa del pastel")
+![Detalle de un pastel de boda civil redondo de dos pisos con betún marfil texturizado, flores frescas blancas y hojas verdes entre los pisos, sobre stand de cristal con base dorada, mantel de lino crudo, luz natural de ventana en un comedor, encuadre cerrado de tres cuartos](/img/blog/pastel-para-boda-civil/pastel-marfil-texturizado-con-flores-entre-pisos.avif "Dos pisos con flores frescas entre ellos: un pastel sencillo que se ve formal en la foto")
+![Jardín de una casa en la Ciudad de México con la mesa del pastel de boda civil a la sombra de un árbol, mantel blanco y stand floral, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco de 5 por 7 metros, luz de tarde, sin personas](/img/blog/pastel-para-boda-civil/pastel-de-boda-civil-con-inflable-blanco.avif "El Castillo Blanco combina con la decoración de la boda y queda lejos de la mesa del pastel")
 
 ## ¿Qué diseños de pastel de boda civil se ven bien sin recargarse?
 

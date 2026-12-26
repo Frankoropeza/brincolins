@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "cumpleanos-infantil"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/golosinas-para-mesa-de-dulces-fiesta-infantil/portada.avif"
+heroImage: "/img/blog/golosinas-para-mesa-de-dulces-fiesta-infantil/bomboneras-con-gomitas-y-galletas-glaseadas.avif"
 heroImageAlt: "Golosinas que lleva una mesa de dulces para fiesta infantil en un jardín de Coyoacán: bomboneras de cristal con gomitas rojas y amarillas, malvaviscos trenzados, chocolates envueltos y galletas glaseadas sobre mantel blanco, luz suave de media tarde, encuadre frontal a la altura de la mesa"
 intro:
   - "Ir a la dulcería sin lista termina igual casi siempre: bolsas de todo, una mesa con quince colores, dulces que los niños pequeños no pueden comer y, a media fiesta, alguien brincando en el inflable con una paleta en la boca."
@@ -109,8 +109,8 @@ Algunos criterios para ajustar ese cálculo:
 - **No compres para el que no confirmó.** Agrega un margen pequeño, no uno de 30 %.
 - **Lo que sobra no se pierde.** Se empaca al final y se reparte entre los invitados o se queda en casa.
 
-![Detalle de golosinas para fiesta infantil en una mesa de dulces sobre terraza de la Ciudad de México: bomboneras de cristal con gomitas rojas, ositos amarillos, malvaviscos trenzados blancos y rosas, galletas glaseadas en forma de estrella sobre cake stand, luz natural lateral, plano cerrado con fondo desenfocado](/img/blog/golosinas-para-mesa-de-dulces-fiesta-infantil/escena-1.avif "Gomitas, malvaviscos y galletas: dulces suaves que se comen en la mesa")
-![Mesa de dulces para fiesta infantil a la sombra de un árbol en un jardín de Naucalpan, con frascos de gomitas rojas y amarillas y galletas glaseadas, y a varios metros al fondo el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla y mallas laterales, niños de espaldas fuera de foco](/img/blog/golosinas-para-mesa-de-dulces-fiesta-infantil/escena-2.avif "La mesa a la sombra y lejos de la entrada del inflable")
+![Detalle de golosinas para fiesta infantil en una mesa de dulces sobre terraza de la Ciudad de México: bomboneras de cristal con gomitas rojas, ositos amarillos, malvaviscos trenzados blancos y rosas, galletas glaseadas en forma de estrella sobre cake stand, luz natural lateral, plano cerrado con fondo desenfocado](/img/blog/golosinas-para-mesa-de-dulces-fiesta-infantil/gomitas-malvaviscos-y-galletas-de-estrella.avif "Gomitas, malvaviscos y galletas: dulces suaves que se comen en la mesa")
+![Mesa de dulces para fiesta infantil a la sombra de un árbol en un jardín de Naucalpan, con frascos de gomitas rojas y amarillas y galletas glaseadas, y a varios metros al fondo el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla y mallas laterales, niños de espaldas fuera de foco](/img/blog/golosinas-para-mesa-de-dulces-fiesta-infantil/mesa-de-golosinas-con-inflable-de-dragones.avif "La mesa a la sombra y lejos de la entrada del inflable")
 
 ## ¿Qué dulces NO poner en la mesa si hay inflable?
 

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chamoy"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/frutas-con-chamoy-para-fiesta/portada.avif"
+heroImage: "/img/blog/frutas-con-chamoy-para-fiesta/vasos-y-brochetas-de-fruta-con-chamoy.avif"
 heroImageAlt: "Frutas con chamoy para fiesta en vasos transparentes con mango, piña, jícama y pepino bañados en chamoy y chile en polvo, junto a brochetas de fruta de colores en una charola de barro, en un patio de Iztapalapa con muro de color, luz suave de tarde"
 intro:
   - "Las frutas con chamoy son lo primero que se acaba en una fiesta mexicana. Gustan a niños y adultos, refrescan y equilibran la botana frita. El problema es que se preparan con anticipación, pasan horas fuera del refrigerador y muchas veces terminan calientes, aguadas o con moscas."
@@ -112,8 +112,8 @@ Los palillos son un riesgo para niños pequeños: para menores de 6 años, la mi
 
 En la fuente, el operador baña la fruta en chamoy al momento, en el nivel de picor que pide cada invitado. Se pone fruta (mango, sandía, jícama, pepino), gomitas, palomitas dulces y pretzels. Es la forma más ordenada de servir frutas con chamoy a muchos invitados: nadie mete la mano en la charola y el picor se controla en cada porción.
 
-![Vasos transparentes con bastones de jícama y pepino y cubos de mango y piña junto a brochetas de sandía, fresa y melón sobre charola de madera, con chamoy en pasta, chile en polvo y limones, en una terraza techada de la Ciudad de México, encuadre cenital](/img/blog/frutas-con-chamoy-para-fiesta/escena-1.avif "Vasos con fruta firme y brochetas de colores: el chamoy se agrega al servir")
-![Jardín en Tlalnepantla con una fuente de chamoy de acero inoxidable sobre mantel mexicano a la sombra de una lona, tazones con mango, jícama y pepino, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios, niños de espaldas fuera de foco](/img/blog/frutas-con-chamoy-para-fiesta/escena-2.avif "La fuente de chamoy como estación de fruta, a la sombra y a varios metros del inflable Jungla")
+![Vasos transparentes con bastones de jícama y pepino y cubos de mango y piña junto a brochetas de sandía, fresa y melón sobre charola de madera, con chamoy en pasta, chile en polvo y limones, en una terraza techada de la Ciudad de México, encuadre cenital](/img/blog/frutas-con-chamoy-para-fiesta/charola-de-frutas-con-chamoy-y-limon.avif "Vasos con fruta firme y brochetas de colores: el chamoy se agrega al servir")
+![Jardín en Tlalnepantla con una fuente de chamoy de acero inoxidable sobre mantel mexicano a la sombra de una lona, tazones con mango, jícama y pepino, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios, niños de espaldas fuera de foco](/img/blog/frutas-con-chamoy-para-fiesta/fuente-de-chamoy-con-fruta-en-jardin.avif "La fuente de chamoy como estación de fruta, a la sombra y a varios metros del inflable Jungla")
 
 ## ¿Cuánta fruta con chamoy calcular por invitado?
 

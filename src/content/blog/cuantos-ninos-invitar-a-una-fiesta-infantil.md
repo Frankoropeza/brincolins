@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/cuantos-ninos-invitar-a-una-fiesta-infantil/portada.avif"
+heroImage: "/img/blog/cuantos-ninos-invitar-a-una-fiesta-infantil/libreta-con-casillas-vasos-y-lapices-de-colores.avif"
 heroImageAlt: "Libreta con una lista de invitados para saber cuántos niños invitar a una fiesta infantil, junto a lápices de colores y vasos de papel sobre una mesa de jardín"
 intro:
   - "La lista de invitados decide casi todo lo demás: cuánta comida comprar, de qué tamaño pedir el pastel, cuántos recuerdos armar y qué inflable cabe en la fiesta. Si la lista crece sin control, el presupuesto y el espacio se quedan cortos."
@@ -87,8 +87,8 @@ Algunas señales de que el espacio no da para más invitados:
 
 En un departamento el número cómodo de invitados es menor. Ahí conviene un inflable chico apto para interiores, como el [Castillo Baby](/inflables/mini-castillo/), pensado para niños de 1 a 3 años, y una lista corta. Si la familia es grande, una opción es hacer la fiesta en dos momentos: niños por la tarde y adultos más tarde, o mover la celebración a un patio o salón.
 
-![Patio de una casa con mesas plegables acomodadas a un costado, sillas infantiles y un área de pasto libre al fondo, luz de mediodía](/img/blog/cuantos-ninos-invitar-a-una-fiesta-infantil/escena-1.avif "Repartir el patio en zona de juego, zona de mesas y pasillos ayuda a saber cuántos invitados caben de verdad")
-![Grupo de niños de espaldas formados en fila junto a la entrada de un inflable en un jardín, con un adulto a un lado organizando el turno](/img/blog/cuantos-ninos-invitar-a-una-fiesta-infantil/escena-2.avif "Con listas grandes, los turnos por edad y un adulto en la entrada mantienen el orden en el inflable")
+![Patio de una casa con mesas plegables acomodadas a un costado, sillas infantiles y un área de pasto libre al fondo, luz de mediodía](/img/blog/cuantos-ninos-invitar-a-una-fiesta-infantil/mesas-plegables-con-sillas-infantiles-frente-al-jardin.avif "Repartir el patio en zona de juego, zona de mesas y pasillos ayuda a saber cuántos invitados caben de verdad")
+![Grupo de niños de espaldas formados en fila junto a la entrada de un inflable en un jardín, con un adulto a un lado organizando el turno](/img/blog/cuantos-ninos-invitar-a-una-fiesta-infantil/fila-infantil-en-la-entrada-del-brincolin.avif "Con listas grandes, los turnos por edad y un adulto en la entrada mantienen el orden en el inflable")
 
 ## ¿Cuántos niños alcanzan con tu presupuesto?
 

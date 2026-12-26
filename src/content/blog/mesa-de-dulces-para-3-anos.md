@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "cumpleanos-infantil"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-dulces-para-3-anos/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-3-anos/cupcakes-amarillos-con-fruta-y-vasitos-de-gelatina.avif"
 heroImageAlt: "Mesa de dulces para 3 años en una terraza techada de Coyoacán: mantel crema, galletas de animalitos en frascos bajos, cupcakes con betún amarillo pálido, mini donas en un cake stand, vasitos con fruta picada y gelatina, globos en amarillo y azul cielo al fondo, luz suave de mañana"
 intro:
   - "Una mesa de dulces para niños de 1 a 3 años no se arma igual que una para niños de primaria. Los invitados se meten todo a la boca, alcanzan más de lo que crees, se cansan a media fiesta y muchos todavía duermen siesta. La lista de dulces de una fiesta normal, aquí, tiene la mitad de cosas que no deberían comer."
@@ -67,8 +67,8 @@ Si hay niños con alergias, pregunta al confirmar asistencia y marca con etiquet
 
 Un niño de 2 años alcanza el borde de una mesa estándar con la mano extendida, y un niño de 3 jala el mantel sin pensarlo. La mesa se arma pensando en eso.
 
-![Detalle de una mesa de dulces para niños de 1 a 3 años en un salón con luz natural: charola baja al frente con galletas de animalitos, mini donas y vasitos de gelatina en colores pastel, y al fondo frascos de cristal altos con gomitas, mantel crema hasta el piso, plano cerrado](/img/blog/mesa-de-dulces-para-3-anos/escena-1.avif "La charola de los pequeños al frente y los frascos de cristal al fondo")
-![Mesa de dulces para 3 años en amarillo pálido y azul cielo dentro de un salón de fiestas con techo alto en Tlalnepantla, y a varios metros, sobre tapete, el inflable Castillo Baby compacto de colores con torres pequeñas, niños pequeños de espaldas y fuera de foco, luz cálida interior](/img/blog/mesa-de-dulces-para-3-anos/escena-2.avif "El Castillo Baby cabe en interiores y deja espacio para la mesa")
+![Detalle de una mesa de dulces para niños de 1 a 3 años en un salón con luz natural: charola baja al frente con galletas de animalitos, mini donas y vasitos de gelatina en colores pastel, y al fondo frascos de cristal altos con gomitas, mantel crema hasta el piso, plano cerrado](/img/blog/mesa-de-dulces-para-3-anos/galletas-de-animalitos-con-minidonas-y-gelatinas.avif "La charola de los pequeños al frente y los frascos de cristal al fondo")
+![Mesa de dulces para 3 años en amarillo pálido y azul cielo dentro de un salón de fiestas con techo alto en Tlalnepantla, y a varios metros, sobre tapete, el inflable Castillo Baby compacto de colores con torres pequeñas, niños pequeños de espaldas y fuera de foco, luz cálida interior](/img/blog/mesa-de-dulces-para-3-anos/mesa-infantil-amarilla-con-castillo-inflable-en-salon.avif "El Castillo Baby cabe en interiores y deja espacio para la mesa")
 
 - **Tres franjas de profundidad.** Al frente, la charola de los pequeños, a su altura. En medio, postres y piezas para los adultos. Al fondo, contra la pared, los frascos de cristal y lo que no pueden comer.
 - **Mantel sin puntas colgando.** Que llegue al piso pero bien sujeto, o que quede justo al borde. Una punta suelta es una invitación a jalar.

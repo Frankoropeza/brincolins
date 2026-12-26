@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Decoración"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
-heroImage: "/img/blog/decoracion-completa-fiesta-infantil-cdmx-globos-inflable/portada.avif"
+heroImage: "/img/blog/decoracion-completa-fiesta-infantil-cdmx-globos-inflable/jardin-con-arco-floral-mesa-de-pastel-e-inflable.avif"
 heroImageAlt: "Jardín preparado para fiesta infantil con arco de globos en la entrada, backdrop detrás de la mesa de pastel e inflable al fondo"
 intro:
   - "Una fiesta infantil bien resuelta necesita dos cosas: **entretenimiento que mantenga ocupados a los niños** y **una decoración coherente** que se vea bien en persona y en fotos. Cuando globos, backdrop e inflable comparten paleta, el conjunto luce más cuidado sin que el presupuesto se dispare."
@@ -154,7 +154,7 @@ El orden que funciona es este:
 4. **Alinea los elementos de mesa.** Una vez definida la paleta de los tres elementos anteriores, la vajilla, los manteles y los centros de mesa simplemente se alinean a esos colores. Es la parte más fácil porque las decisiones ya fueron tomadas.
 5. **Cierra con los detalles.** Banderines, guirnaldas, letreros e iluminación completan el conjunto sin competir con los elementos principales.
 
-![Persona de espaldas armando un arco de globos verdes y dorados en la entrada de un jardín, con un inflable al fondo](/img/blog/decoracion-completa-fiesta-infantil-cdmx-globos-inflable/escena-1.avif "El arco se arma cuando el inflable ya está en su lugar, para que ambos queden alineados")
+![Persona de espaldas armando un arco de globos verdes y dorados en la entrada de un jardín, con un inflable al fondo](/img/blog/decoracion-completa-fiesta-infantil-cdmx-globos-inflable/montaje-del-arco-de-globos-verdes-y-dorados.avif "El arco se arma cuando el inflable ya está en su lugar, para que ambos queden alineados")
 ![Inflable Jungla instalado en el patio de una escuela para la kermés](/img/inflables/mini-jungla/mini-jungla-kermes-escolar.avif "Jungla en una kermés escolar")
 
 ## ¿Qué errores arruinan la decoración?

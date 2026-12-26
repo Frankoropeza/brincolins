@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "cumpleanos-infantil"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/ideas-mesa-de-dulces-tematica-infantil/portada.avif"
+heroImage: "/img/blog/ideas-mesa-de-dulces-tematica-infantil/mesa-de-dinosaurios-con-gomitas-y-galletas.avif"
 heroImageAlt: "Ideas de mesa de dulces para cumpleaños infantil con temática de dinosaurios en un jardín de Tlalpan: mantel verde salvia, frascos con gomitas verdes y naranjas, galletas glaseadas con huellas, cupcakes con hojas de fondant y huevos de chocolate en un nido de papel, luz de tarde, encuadre frontal"
 intro:
   - "Elegir la temática suele ser lo más fácil: el festejado ya la pidió. Lo difícil es convertir «quiero dinosaurios» o «quiero princesas» en una mesa que se vea bonita y que no termine siendo una mezcla de colores y figuras que no combinan entre sí."
@@ -81,8 +81,8 @@ Es una de las temáticas que más se piden para cumpleaños de niño. Funciona d
 
 **Atrezzo:** figuras de dinosaurio de juguete entre los frascos, hojas de palma al fondo y madera o rafia en la base.
 
-![Detalle de una mesa de dulces infantil de dinosaurios sobre mantel verde salvia en una terraza de Coyoacán: galletas glaseadas con huellas, huevos de chocolate en un nido de papel kraft, cupcakes con hojas de fondant y frascos con gomitas verdes y naranjas, luz natural lateral, plano cerrado](/img/blog/ideas-mesa-de-dulces-tematica-infantil/escena-1.avif "Huellas, huevos y hojas: tres motivos bastan para contar la temática")
-![Mesa de dulces de dinosaurios en verde y terracota a la sombra de un árbol en un jardín de Huixquilucan, y al fondo, a varios metros, el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla integrada y mallas laterales sobre el pasto, niños de espaldas fuera de foco](/img/blog/ideas-mesa-de-dulces-tematica-infantil/escena-2.avif "El rojo de los dragones combina con la terracota de la mesa")
+![Detalle de una mesa de dulces infantil de dinosaurios sobre mantel verde salvia en una terraza de Coyoacán: galletas glaseadas con huellas, huevos de chocolate en un nido de papel kraft, cupcakes con hojas de fondant y frascos con gomitas verdes y naranjas, luz natural lateral, plano cerrado](/img/blog/ideas-mesa-de-dulces-tematica-infantil/galletas-con-huellas-y-huevos-de-chocolate.avif "Huellas, huevos y hojas: tres motivos bastan para contar la temática")
+![Mesa de dulces de dinosaurios en verde y terracota a la sombra de un árbol en un jardín de Huixquilucan, y al fondo, a varios metros, el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla integrada y mallas laterales sobre el pasto, niños de espaldas fuera de foco](/img/blog/ideas-mesa-de-dulces-tematica-infantil/pastel-de-dinosaurios-con-brincolin-al-fondo.avif "El rojo de los dragones combina con la terracota de la mesa")
 
 **Inflable:** el [inflable Dragones Rojos](/inflables/dragones-rojos/) mide 5 × 3 × 2.80 m, es para niños de 3 a 8 años y tiene dos dragones con resbaladilla y mallas laterales. Va solo en exterior. Si quieres llevar la temática a toda la fiesta, la guía de [fiesta de dinosaurios con inflable en CDMX](/blog/fiesta-de-dinosaurios-con-inflable-cdmx/) tiene ideas de decoración, juegos y comida.
 

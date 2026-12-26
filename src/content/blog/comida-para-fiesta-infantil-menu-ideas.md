@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/comida-para-fiesta-infantil-menu-ideas/portada.avif"
+heroImage: "/img/blog/comida-para-fiesta-infantil-menu-ideas/cazuelas-de-guisados-con-tortillas-y-aguas-frescas.avif"
 heroImageAlt: "Comida para fiesta infantil servida en un jardín de la Ciudad de México: cazuelas de barro con guisados, tortillas en tortillero de tela, platos de cartón y aguas frescas en vitroleros, con un inflable de colores fuera de foco al fondo, luz de mediodía"
 intro:
   - "La comida es lo que más preocupa al organizar un cumpleaños: tiene que gustarle a niños de 4 años que solo comen quesadillas, a los primos de 11 que comen como adultos y a los abuelos que esperan algo de verdad. Y todo eso sin que el presupuesto se dispare ni que la anfitriona pase la fiesta en la cocina."
@@ -201,8 +201,8 @@ Lo que se deja listo antes es lo que te permite estar en la fiesta y no en la co
 - Recalentar guisados, calentar tortillas, dorar sincronizadas o freír flautas.
 - Rellenar agua y retirar platos sucios.
 
-![Cocina de una casa en la Ciudad de México con ollas tapadas de guisados, recipientes con salsas, una charola de flautas enrolladas cubierta con plástico y un vitrolero de agua de jamaica sobre la barra, sin personas, luz de mañana entrando por la ventana](/img/blog/comida-para-fiesta-infantil-menu-ideas/escena-1.avif "Guisados, salsas, flautas enrolladas y aguas frescas pueden quedar listos desde un día antes")
-![Mesa larga con mantel en un patio de casa en el Estado de México, platos de cartón con tacos de guisado, vasos con nombre, servilletas y un vitrolero de horchata, a varios metros de un inflable de colores que se ve al fondo y fuera de foco, luz de tarde](/img/blog/comida-para-fiesta-infantil-menu-ideas/escena-2.avif "La mesa de comida va a varios metros del inflable, con vasos marcados y la entrada cerrada durante la pausa")
+![Cocina de una casa en la Ciudad de México con ollas tapadas de guisados, recipientes con salsas, una charola de flautas enrolladas cubierta con plástico y un vitrolero de agua de jamaica sobre la barra, sin personas, luz de mañana entrando por la ventana](/img/blog/comida-para-fiesta-infantil-menu-ideas/guisados-flautas-y-agua-de-jamaica.avif "Guisados, salsas, flautas enrolladas y aguas frescas pueden quedar listos desde un día antes")
+![Mesa larga con mantel en un patio de casa en el Estado de México, platos de cartón con tacos de guisado, vasos con nombre, servilletas y un vitrolero de horchata, a varios metros de un inflable de colores que se ve al fondo y fuera de foco, luz de tarde](/img/blog/comida-para-fiesta-infantil-menu-ideas/mesa-con-tacos-horchata-e-inflable-al-fondo.avif "La mesa de comida va a varios metros del inflable, con vasos marcados y la entrada cerrada durante la pausa")
 
 ## ¿Cómo servir la comida sin batidero cerca del inflable?
 

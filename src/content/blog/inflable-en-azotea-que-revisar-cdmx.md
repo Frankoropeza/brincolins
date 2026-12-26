@@ -78,7 +78,7 @@ Una regla práctica: las entradas y salidas del inflable miran hacia el centro d
 
 Si después de medir resulta que no puedes separarte de los bordes, es mejor mover la fiesta. Un patio, un salón o un jardín de un familiar resuelven el problema sin riesgo. Si estás en ese punto, revisa la comparación de [salón de fiestas o fiesta en casa](/blog/salon-de-fiestas-o-fiesta-en-casa-cdmx/).
 
-![Azotea plana de una casa con pretil, tinaco al fondo y una cinta métrica extendida sobre el impermeabilizante](/img/blog/inflable-en-azotea-que-revisar-cdmx/escena-1.avif "Antes de apartar: mide de obstáculo a obstáculo y ubica las orillas.")
+![Azotea plana de una casa con pretil, tinaco al fondo y una cinta métrica extendida sobre el impermeabilizante](/img/blog/inflable-en-azotea-que-revisar-cdmx/azotea-impermeabilizada-con-tinaco-y-cinta-metrica.avif "Antes de apartar: mide de obstáculo a obstáculo y ubica las orillas.")
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 
 ## ¿Sobre qué piso se puede apoyar el inflable?

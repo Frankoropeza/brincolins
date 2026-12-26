@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "14 min"
-heroImage: "/img/blog/ideas-de-fiesta-por-edad-1-a-12-anos/portada.avif"
+heroImage: "/img/blog/ideas-de-fiesta-por-edad-1-a-12-anos/mesa-con-mantel-a-cuadros-y-globos.avif"
 heroImageAlt: "Jardín de una casa preparado para una fiesta infantil con mesa decorada, globos y un inflable genérico al fondo"
 tags:
   - "ideas de fiesta por edad"
@@ -95,8 +95,8 @@ La guía de [fiesta de 2 años](/blog/fiesta-de-2-anos-ideas-inflable-cdmx/) ord
 
 La guía de [fiesta de 3 años](/blog/fiesta-de-3-anos-ideas-inflable-cdmx/) incluye cronograma, juegos sencillos y qué castillo rentar.
 
-![Patio pequeño con un inflable genérico de baja altura, tapete en la entrada y sillitas infantiles alrededor](/img/blog/ideas-de-fiesta-por-edad-1-a-12-anos/escena-1.avif "Fiesta para los más pequeños: espacio compacto y adultos cerca")
-![Grupo de niños de primaria de espaldas formando equipos en un jardín, con banderines de colores y mesa de premios](/img/blog/ideas-de-fiesta-por-edad-1-a-12-anos/escena-2.avif "De los 7 años en adelante, los equipos y los retos mandan")
+![Patio pequeño con un inflable genérico de baja altura, tapete en la entrada y sillitas infantiles alrededor](/img/blog/ideas-de-fiesta-por-edad-1-a-12-anos/brincolin-pastel-con-resbaladilla-en-patio.avif "Fiesta para los más pequeños: espacio compacto y adultos cerca")
+![Grupo de niños de primaria de espaldas formando equipos en un jardín, con banderines de colores y mesa de premios](/img/blog/ideas-de-fiesta-por-edad-1-a-12-anos/equipos-infantiles-con-playeras-rojas-y-azules.avif "De los 7 años en adelante, los equipos y los retos mandan")
 
 ## Fiestas de 4 a 6 años: juegos de una regla y turnos
 

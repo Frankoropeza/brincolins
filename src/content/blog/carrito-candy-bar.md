@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "pared-de-dulces"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/carrito-candy-bar/portada.avif"
+heroImage: "/img/blog/carrito-candy-bar/carrito-de-dulces-con-toldo-a-rayas.avif"
 heroImageAlt: "Carrito candy bar de madera clara con toldo de tela a rayas rosa y blanco en una terraza de la Ciudad de México, con frascos de vidrio de gomitas y malvaviscos en dos niveles, bolsitas de papel colgadas de un costado, luz de tarde, encuadre en tres cuartos sin personas ni texto"
 intro:
   - "Cuando decides poner candy bar, la primera duda práctica no es qué dulces llevar sino dónde ponerlos. Un carrito de madera se ve muy bien en fotos, pero no siempre cabe lo que necesitas; una mesa larga da espacio de sobra, pero ocupa medio patio; una pared de dulces sirve a muchos invitados, pero necesita un fondo firme y tiempo de montaje."
@@ -89,8 +89,8 @@ Conviene cuando:
 
 Su desventaja es el espacio: una mesa candy bar ocupa su largo y además necesita espacio al frente para que los invitados se sirvan sin chocar. Si piensas poner el pastel ahí, la guía de [mesa de pastel y su decoración](/blog/mesa-de-pastel-decoracion/) explica cómo acomodarlo para que no compita con los dulces.
 
-![Detalle de una mesa candy bar en un salón con luz natural del Estado de México: frascos de vidrio de distintos tamaños con gomitas, malvaviscos y chocolates confitados sobre bases de madera clara a tres alturas, cucharitas en cada frasco, mantel liso color crema, encuadre cerrado sin texto](/img/blog/carrito-candy-bar/escena-1.avif "Tres alturas de bases hacen que la mesa tenga fondo")
-![Patio con jardín en la Ciudad de México: carrito candy bar de madera con toldo rosa a la sombra de un árbol, frascos de dulces en dos niveles y, a varios metros al fondo, el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, niños de espaldas fuera de foco](/img/blog/carrito-candy-bar/escena-2.avif "El carrito se mueve a la sombra; el inflable queda a varios metros")
+![Detalle de una mesa candy bar en un salón con luz natural del Estado de México: frascos de vidrio de distintos tamaños con gomitas, malvaviscos y chocolates confitados sobre bases de madera clara a tres alturas, cucharitas en cada frasco, mantel liso color crema, encuadre cerrado sin texto](/img/blog/carrito-candy-bar/frascos-de-gomitas-malvaviscos-y-chocolates-confitados.avif "Tres alturas de bases hacen que la mesa tenga fondo")
+![Patio con jardín en la Ciudad de México: carrito candy bar de madera con toldo rosa a la sombra de un árbol, frascos de dulces en dos niveles y, a varios metros al fondo, el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, niños de espaldas fuera de foco](/img/blog/carrito-candy-bar/carrito-de-dulces-con-toldo-rosa-e-inflable.avif "El carrito se mueve a la sombra; el inflable queda a varios metros")
 
 ## ¿Cuándo conviene una pared de dulces?
 

@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-del-espacio-astronautas-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-del-espacio-astronautas-con-inflable/fiesta-del-espacio-con-planetas-y-tunel-inflable.avif"
 heroImageAlt: "Fiesta del espacio en un salón de CDMX: planetas de papel colgados del techo, globos azul marino y plateados, estrellas en la pared y un inflable de túneles de colores, luz cálida"
 intro:
   - "Una fiesta del espacio tiene una ventaja sobre casi cualquier otra temática: no depende de un personaje ni de una película. Planetas, cohetes, estrellas y astronautas le gustan igual a un niño de 3 años que a uno de 10, y la decoración se arma con papel, globos y luces."
@@ -76,8 +76,8 @@ La decoración de una fiesta del espacio se divide en tres zonas: el cielo (lo q
 5. **Huellas de astronauta.** Huellas de papel en el piso desde la entrada hasta el inflable, como camino a la estación espacial.
 6. **Globos plateados y azul marino.** En racimos a los lados del inflable, sin invadir su área ni la entrada.
 
-![Salón de fiestas en CDMX decorado con planetas de distintos tamaños colgados del techo, globos azul marino y plateados en racimos y estrellas de papel metálico en la pared, sin personas, luz cálida](/img/blog/fiesta-del-espacio-astronautas-con-inflable/escena-1.avif "Planetas colgados a distintas alturas y una pared estrellada transforman cualquier salón sin gastar de más")
-![Terraza techada de un departamento en CDMX con un inflable de túneles de colores, estrellas de papel en la pared y una serie de luces blancas, sin personas, luz tenue de tarde](/img/blog/fiesta-del-espacio-astronautas-con-inflable/escena-2.avif "Con un modelo apto para interiores, la estación espacial cabe en una terraza techada con 3.2 m libres")
+![Salón de fiestas en CDMX decorado con planetas de distintos tamaños colgados del techo, globos azul marino y plateados en racimos y estrellas de papel metálico en la pared, sin personas, luz cálida](/img/blog/fiesta-del-espacio-astronautas-con-inflable/salon-de-fiestas-con-planetas-colgantes-y-estrellas.avif "Planetas colgados a distintas alturas y una pared estrellada transforman cualquier salón sin gastar de más")
+![Terraza techada de un departamento en CDMX con un inflable de túneles de colores, estrellas de papel en la pared y una serie de luces blancas, sin personas, luz tenue de tarde](/img/blog/fiesta-del-espacio-astronautas-con-inflable/tuneles-inflables-en-terraza-con-cohete-y-estrellas.avif "Con un modelo apto para interiores, la estación espacial cabe en una terraza techada con 3.2 m libres")
 
 ## ¿Cómo organizar la misión de astronautas?
 

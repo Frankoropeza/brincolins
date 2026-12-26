@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "baby-shower"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/centros-de-mesa-para-baby-shower-con-dulces/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-para-baby-shower-con-dulces/centro-de-mesa-con-osito-y-malvaviscos-rosas.avif"
 heroImageAlt: "Centros de mesa para baby shower con dulces sobre mesas redondas con mantel blanco en un jardín de Huixquilucan: frascos bajos de vidrio con malvaviscos rosa palo y crema, moño de satín, un osito pequeño al lado y bolsitas de recuerdo alrededor, luz suave de tarde, encuadre en diagonal"
 intro:
   - "Los centros de mesa de un baby shower tienen un problema: si son solo decoración, al final de la fiesta nadie sabe qué hacer con ellos, y si son demasiado altos o cargados, tapan a las invitadas y estorban los platos. Con dulces se resuelven los dos: decoran la mesa y se van a casa como recuerdo."
@@ -83,8 +83,8 @@ Evita velas (las invitadas se recargan, los niños se acercan), flores muy perfu
 
 Las temáticas con personaje (por ejemplo, Winnie Pooh como inspiración para un osito de miel) son muy pedidas; para centros de mesa basta con la paleta (amarillo suave, rojo apagado, beige) y un osito genérico. Hay más temáticas desarrolladas en [ideas de mesa de dulces para baby shower](/blog/ideas-mesa-de-dulces-baby-shower-tematicas/).
 
-![Detalle de un centro de mesa con dulces para baby shower sobre mantel blanco en un salón de la Ciudad de México: frasco bajo de vidrio con malvaviscos blancos y celestes, nube de fieltro en un palito, moño de satín azul cielo y bolsitas de celofán con galletas de osito alrededor, luz cálida, encuadre cerrado](/img/blog/centros-de-mesa-para-baby-shower-con-dulces/escena-1.avif "Frasco bajo, nube y bolsitas alrededor: decora la mesa y cada invitada se lleva algo")
-![Jardín de una casa en el Estado de México: mesas redondas con centros de mesa de dulces en primer plano, a la sombra de un toldo blanco, y al fondo, a varios metros sobre el pasto, el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/centros-de-mesa-para-baby-shower-con-dulces/escena-2.avif "Las mesas de las invitadas a la sombra y el Castillo de Princesas al fondo, en su propia zona")
+![Detalle de un centro de mesa con dulces para baby shower sobre mantel blanco en un salón de la Ciudad de México: frasco bajo de vidrio con malvaviscos blancos y celestes, nube de fieltro en un palito, moño de satín azul cielo y bolsitas de celofán con galletas de osito alrededor, luz cálida, encuadre cerrado](/img/blog/centros-de-mesa-para-baby-shower-con-dulces/malvaviscos-azules-y-galletas-de-osito.avif "Frasco bajo, nube y bolsitas alrededor: decora la mesa y cada invitada se lleva algo")
+![Jardín de una casa en el Estado de México: mesas redondas con centros de mesa de dulces en primer plano, a la sombra de un toldo blanco, y al fondo, a varios metros sobre el pasto, el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/centros-de-mesa-para-baby-shower-con-dulces/mesas-de-postres-con-castillo-inflable-rosa.avif "Las mesas de las invitadas a la sombra y el Castillo de Princesas al fondo, en su propia zona")
 
 ## ¿Qué medidas debe tener un centro de mesa con dulces?
 

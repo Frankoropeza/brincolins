@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chocolate"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/que-poner-en-una-fuente-de-chocolate/portada.avif"
+heroImage: "/img/blog/que-poner-en-una-fuente-de-chocolate/fuente-de-chocolate-con-fresas-churros-y-pretzels.avif"
 heroImageAlt: "Qué poner en una fuente de chocolate: fuente de acero con chocolate con leche al centro de una mesa en una terraza de la Ciudad de México, rodeada de charolas blancas con fresas, plátano, piña en cubos, malvaviscos, pretzels y churros pequeños, luz de tarde, encuadre en diagonal"
 intro:
   - "Rentar la fuente es la mitad de la decisión. La otra mitad es qué se va a bañar en ella. Hay acompañamientos que salen perfectos y otros que se deshacen en la cortina, sueltan agua y espesan el chocolate, o se caen de la brocheta y tapan la base."
@@ -83,8 +83,8 @@ Las frutas firmes y con poca agua. El chocolate de la fuente está caliente y mu
 
 La fruta muy jugosa (sandía, naranja, toronja) no va a la fuente, pero sí a una mesa de fruta junto a ella. Si te interesa armarla, la guía de [mesa de frutas sencilla](/blog/mesa-de-frutas-sencilla/) explica qué frutas aguantan más horas fuera y cómo cortarlas para que se vean bien.
 
-![Detalle de charolas blancas con fresas enteras, cubos de piña, rodajas de plátano y malvaviscos ensartados en brochetas de madera, junto a la base de una fuente de chocolate con leche, sobre mantel color chocolate en una terraza, luz natural de tarde, encuadre cenital](/img/blog/que-poner-en-una-fuente-de-chocolate/escena-1.avif "Fruta seca y en trozos de bocado: así se sostiene en la brocheta y no espesa el chocolate")
-![Patio con pasto de una casa en Naucalpan con la mesa de la fuente de chocolate bajo una carpa blanca, charolas de fruta y pretzels a los lados, y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa, niños de espaldas fuera de foco, luz de tarde](/img/blog/que-poner-en-una-fuente-de-chocolate/escena-2.avif "Fuente bajo carpa y lejos del inflable: la fila de la fuente no se cruza con la del castillo")
+![Detalle de charolas blancas con fresas enteras, cubos de piña, rodajas de plátano y malvaviscos ensartados en brochetas de madera, junto a la base de una fuente de chocolate con leche, sobre mantel color chocolate en una terraza, luz natural de tarde, encuadre cenital](/img/blog/que-poner-en-una-fuente-de-chocolate/fruta-y-malvaviscos-para-fuente-de-chocolate.avif "Fruta seca y en trozos de bocado: así se sostiene en la brocheta y no espesa el chocolate")
+![Patio con pasto de una casa en Naucalpan con la mesa de la fuente de chocolate bajo una carpa blanca, charolas de fruta y pretzels a los lados, y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa, niños de espaldas fuera de foco, luz de tarde](/img/blog/que-poner-en-una-fuente-de-chocolate/fuente-de-chocolate-bajo-carpa-con-inflable-rosa.avif "Fuente bajo carpa y lejos del inflable: la fila de la fuente no se cruza con la del castillo")
 
 ## ¿Qué acompañamientos para fuente de chocolate no son fruta?
 

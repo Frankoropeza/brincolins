@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "xv-anos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-xv-anos-por-color/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-xv-anos-por-color/mesa-de-dulces-rojos-con-rosas-y-dorado.avif"
 heroImageAlt: "Mesa de dulces de XV años color rojo y dorado en un salón de eventos de la Ciudad de México: frascos de vidrio con gomitas rojas y chocolates envueltos en rojo, soportes dorados de varias alturas, rosas rojas al fondo, mantel blanco, luz cálida, encuadre frontal"
 intro:
   - "En unos XV el color lo define casi siempre el vestido, y de ahí sale todo: flores, manteles, pastel y mesa de dulces. El problema llega cuando la paleta elegida no existe en el pasillo de dulces. Rosa hay en todas partes; azul marino o verde esmeralda, mucho menos. Y una mesa con dulces de colores que no combinan se ve armada a medias."
@@ -81,8 +81,8 @@ El azul marino casi no existe en dulce. Hay gomitas y grageas azules, pero tiran
 
 Con dorado se ve clásico; con plata, más fresco. Una mesa de dulces de XV años azul marino se luce de noche, con iluminación cálida que evite que el azul se vea negro en las fotos.
 
-![Detalle de una mesa de dulces de XV años en azul marino y plata en un salón de la Ciudad de México: chocolates envueltos en papel azul marino, malvaviscos blancos y perlas plateadas en frascos de vidrio, listones azul marino sin texto legible, soporte plateado, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-xv-anos-por-color/escena-1.avif "El azul marino lo ponen las envolturas y los listones; el blanco y la plata dan el contraste")
-![Jardín de eventos en el Estado de México por la tarde con una mesa de dulces roja, blanca y dorada bajo carpa en primer plano y, a varios metros al fondo sobre el pasto, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, con niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-xv-anos-por-color/escena-2.avif "El Castillo Blanco no compite con la paleta: el rojo de la mesa sigue siendo el protagonista")
+![Detalle de una mesa de dulces de XV años en azul marino y plata en un salón de la Ciudad de México: chocolates envueltos en papel azul marino, malvaviscos blancos y perlas plateadas en frascos de vidrio, listones azul marino sin texto legible, soporte plateado, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-xv-anos-por-color/dulces-para-xv-anos-en-azul-marino.avif "El azul marino lo ponen las envolturas y los listones; el blanco y la plata dan el contraste")
+![Jardín de eventos en el Estado de México por la tarde con una mesa de dulces roja, blanca y dorada bajo carpa en primer plano y, a varios metros al fondo sobre el pasto, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, con niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-xv-anos-por-color/mesa-roja-con-postres-y-castillo-inflable-blanco.avif "El Castillo Blanco no compite con la paleta: el rojo de la mesa sigue siendo el protagonista")
 
 ## ¿Cómo armar una mesa de dulces de XV años color lila?
 

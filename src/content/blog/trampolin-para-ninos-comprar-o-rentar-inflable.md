@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/trampolin-para-ninos-comprar-o-rentar-inflable/portada.avif"
+heroImage: "/img/blog/trampolin-para-ninos-comprar-o-rentar-inflable/trampolin-con-red-y-brincolin-en-jardin.avif"
 heroImageAlt: "Trampolín para niños con red de protección en el jardín de una casa en Coyoacán y, al fondo, un brincolín inflable de colores recién instalado, pasto verde y luz suave de mañana, sin personas"
 intro:
   - "En México decimos brincolín a casi todo lo que sirve para brincar: a la cama elástica redonda con red que se queda en el jardín y al inflable de colores que llega el día de la fiesta. Por eso, cuando alguien busca un trampolín para niños, a veces quiere comprar un juego para casa y a veces solo necesita resolver un cumpleaños."
@@ -111,8 +111,8 @@ Rentar tiene ventajas claras para una fiesta:
 
 Si estás comparando también con show, payaso o salón de juegos, la comparativa de [brincolín frente a otras alternativas para fiesta infantil](/blog/brincolin-vs-otras-alternativas-fiesta-infantil/) pone costos y duración lado a lado. Y si la duda es entre comprar o rentar un inflable chico para casa, revisa la guía sobre [castillo inflable pequeño: rentar o comprar](/blog/castillo-inflable-pequeno-rentar-o-comprar/), que va a fondo en ese caso.
 
-![Jardín de una casa en Tlalpan con un brincolín inflable mediano de colores ya instalado sobre pasto, motor junto a la base, sillas plegables al fondo y globos en una barda, luz de mediodía, sin personas](/img/blog/trampolin-para-ninos-comprar-o-rentar-inflable/escena-1.avif "Un inflable rentado se instala para el evento y el jardín queda libre al terminar la renta")
-![Cama elástica para niños con red y protector acolchado azul, cubierta parcialmente con una lona impermeable en un patio de Naucalpan durante una tarde nublada de temporada de lluvias, hojas en el piso, sin personas](/img/blog/trampolin-para-ninos-comprar-o-rentar-inflable/escena-2.avif "Un trampolín comprado pide revisión constante y un plan para la temporada de lluvias")
+![Jardín de una casa en Tlalpan con un brincolín inflable mediano de colores ya instalado sobre pasto, motor junto a la base, sillas plegables al fondo y globos en una barda, luz de mediodía, sin personas](/img/blog/trampolin-para-ninos-comprar-o-rentar-inflable/brincolin-con-resbaladilla-y-motor-en-jardin.avif "Un inflable rentado se instala para el evento y el jardín queda libre al terminar la renta")
+![Cama elástica para niños con red y protector acolchado azul, cubierta parcialmente con una lona impermeable en un patio de Naucalpan durante una tarde nublada de temporada de lluvias, hojas en el piso, sin personas](/img/blog/trampolin-para-ninos-comprar-o-rentar-inflable/cama-elastica-con-red-y-lona-azul.avif "Un trampolín comprado pide revisión constante y un plan para la temporada de lluvias")
 
 ## ¿Qué espacio necesita un trampolín para niños y qué espacio necesita un inflable?
 

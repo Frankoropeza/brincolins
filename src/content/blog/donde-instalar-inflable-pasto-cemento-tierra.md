@@ -152,7 +152,7 @@ Recórrela de lado a lado. Si sientes un hoyo, una raíz salida o un escalón, m
 
 Coladeras, registros y aspersores pueden quedar justo debajo del inflable. Márcalos con un objeto visible, como una cubeta o un cono, para que el instalador los vea en cuanto llega y los considere al acomodar el inflable sin que tengas que estar ahí explicándolo.
 
-![Jardín despejado y barrido con una cubeta marcando un aspersor, un rastrillo y una cinta métrica sobre el pasto](/img/blog/donde-instalar-inflable-pasto-cemento-tierra/escena-1.avif "Área barrida, desniveles revisados y aspersores marcados: así conviene recibir al equipo")
+![Jardín despejado y barrido con una cubeta marcando un aspersor, un rastrillo y una cinta métrica sobre el pasto](/img/blog/donde-instalar-inflable-pasto-cemento-tierra/cinta-metrica-y-cubeta-sobre-pasto.avif "Área barrida, desniveles revisados y aspersores marcados: así conviene recibir al equipo")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")
 
 ## ¿Cuánta distancia dejar a muros, árboles y cables?

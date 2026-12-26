@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "baby-shower"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-dulces-baby-shower-nina-sencilla/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-baby-shower-nina-sencilla/mesa-rosa-para-baby-shower-con-osito.avif"
 heroImageAlt: "Mesa de dulces sencilla para baby shower de niña en una terraza de la Ciudad de México: mantel crema, frascos de vidrio con malvaviscos rosas y gomitas durazno, cupcakes con betún rosa palo, un osito de peluche beige al centro, luz suave de mediodía, encuadre frontal"
 intro:
   - "Quieres que la mesa de dulces del baby shower se vea bonita en las fotos, pero no quieres gastar de más ni pasarte la víspera pegando etiquetas hasta la madrugada. Y probablemente vienen niños: el hermanito mayor, los primos, los hijos de tus amigas."
@@ -85,8 +85,8 @@ Tres consejos para no fallar con la paleta:
 
 Si todavía no saben si es niña, o la revelación es ese mismo día, la paleta neutra de crema con salvia o amarillo suave es la más segura. En [ideas de mesa de dulces para baby shower](/blog/ideas-mesa-de-dulces-baby-shower-tematicas/) hay temáticas completas (osito, nubes, jardín, safari bebé, revelación de género) con su paleta y sus dulces.
 
-![Detalle de una mesa de dulces para baby shower de niña en un salón de Coyoacán: cupcakes con betún rosa palo en un stand blanco de tres niveles, galletas decoradas con forma de biberón y nube, frascos de vidrio con malvaviscos rosas y grageas perla, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-baby-shower-nina-sencilla/escena-1.avif "Cupcakes, galletas y malvaviscos en una sola paleta: pocas piezas, frascos llenos")
-![Terraza techada de una casa en la Ciudad de México con una mesa de dulces en rosa palo y crema junto a la pared y, a varios metros a un lado, el inflable Castillo Baby, pequeño y de colores, sobre piso plano despejado, sin personas, luz natural de tarde](/img/blog/mesa-de-dulces-baby-shower-nina-sencilla/escena-2.avif "La mesa contra la pared y el Castillo Baby aparte: cada zona con su espacio")
+![Detalle de una mesa de dulces para baby shower de niña en un salón de Coyoacán: cupcakes con betún rosa palo en un stand blanco de tres niveles, galletas decoradas con forma de biberón y nube, frascos de vidrio con malvaviscos rosas y grageas perla, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-baby-shower-nina-sencilla/cupcakes-rosas-y-galletas-de-biberon.avif "Cupcakes, galletas y malvaviscos en una sola paleta: pocas piezas, frascos llenos")
+![Terraza techada de una casa en la Ciudad de México con una mesa de dulces en rosa palo y crema junto a la pared y, a varios metros a un lado, el inflable Castillo Baby, pequeño y de colores, sobre piso plano despejado, sin personas, luz natural de tarde](/img/blog/mesa-de-dulces-baby-shower-nina-sencilla/mesa-rosa-de-postres-con-castillo-inflable.avif "La mesa contra la pared y el Castillo Baby aparte: cada zona con su espacio")
 
 ## ¿Cuánto dulce calcular según el número de invitadas?
 

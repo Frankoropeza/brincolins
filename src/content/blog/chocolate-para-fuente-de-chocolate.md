@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chocolate"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/chocolate-para-fuente-de-chocolate/portada.avif"
+heroImage: "/img/blog/chocolate-para-fuente-de-chocolate/fuente-de-chocolate-con-fresas-y-malvaviscos.avif"
 heroImageAlt: "Chocolate para fuente de chocolate cayendo en cortina brillante por los niveles de una fuente de acero inoxidable, sobre mesa con mantel blanco en un jardín de la Ciudad de México a la sombra, charolas con fresas y malvaviscos alrededor, luz suave de tarde, encuadre frontal"
 intro:
   - "La pregunta que más se repite antes de pedir una fuente es qué chocolate lleva. Y tiene sentido: es lo único que el invitado prueba de verdad. Si el chocolate es el equivocado, la cortina se corta, se ve opaca o sabe a cera, y la fila que se formó al principio se deshace en diez minutos."
@@ -82,8 +82,8 @@ La cobertura compuesta (la que en la etiqueta dice «sabor chocolate» o lleva g
 
 Aunque el chocolate sea el correcto, unas gotas de agua lo arruinan: el chocolate se «corta», se vuelve grumoso y deja de correr. Por eso la fruta para bañar se lava con tiempo y se seca completa, y la fuente no se pone donde pueda salpicar el agua de un garrafón o de la regadera del jardín.
 
-![Detalle de una cortina de chocolate con leche cayendo de un nivel de acero inoxidable, con una brocheta de fresa a punto de bañarse sostenida por una mano infantil fuera de foco, fondo de jardín verde, luz natural de tarde, encuadre cerrado de lado](/img/blog/chocolate-para-fuente-de-chocolate/escena-1.avif "Una cortina lisa y brillante es la señal de que el chocolate y la temperatura son los correctos")
-![Jardín de una casa en el Estado de México con la fuente de chocolate sobre mesa con mantel largo a la sombra de un árbol y al fondo a varios metros el inflable Castillo de Princesas en rosa y azul turquesa con torres y mallas, sin personas, luz de tarde](/img/blog/chocolate-para-fuente-de-chocolate/escena-2.avif "La fuente a la sombra y separada del inflable: el chocolate se come aquí y se brinca allá")
+![Detalle de una cortina de chocolate con leche cayendo de un nivel de acero inoxidable, con una brocheta de fresa a punto de bañarse sostenida por una mano infantil fuera de foco, fondo de jardín verde, luz natural de tarde, encuadre cerrado de lado](/img/blog/chocolate-para-fuente-de-chocolate/brocheta-de-fresa-junto-a-fuente-chocolatera.avif "Una cortina lisa y brillante es la señal de que el chocolate y la temperatura son los correctos")
+![Jardín de una casa en el Estado de México con la fuente de chocolate sobre mesa con mantel largo a la sombra de un árbol y al fondo a varios metros el inflable Castillo de Princesas en rosa y azul turquesa con torres y mallas, sin personas, luz de tarde](/img/blog/chocolate-para-fuente-de-chocolate/fuente-de-chocolate-con-castillo-inflable-rosa.avif "La fuente a la sombra y separada del inflable: el chocolate se come aquí y se brinca allá")
 
 ## ¿Cuál es el mejor chocolate para fuente de chocolate según tu fiesta?
 

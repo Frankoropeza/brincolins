@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-neon-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-neon-infantil-con-inflable/fiesta-neon-con-pulseras-luminosas-e-inflable.avif"
 heroImageAlt: "Fiesta neón infantil en un jardín de la Ciudad de México al atardecer: mesa con pulseras luminosas de colores, vasos fluorescentes y series de luces, un inflable bien iluminado al fondo, niños de espaldas y fuera de foco"
 intro:
   - "La fiesta neón es de las temáticas que más piden los niños de 8 años en adelante y los adolescentes: colores fluorescentes, pulseras que brillan, luz negra y música. Tiene un detalle que otras fiestas no tienen: se disfruta más cuando oscurece, justo cuando un inflable necesita más luz."
@@ -105,8 +105,8 @@ Puedes conseguir esto por tu cuenta o con el servicio de [iluminación para even
 
 El motor del inflable necesita una toma de 110 V a menos de 20 m. Si vas a conectar luces y bocina, usa otro circuito o contacto, y avísalo al cotizar para planear dónde va cada cable.
 
-![Jardín de una casa en Tlalpan al anochecer: inflable de colores iluminado con reflectores de luz cálida desde el pasto, series de focos en la barda, zapatos acomodados en la entrada, sin personas](/img/blog/fiesta-neon-infantil-con-inflable/escena-1.avif "Al anochecer, el inflable se ilumina con luz general desde fuera; la luz negra queda para la zona glow")
-![Cochera de una casa en el Estado de México convertida en zona glow: manta blanca en la pared con salpicaduras de pintura fluorescente bajo luz negra, globos neón en el piso y cinta luminosa marcando el paso, adolescentes bailando de espaldas y fuera de foco](/img/blog/fiesta-neon-infantil-con-inflable/escena-2.avif "La zona glow va separada del inflable: luz negra, manta blanca y espacio despejado para bailar")
+![Jardín de una casa en Tlalpan al anochecer: inflable de colores iluminado con reflectores de luz cálida desde el pasto, series de focos en la barda, zapatos acomodados en la entrada, sin personas](/img/blog/fiesta-neon-infantil-con-inflable/castillo-inflable-iluminado-en-jardin-de-noche.avif "Al anochecer, el inflable se ilumina con luz general desde fuera; la luz negra queda para la zona glow")
+![Cochera de una casa en el Estado de México convertida en zona glow: manta blanca en la pared con salpicaduras de pintura fluorescente bajo luz negra, globos neón en el piso y cinta luminosa marcando el paso, adolescentes bailando de espaldas y fuera de foco](/img/blog/fiesta-neon-infantil-con-inflable/fiesta-neon-con-pintura-fluorescente-y-luz-negra.avif "La zona glow va separada del inflable: luz negra, manta blanca y espacio despejado para bailar")
 
 ## ¿Cómo armar la zona de fiesta glow con luz negra?
 

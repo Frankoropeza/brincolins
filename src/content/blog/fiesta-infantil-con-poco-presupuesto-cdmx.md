@@ -152,7 +152,7 @@ En lo que los niños no ven y los adultos olvidan al día siguiente.
 - **Invitaciones digitales** por mensaje.
 - **Bolos sencillos** o un solo detalle por niño. Hay [ideas de recuerdos para fiesta infantil por edad y presupuesto](/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/) que no pasan de un objeto útil y un puño de dulces.
 
-![Mesa de merienda casera con aguas frescas en garrafón y pastel sencillo en un patio](/img/blog/fiesta-infantil-con-poco-presupuesto-cdmx/escena-1.avif "Una merienda casera y aguas frescas rinden más que un menú de tres tiempos.")
+![Mesa de merienda casera con aguas frescas en garrafón y pastel sencillo en un patio](/img/blog/fiesta-infantil-con-poco-presupuesto-cdmx/merienda-en-patio-con-aguas-frescas-y-pastel.avif "Una merienda casera y aguas frescas rinden más que un menú de tres tiempos.")
 ![Inflable Jungla instalado en el patio de una escuela para la kermés](/img/inflables/mini-jungla/mini-jungla-kermes-escolar.avif "Jungla en una kermés escolar")
 
 ## ¿Qué no conviene recortar?

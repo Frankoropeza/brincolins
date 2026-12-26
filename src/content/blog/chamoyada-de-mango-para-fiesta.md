@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chamoy"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/chamoyada-de-mango-para-fiesta/portada.avif"
+heroImage: "/img/blog/chamoyada-de-mango-para-fiesta/chamoyadas-de-mango-en-vasos-escarchados.avif"
 heroImageAlt: "Chamoyada de mango para fiesta en una fila de vasos transparentes con borde escarchado de chile, granizado amarillo, rayas de chamoy y cubos de mango fresco, sobre mantel de rayas en un jardín de Naucalpan a la sombra, luz cálida de tarde, encuadre en diagonal"
 intro:
   - "Hacer una chamoyada de mango es fácil. Hacer treinta, en un jardín a pleno sol, mientras los niños salen del inflable con sed, es otra cosa. Se acaba el hielo, la fruta no alcanza, la licuadora se calienta y las últimas salen aguadas."
@@ -106,8 +106,8 @@ La piña es más ácida que el mango, así que el limón se reduce a unas gotas.
 
 La fresa da un color rosado y un sabor más dulce. Es la mejor opción para niños de 6 años en adelante con un chamoy suave y sin chile en polvo. Lava bien las fresas antes de congelarlas, quítales el rabito y congélalas enteras o en mitades.
 
-![Estación de chamoyadas en una terraza de la Ciudad de México con jarras de granizado de mango, piña y fresa, vasos escarchados con chile, botella de chamoy, fruta en tazones de barro y limones partidos sobre mantel de rayas, luz filtrada, encuadre a 45 grados](/img/blog/chamoyada-de-mango-para-fiesta/escena-1.avif "Tres sabores en la misma estación: mango, piña y fresa, con el chile siempre aparte")
-![Jardín en el Estado de México con una mesa de chamoyadas bajo una sombrilla, hielera azul al lado y bote de basura al final, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/chamoyada-de-mango-para-fiesta/escena-2.avif "La estación a la sombra, con hielera al lado y a varios metros del inflable Jungla")
+![Estación de chamoyadas en una terraza de la Ciudad de México con jarras de granizado de mango, piña y fresa, vasos escarchados con chile, botella de chamoy, fruta en tazones de barro y limones partidos sobre mantel de rayas, luz filtrada, encuadre a 45 grados](/img/blog/chamoyada-de-mango-para-fiesta/jarras-de-granizado-con-chamoy-y-fruta.avif "Tres sabores en la misma estación: mango, piña y fresa, con el chile siempre aparte")
+![Jardín en el Estado de México con una mesa de chamoyadas bajo una sombrilla, hielera azul al lado y bote de basura al final, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/chamoyada-de-mango-para-fiesta/mesa-de-chamoyadas-con-sombrilla-e-inflable.avif "La estación a la sombra, con hielera al lado y a varios metros del inflable Jungla")
 
 ## ¿Cuánto preparar para 30 vasos de chamoyada?
 

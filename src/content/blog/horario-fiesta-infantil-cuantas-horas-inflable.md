@@ -115,7 +115,7 @@ Porque es cuando llegan los invitados y todavía no hay comida servida. Si el in
 
 Por eso la instalación va antes de la hora de inicio y no a la mitad de la fiesta.
 
-![Patio con mesa de comida servida y una piñata colgada a media tarde durante una fiesta infantil](/img/blog/horario-fiesta-infantil-cuantas-horas-inflable/escena-1.avif "Comida, pastel y piñata son pausas naturales del juego dentro del horario de la fiesta.")
+![Patio con mesa de comida servida y una piñata colgada a media tarde durante una fiesta infantil](/img/blog/horario-fiesta-infantil-cuantas-horas-inflable/pinata-de-estrella-y-mesa-en-patio.avif "Comida, pastel y piñata son pausas naturales del juego dentro del horario de la fiesta.")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")
 
 ### ¿Qué pasa con el inflable durante la comida y la piñata?

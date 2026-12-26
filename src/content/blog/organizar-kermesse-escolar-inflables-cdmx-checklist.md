@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Eventos"
 author: "Equipo BRINCOLINS"
 readTime: "18 min"
-heroImage: "/img/blog/organizar-kermesse-escolar-inflables-cdmx-checklist/portada.avif"
+heroImage: "/img/blog/organizar-kermesse-escolar-inflables-cdmx-checklist/kermes-escolar-con-puestos-y-papel-picado.avif"
 heroImageAlt: "Patio escolar preparado para una kermesse, con puestos de lona, papel picado y un área libre para inflables"
 intro:
   - "La diferencia entre una kermesse que la comunidad recuerda con cariño y una que deja quejas y trabajo extra para la dirección casi siempre está en la planeación. No en el presupuesto ni en el tamaño de la escuela: en el nivel de detalle con que se preparó."
@@ -103,8 +103,8 @@ En esta fase se cierran proveedores y empieza la comunicación con la comunidad.
 26. Convocar a padres voluntarios.
 27. Informar a los maestros su papel durante la kermesse.
 
-![Coordinadora escolar de espaldas revisando un plano dibujado a mano sobre una mesa en el patio de una escuela, con conos y cinta métrica a un lado](/img/blog/organizar-kermesse-escolar-inflables-cdmx-checklist/escena-1.avif "El plano en papel se dibuja a las 4 semanas: inflables, puestos, mesas, baños y enfermería.")
-![Fila ordenada de alumnos de primaria vistos de espaldas, separados por conos y cinta en un patio escolar, con una maestra a un costado](/img/blog/organizar-kermesse-escolar-inflables-cdmx-checklist/escena-2.avif "Filas marcadas con conos y cinta: cada grado sabe dónde esperar su turno.")
+![Coordinadora escolar de espaldas revisando un plano dibujado a mano sobre una mesa en el patio de una escuela, con conos y cinta métrica a un lado](/img/blog/organizar-kermesse-escolar-inflables-cdmx-checklist/plano-para-kermes-escolar-con-conos-y-flexometro.avif "El plano en papel se dibuja a las 4 semanas: inflables, puestos, mesas, baños y enfermería.")
+![Fila ordenada de alumnos de primaria vistos de espaldas, separados por conos y cinta en un patio escolar, con una maestra a un costado](/img/blog/organizar-kermesse-escolar-inflables-cdmx-checklist/fila-escolar-con-conos-frente-al-inflable.avif "Filas marcadas con conos y cinta: cada grado sabe dónde esperar su turno.")
 
 ## ¿Qué se prepara 2 semanas antes?
 

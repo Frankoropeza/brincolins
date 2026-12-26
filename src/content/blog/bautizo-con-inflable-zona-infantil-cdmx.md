@@ -129,7 +129,7 @@ Con reglas sencillas y todo preparado para cumplirlas: zapatos fuera, nada duro 
 
 Pide en la invitación que cada familia traiga una muda. Es un detalle pequeño que resuelve medio problema.
 
-![Zapatero de madera con zapatos infantiles de ceremonia junto a la entrada de un área de juego en un jardín decorado en blanco](/img/blog/bautizo-con-inflable-zona-infantil-cdmx/escena-1.avif "Un zapatero junto a la entrada mantiene la ropa de la ceremonia a salvo")
+![Zapatero de madera con zapatos infantiles de ceremonia junto a la entrada de un área de juego en un jardín decorado en blanco](/img/blog/bautizo-con-inflable-zona-infantil-cdmx/zapatero-de-madera-con-zapatos-infantiles-blancos.avif "Un zapatero junto a la entrada mantiene la ropa de la ceremonia a salvo")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")
 
 ## ¿Un bautizo con inflable funciona en jardín y en salón cerrado?

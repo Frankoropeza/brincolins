@@ -138,7 +138,7 @@ Revisa si hay cables cruzando el jardín, guirnaldas colgadas entre árboles o l
 
 Lleva una cinta métrica o un medidor láser. Mide desde el pasto hasta la rama, el cable o el toldo más bajo sobre el área donde iría el barco. ¿Te da menos de 5.2 m? Ese punto no sirve. Para comparar con otros modelos, la [tabla de medidas de inflables para fiestas](/blog/medidas-de-inflables-para-fiestas-tabla/) reúne huella y altura libre de cada uno.
 
-![Persona de espaldas midiendo con cinta métrica la altura de una rama sobre el pasto de un jardín de eventos con carpa al fondo](/img/blog/fiesta-en-quinta-o-jardin-de-eventos-edomex/escena-1.avif "En la visita, mide desde el pasto hasta la rama, el cable o el toldo más bajo.")
+![Persona de espaldas midiendo con cinta métrica la altura de una rama sobre el pasto de un jardín de eventos con carpa al fondo](/img/blog/fiesta-en-quinta-o-jardin-de-eventos-edomex/medicion-de-altura-bajo-arbol-en-jardin.avif "En la visita, mide desde el pasto hasta la rama, el cable o el toldo más bajo.")
 ![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-kermes-escolar.avif "Barco Pirata en una kermés escolar")
 
 ### Carpas y toldos

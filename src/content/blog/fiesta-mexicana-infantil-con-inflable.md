@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Eventos"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-mexicana-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-mexicana-infantil-con-inflable/fiesta-mexicana-con-papel-picado-sarapes-e-inflable.avif"
 heroImageAlt: "Fiesta mexicana infantil en un patio con papel picado tricolor, mesas con sarape y un inflable al fondo en la tarde"
 intro:
   - "Septiembre llena los patios de papel picado verde, blanco y rojo. Para los niños, una noche mexicana es la mejor excusa para jugar lo que jugaban sus abuelos: lotería, canicas, balero, avión y carrera de costales, con un inflable como atracción principal."
@@ -124,8 +124,8 @@ Doña Blanca, La víbora de la mar y A la rueda de San Miguel funcionan muy bien
 
 Si quieres más opciones por edad, la guía de [juegos para fiesta infantil por edad](/blog/juegos-para-fiesta-infantil-ideas-por-edad/) complementa estas ideas.
 
-![Patio de cemento con un avión dibujado en gis de colores, costales de yute doblados y una tabla de lotería sobre una mesa con sarape](/img/blog/fiesta-mexicana-infantil-con-inflable/escena-1.avif "Los juegos tradicionales necesitan poco material: gis, costales, lotería y un patio despejado")
-![Área común de un condominio con mesas largas cubiertas con manteles de rayas, papel picado verde blanco y rojo colgado y sillas plegables, luz de mediodía](/img/blog/fiesta-mexicana-infantil-con-inflable/escena-2.avif "En áreas comunes, el papel picado va sobre las mesas y el área del inflable queda despejada")
+![Patio de cemento con un avión dibujado en gis de colores, costales de yute doblados y una tabla de lotería sobre una mesa con sarape](/img/blog/fiesta-mexicana-infantil-con-inflable/juegos-mexicanos-con-avion-de-gis-y-loteria.avif "Los juegos tradicionales necesitan poco material: gis, costales, lotería y un patio despejado")
+![Área común de un condominio con mesas largas cubiertas con manteles de rayas, papel picado verde blanco y rojo colgado y sillas plegables, luz de mediodía](/img/blog/fiesta-mexicana-infantil-con-inflable/mesas-con-sarapes-bajo-papel-picado-tricolor.avif "En áreas comunes, el papel picado va sobre las mesas y el área del inflable queda despejada")
 
 ## ¿Cómo decorar una fiesta mexicana infantil con papel picado tricolor?
 

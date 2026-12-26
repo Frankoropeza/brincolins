@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/que-ropa-llevar-a-una-fiesta-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/que-ropa-llevar-a-una-fiesta-infantil-con-inflable/ropa-para-fiesta-infantil-con-tenis-y-calcetines.avif"
 heroImageAlt: "Outfit para fiesta infantil acomodado sobre una banca de madera en un jardín de la Ciudad de México: tenis blancos, pantalón cómodo, suéter ligero doblado y calcetines infantiles de colores, con un inflable desenfocado al fondo, luz de tarde"
 intro:
   - "Cuando la invitación dice que habrá inflable, la pregunta de qué ponerse cambia. Los niños necesitan ropa con la que puedan brincar, caerse y volver a brincar sin engancharse ni lastimar a nadie. Los adultos necesitan algo que se vea bien en las fotos y que aguante horas de pie, pasto, sol de mediodía y el frío que llega en cuanto se mete el sol."
@@ -91,8 +91,8 @@ Si la fiesta es de disfraces, aplica lo mismo: capas largas, alas, coronas, espa
 
 Desde la invitación. Una línea como "trae ropa cómoda y calcetines para el inflable" evita que los invitados lleguen con zapatos de charol y vestido de tul sin nada abajo. La guía de [cuándo enviar invitaciones de fiesta infantil y qué datos poner](/blog/invitaciones-fiesta-infantil-cuando-enviar/) incluye textos listos para copiar con esa línea.
 
-![Hilera de zapatos infantiles de colores acomodados sobre un tapete junto a la entrada de un inflable en un jardín de Iztapalapa, con una canasta para accesorios y lentes al lado, luz de tarde, niños desenfocados de espaldas al fondo](/img/blog/que-ropa-llevar-a-una-fiesta-infantil-con-inflable/escena-1.avif "Un tapete para zapatos y una canasta para accesorios junto a la entrada ordenan el acceso al inflable")
-![Mamá de espaldas con pantalón cómodo, blusa ligera, tenis blancos y suéter amarrado a la cintura, agachada junto a la entrada de un inflable en un jardín de Atizapán ayudando a un niño desenfocado a quitarse los zapatos, luz dorada de tarde](/img/blog/que-ropa-llevar-a-una-fiesta-infantil-con-inflable/escena-2.avif "Un outfit para fiesta infantil cómodo te deja agacharte, cargar y supervisar sin preocuparte por la ropa")
+![Hilera de zapatos infantiles de colores acomodados sobre un tapete junto a la entrada de un inflable en un jardín de Iztapalapa, con una canasta para accesorios y lentes al lado, luz de tarde, niños desenfocados de espaldas al fondo](/img/blog/que-ropa-llevar-a-una-fiesta-infantil-con-inflable/zapatos-infantiles-en-fila-junto-al-inflable.avif "Un tapete para zapatos y una canasta para accesorios junto a la entrada ordenan el acceso al inflable")
+![Mamá de espaldas con pantalón cómodo, blusa ligera, tenis blancos y suéter amarrado a la cintura, agachada junto a la entrada de un inflable en un jardín de Atizapán ayudando a un niño desenfocado a quitarse los zapatos, luz dorada de tarde](/img/blog/que-ropa-llevar-a-una-fiesta-infantil-con-inflable/mama-ayudando-a-quitar-zapatos-junto-al-inflable.avif "Un outfit para fiesta infantil cómodo te deja agacharte, cargar y supervisar sin preocuparte por la ropa")
 
 ## ¿Qué ropa ponerle a los niños según la edad?
 

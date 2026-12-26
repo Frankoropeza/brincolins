@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chocolate"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mini-fuente-de-chocolate-comprar-o-rentar/portada.avif"
+heroImage: "/img/blog/mini-fuente-de-chocolate-comprar-o-rentar/fuentes-de-chocolate-grande-y-pequena-en-terraza.avif"
 heroImageAlt: "Mini fuente de chocolate casera de tres niveles junto a una fuente profesional de acero inoxidable más alta, ambas con chocolate con leche en cortina, sobre una mesa con mantel claro en la terraza de una casa de la Ciudad de México, platos con fresas y malvaviscos, luz de tarde, encuadre lateral"
 intro:
   - "La mini fuente de chocolate se ve en tiendas y en videos de recetas, y la tentación es clara: comprarla una vez y usarla en todas las fiestas. Para una cena familiar puede funcionar. Para un cumpleaños con treinta niños y sus papás, la historia cambia: la base se vacía rápido, alguien tiene que cuidarla toda la tarde y al final queda una máquina llena de chocolate que lavar."
@@ -72,8 +72,8 @@ Se queda corta cuando hay muchos invitados, cuando la fuente va a estar abierta 
 
 La tabla resume lo esencial: la mini fuente es un aparato; la renta es un servicio. Con la casera compras la máquina, y todo lo demás (chocolate, fruta, montaje, cuidado y lavado) corre por tu cuenta.
 
-![Detalle de una mini fuente de chocolate casera de tres niveles en la cocina de un departamento de la Ciudad de México, con cortina delgada de chocolate con leche, plato con fresas y malvaviscos al lado, barra de cocina clara, luz de ventana, encuadre cercano a la altura de la barra](/img/blog/mini-fuente-de-chocolate-comprar-o-rentar/escena-1.avif "La mini fuente funciona bien para una reunión chica en casa, con un adulto a cargo")
-![Jardín de una casa en el Estado de México con una fuente profesional de acero inoxidable sobre mesa con mantel largo bajo la sombra de un árbol y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/mini-fuente-de-chocolate-comprar-o-rentar/escena-2.avif "En una fiesta grande, la fuente rentada con operador queda en su zona y el inflable en la suya")
+![Detalle de una mini fuente de chocolate casera de tres niveles en la cocina de un departamento de la Ciudad de México, con cortina delgada de chocolate con leche, plato con fresas y malvaviscos al lado, barra de cocina clara, luz de ventana, encuadre cercano a la altura de la barra](/img/blog/mini-fuente-de-chocolate-comprar-o-rentar/mini-fuente-de-chocolate-con-fresas-y-malvaviscos.avif "La mini fuente funciona bien para una reunión chica en casa, con un adulto a cargo")
+![Jardín de una casa en el Estado de México con una fuente profesional de acero inoxidable sobre mesa con mantel largo bajo la sombra de un árbol y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/mini-fuente-de-chocolate-comprar-o-rentar/fuente-de-chocolate-con-castillo-inflable-rosa-2.avif "En una fiesta grande, la fuente rentada con operador queda en su zona y el inflable en la suya")
 
 ## ¿Cuándo conviene comprar una mini fuente de chocolate?
 

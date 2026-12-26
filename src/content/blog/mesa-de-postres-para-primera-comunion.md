@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "primera-comunion"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-postres-para-primera-comunion/portada.avif"
+heroImage: "/img/blog/mesa-de-postres-para-primera-comunion/mesa-de-comunion-con-pastel-y-cupcakes.avif"
 heroImageAlt: "Mesa de postres para primera comunión en una terraza con jardín de Huixquilucan: cake stands blancos y dorados con tartaletas, mini cheesecakes, macarons blancos y cupcakes con espigas de trigo, cáliz decorativo al centro y rosas blancas, luz suave de mediodía, encuadre frontal a la altura de la mesa"
 intro:
   - "En muchas primeras comuniones la mayoría de los invitados son adultos: padrinos, abuelos, tíos y amigos de la familia. Para ellos, una mesa llena de gomitas y malvaviscos se queda corta, y la pregunta es si conviene una mesa de postres en lugar de una mesa de dulces, o las dos."
@@ -84,8 +84,8 @@ Cupcakes, brownies y galletas secas funcionan mejor que la repostería con crema
 
 La mesa de postres no reemplaza al pastel de la comunión en la mayoría de las familias: lo acompaña. El pastel va al centro o en su propia mesa con stand, y los postres lo rodean. El nivel Luxury de la mesa de comunión incluye stand para pastel; el pastel no viene incluido.
 
-![Detalle de la mesa de postres para primera comunión: cake stand de cristal con macarons blancos, mini cheesecakes con uvas moradas encima, cupcakes blancos con una espiga de trigo dorada y galletas redondas tipo hostia, sobre mantel de lino blanco, luz natural lateral de ventana, encuadre cerrado de tres cuartos](/img/blog/mesa-de-postres-para-primera-comunion/escena-1.avif "Macarons, mini cheesecakes con uvas y cupcakes con espiga")
-![Mesa de postres de primera comunión en blanco y dorado bajo una carpa en un jardín de casa en el Estado de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta, blanco puro, luz de tarde, niños de espaldas fuera de foco](/img/blog/mesa-de-postres-para-primera-comunion/escena-2.avif "La mesa de postres a la sombra y el Castillo Blanco aparte")
+![Detalle de la mesa de postres para primera comunión: cake stand de cristal con macarons blancos, mini cheesecakes con uvas moradas encima, cupcakes blancos con una espiga de trigo dorada y galletas redondas tipo hostia, sobre mantel de lino blanco, luz natural lateral de ventana, encuadre cerrado de tres cuartos](/img/blog/mesa-de-postres-para-primera-comunion/postres-blancos-para-comunion-con-espigas-doradas.avif "Macarons, mini cheesecakes con uvas y cupcakes con espiga")
+![Mesa de postres de primera comunión en blanco y dorado bajo una carpa en un jardín de casa en el Estado de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta, blanco puro, luz de tarde, niños de espaldas fuera de foco](/img/blog/mesa-de-postres-para-primera-comunion/mesa-de-comunion-con-pastel-e-inflable-blancos.avif "La mesa de postres a la sombra y el Castillo Blanco aparte")
 
 ## ¿Cuántos postres calcular por invitado en una primera comunión?
 

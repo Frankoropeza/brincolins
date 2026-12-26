@@ -85,7 +85,7 @@ Este calendario resume el año. No son cifras: es la lógica de cuándo se junta
 
 Es la temporada más concurrida del año: las posadas de escuelas, empresas, unidades habitacionales y familias se suman a los cumpleaños normales. Los sábados se apartan primero. Si vas a organizar una, la guía de [posada infantil con inflable](/blog/posada-navidena-infantil-con-inflable-cdmx/) explica qué modelo conviene con frío y cómo encajar piñata y villancicos.
 
-![Patio de casa decorado para una posada con piñata de estrella, faroles de papel y mesas con mantel rojo al atardecer](/img/blog/cuando-reservar-inflable-temporadas-cdmx/escena-1.avif "En diciembre, posadas y cumpleaños compiten por los mismos fines de semana")
+![Patio de casa decorado para una posada con piñata de estrella, faroles de papel y mesas con mantel rojo al atardecer](/img/blog/cuando-reservar-inflable-temporadas-cdmx/posada-en-patio-con-pinata-y-faroles.avif "En diciembre, posadas y cumpleaños compiten por los mismos fines de semana")
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")
 
 ### Enero: Día de Reyes

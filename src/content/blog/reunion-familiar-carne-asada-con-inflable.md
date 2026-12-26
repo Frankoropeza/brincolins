@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Eventos"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/reunion-familiar-carne-asada-con-inflable/portada.avif"
+heroImage: "/img/blog/reunion-familiar-carne-asada-con-inflable/asador-humeante-con-mesa-familiar-y-brincolin.avif"
 heroImageAlt: "Reunión familiar con inflable en el jardín de una casa del Estado de México: asador humeando en una esquina, mesa larga con mantel y, al otro extremo, un inflable mediano, niños de espaldas y fuera de foco"
 intro:
   - "La carne asada de domingo, la comida para celebrar el fin del año escolar o la reunión de primos que se organiza cada tantos meses tienen algo en común: muchos niños de edades distintas, adultos ocupados en el asador y la plática, y un jardín que se queda chico después de la segunda hora."
@@ -94,8 +94,8 @@ Antes de acomodar, revisa:
 | Bocina | Lejos del inflable | Permite escuchar a los niños |
 | Contacto del motor | A menos de 20 m del inflable | Requisito de 110 V; la extensión la lleva BRINCOLINS |
 
-![Jardín de una casa en la periferia de la Ciudad de México con un asador de carbón en una esquina, humo yéndose hacia la barda, mesa larga con mantel en medio y un inflable mediano en el extremo opuesto, luz de mediodía](/img/blog/reunion-familiar-carne-asada-con-inflable/escena-1.avif "Asador e inflable en extremos opuestos, con las mesas de adultos en medio y el humo yéndose hacia la barda")
-![Mesa larga en un jardín familiar con platos de carne asada, tortillas, salsas y aguas frescas, sillas alrededor y al fondo un inflable sin niños dentro durante la hora de la comida, luz de tarde](/img/blog/reunion-familiar-carne-asada-con-inflable/escena-2.avif "Durante la comida el inflable se cierra: los niños comen sentados y quien supervisa también")
+![Jardín de una casa en la periferia de la Ciudad de México con un asador de carbón en una esquina, humo yéndose hacia la barda, mesa larga con mantel en medio y un inflable mediano en el extremo opuesto, luz de mediodía](/img/blog/reunion-familiar-carne-asada-con-inflable/asador-con-carbon-mesa-e-inflable-en-jardin.avif "Asador e inflable en extremos opuestos, con las mesas de adultos en medio y el humo yéndose hacia la barda")
+![Mesa larga en un jardín familiar con platos de carne asada, tortillas, salsas y aguas frescas, sillas alrededor y al fondo un inflable sin niños dentro durante la hora de la comida, luz de tarde](/img/blog/reunion-familiar-carne-asada-con-inflable/carne-asada-con-salsas-y-aguas-frescas.avif "Durante la comida el inflable se cierra: los niños comen sentados y quien supervisa también")
 
 ### ¿Y si el jardín es pequeño?
 

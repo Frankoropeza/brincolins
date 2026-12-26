@@ -163,7 +163,7 @@ Ten ponche, atole o chocolate cerca de ti, pero lejos de la entrada y en vasos c
 
 Si la posada es en jardín o patio abierto y quieres más ideas para manejar el frío con niños, revisa la guía de [fiesta infantil en invierno al aire libre](/blog/fiesta-infantil-en-invierno-al-aire-libre-cdmx/).
 
-![Patio de una casa mexicana de noche en diciembre, con series navideñas en la pared, un perchero con chamarras infantiles y una mesa con jarras de ponche al fondo](/img/blog/posada-navidena-infantil-con-inflable-cdmx/escena-1.avif "Perchero para chamarras, luz propia y el ponche lejos de la zona de juego.")
+![Patio de una casa mexicana de noche en diciembre, con series navideñas en la pared, un perchero con chamarras infantiles y una mesa con jarras de ponche al fondo](/img/blog/posada-navidena-infantil-con-inflable-cdmx/patio-de-posada-con-luces-chamarras-y-pinata.avif "Perchero para chamarras, luz propia y el ponche lejos de la zona de juego.")
 ![Inflable Gusanitos instalado dentro de un salón de fiestas infantiles](/img/inflables/gusanitos/gusanitos-salon-fiestas.avif "Gusanitos en un salón de fiestas")
 
 ## ¿En qué momento van la piñata, los villancicos y los turnos?

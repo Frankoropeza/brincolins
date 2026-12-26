@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Decoración"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/centros-de-mesa-para-cumpleanos-infantil/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-para-cumpleanos-infantil/mesa-infantil-con-dulces-crayones-y-suculentas.avif"
 heroImageAlt: "Centros de mesa para cumpleaños infantil sobre una mesa larga en un jardín de la Ciudad de México: frascos de vidrio con dulces de colores, macetas pequeñas con suculentas y vasos con crayones, mantel blanco, luz suave de mediodía"
 intro:
   - "Los centros de mesa son el detalle que más se nota en las fotos y el que más se improvisa la noche anterior. En una fiesta infantil, además, tienen que aguantar codos, vasos volteados, viento y niños que quieren tocarlo todo."
@@ -150,8 +150,8 @@ Otras ideas útiles:
 
 Si el centro de mesa ya es el recuerdo, ajusta las bolsitas. La guía de [bolsitas y recuerdos para fiesta infantil](/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/) explica cómo no duplicar gasto.
 
-![Mesa infantil baja en el patio de una casa de Coyoacán con vasos forrados de papel kraft llenos de crayones gruesos, hojas para colorear con dibujos de animales y macetas pequeñas con suculentas, sillitas de colores alrededor, sin personas, luz de mañana](/img/blog/centros-de-mesa-para-cumpleanos-infantil/escena-1.avif "Crayones, hojas para colorear y una maceta pequeña: un centro de mesa que entretiene y luego se va a casa")
-![Mesa redonda de adultos en un jardín del Estado de México con un frasco bajo de plástico lleno de dulces de colores, base con arena y listón, mantel sujeto con pinzas y un inflable de colores fuera de foco al fondo, luz de tarde](/img/blog/centros-de-mesa-para-cumpleanos-infantil/escena-2.avif "Centro bajo, con peso y mantel sujeto: así aguanta el viento de la tarde en jardín")
+![Mesa infantil baja en el patio de una casa de Coyoacán con vasos forrados de papel kraft llenos de crayones gruesos, hojas para colorear con dibujos de animales y macetas pequeñas con suculentas, sillitas de colores alrededor, sin personas, luz de mañana](/img/blog/centros-de-mesa-para-cumpleanos-infantil/mesa-infantil-con-crayones-y-hojas-para-colorear.avif "Crayones, hojas para colorear y una maceta pequeña: un centro de mesa que entretiene y luego se va a casa")
+![Mesa redonda de adultos en un jardín del Estado de México con un frasco bajo de plástico lleno de dulces de colores, base con arena y listón, mantel sujeto con pinzas y un inflable de colores fuera de foco al fondo, luz de tarde](/img/blog/centros-de-mesa-para-cumpleanos-infantil/frasco-con-dulces-de-colores-e-inflable.avif "Centro bajo, con peso y mantel sujeto: así aguanta el viento de la tarde en jardín")
 
 ## ¿A qué altura deben ir los centros de mesa?
 

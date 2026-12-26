@@ -11,10 +11,10 @@ readTime: "10 min"
 heroImage: "/img/blog/como-elegir-inflable-fiesta-infantil/main.avif"
 heroImageAlt: "Cómo elegir inflable para fiesta infantil en CDMX, guía de BRINCOLINS"
 galleryImages:
-  - "/img/blog/como-elegir-inflable-fiesta-infantil/img1.avif"
-  - "/img/blog/como-elegir-inflable-fiesta-infantil/img2.avif"
-  - "/img/blog/como-elegir-inflable-fiesta-infantil/img3.avif"
-  - "/img/blog/como-elegir-inflable-fiesta-infantil/img4.avif"
+  - "/img/blog/como-elegir-inflable-fiesta-infantil/castillo-inflable-amarillo-y-rojo-con-globos.avif"
+  - "/img/blog/como-elegir-inflable-fiesta-infantil/franjas-rosas-verdes-y-amarillas-del-inflable.avif"
+  - "/img/blog/como-elegir-inflable-fiesta-infantil/castillo-inflable-con-banderines-y-globos-en-salon.avif"
+  - "/img/blog/como-elegir-inflable-fiesta-infantil/brincolin-verde-con-globos-y-mesas-infantiles.avif"
 intro:
   - "Para elegir un inflable para fiesta infantil sin equivocarte, empieza por tres datos: la edad de los niños, el espacio disponible y el tipo de evento. Esta guía te ayuda a comparar esos criterios antes de decidir qué modelo rentar en la Ciudad de México y Estado de México."
   - "Aquí resumimos lo que hemos aprendido en más de 20 años de fiestas: cómo medir bien tu espacio, qué modelo corresponde a cada rango de edad, qué revisar de la conexión eléctrica y cómo aprovechar tu presupuesto. Si prefieres que te asesoremos directamente, escríbenos por **WhatsApp**."
@@ -70,7 +70,7 @@ Una regla de oro: necesitas espacio libre alrededor del inflable en todos los co
 
 > **Tip:** mide largo, ancho y altura del espacio y compáralos con las dimensiones del inflable que te interesa. Deja siempre 1 m extra de cada lado.
 
-![Jardín de una casa con cinta métrica extendida sobre el pasto y una libreta con medidas sobre una silla plegable](/img/blog/como-elegir-inflable-fiesta-infantil/escena-1.avif "Medir largo, ancho y altura libre es el primer paso antes de elegir modelo")
+![Jardín de una casa con cinta métrica extendida sobre el pasto y una libreta con medidas sobre una silla plegable](/img/blog/como-elegir-inflable-fiesta-infantil/cinta-metrica-sobre-pasto-junto-a-silla-plegable.avif "Medir largo, ancho y altura libre es el primer paso antes de elegir modelo")
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")
 
 ## ¿Qué inflable corresponde a cada edad?

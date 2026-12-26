@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/fiesta-de-granja-animales-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-de-granja-animales-con-inflable/fiesta-infantil-de-granja-con-huacales-e-inflable.avif"
 heroImageAlt: "Fiesta de granja infantil en un jardín con manteles de cuadros rojos, cajas de madera, animalitos de peluche y un inflable pequeño al fondo"
 intro:
   - "La granja es una de las temáticas más agradecidas para los primeros cumpleaños. Los niños de 1 a 5 años reconocen a la vaca, el pollito y el cerdito, imitan sus sonidos y juegan sin necesidad de reglas complicadas."
@@ -116,8 +116,8 @@ Nada se amarra al inflable. Coloca una cerca de cartón blanca o de madera liger
 
 Para niños más grandes que ya piden algo más tropical que el corral, la [fiesta hawaiana con inflable como isla](/blog/fiesta-hawaiana-infantil-con-inflable/) mantiene la decoración de flores y fruta con juegos de limbo y hula hula.
 
-![Mesa de cumpleaños de granja en un jardín con mantel de cuadros rojos, huacales de madera, animalitos de peluche y globos blancos con manchas negras](/img/blog/fiesta-de-granja-animales-con-inflable/escena-1.avif "Tela de cuadros, madera y animalitos de peluche bastan para que la temática de granja se note")
-![Niños pequeños de espaldas buscando huevos de plástico de colores en el pasto de un jardín, con una canasta de mimbre y un inflable fuera de foco al fondo](/img/blog/fiesta-de-granja-animales-con-inflable/escena-2.avif "La búsqueda de huevos se adapta a cada edad: a la vista para los de 2 años, escondidos para los de 5")
+![Mesa de cumpleaños de granja en un jardín con mantel de cuadros rojos, huacales de madera, animalitos de peluche y globos blancos con manchas negras](/img/blog/fiesta-de-granja-animales-con-inflable/mesa-de-granja-con-peluches-y-globos-manchados.avif "Tela de cuadros, madera y animalitos de peluche bastan para que la temática de granja se note")
+![Niños pequeños de espaldas buscando huevos de plástico de colores en el pasto de un jardín, con una canasta de mimbre y un inflable fuera de foco al fondo](/img/blog/fiesta-de-granja-animales-con-inflable/busqueda-de-huevos-en-jardin-con-canasta.avif "La búsqueda de huevos se adapta a cada edad: a la vista para los de 2 años, escondidos para los de 5")
 
 ## ¿Qué juegos de granja funcionan con niños de 1 a 5 años?
 

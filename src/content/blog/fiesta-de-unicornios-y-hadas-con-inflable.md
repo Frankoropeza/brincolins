@@ -150,7 +150,7 @@ Alas de cartón o de fieltro ya recortadas, con resorte para los brazos. Sobre l
 
 Los de 2 a 4 años pegan calcomanías. Listo. Los de 5 en adelante diseñan, combinan colores y le ponen nombre a sus alas. Si rentas la [mesa infantil para el taller y la comida](/servicios/mobiliario-para-fiestas/), para niños de 1 a 6 años, te sirve para las dos cosas.
 
-![Mesa de taller con alas de hada de fieltro, diademas con cuerno dorado, flores de papel y listones en tonos rosa y lila](/img/blog/fiesta-de-unicornios-y-hadas-con-inflable/escena-1.avif "Alas y cuernos ya recortados: cada niño decora el suyo y se lo lleva puesto.")
+![Mesa de taller con alas de hada de fieltro, diademas con cuerno dorado, flores de papel y listones en tonos rosa y lila](/img/blog/fiesta-de-unicornios-y-hadas-con-inflable/alas-de-hada-y-diademas-con-cuernos-dorados.avif "Alas y cuernos ya recortados: cada niño decora el suyo y se lo lleva puesto.")
 ![Inflable Castillo de Princesas instalado en el área verde común de una privada](/img/inflables/castillo-princesas/castillo-princesas-privada-condominio.avif "Castillo de Princesas en el área común de una privada")
 
 ### Cuernos de unicornio

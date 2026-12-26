@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-de-carros-de-carreras-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-de-carros-de-carreras-con-inflable/pista-de-carreras-con-conos-e-inflable.avif"
 heroImageAlt: "Fiesta de carros de carreras en un patio de CDMX: pista marcada con cinta negra en el piso, banderines a cuadros blanco y negro, conos naranjas y un circuito inflable al fondo, luz de mañana"
 intro:
   - "Una fiesta de carros de carreras tiene todo lo que necesita una tarde infantil: velocidad, turnos claros, una meta y un ganador en cada vuelta. Con cinta, conos y una bandera a cuadros conviertes cualquier patio en autódromo."
@@ -74,8 +74,8 @@ La decoración de una fiesta de carros vive de un patrón muy reconocible: la ba
 
 Pon el arco de meta al final de la pista, el semáforo en la salida y el pit stop del lado opuesto al inflable. Los banderines a cuadros pueden ir en la barda o colgados entre dos puntos altos, siempre lejos del área del inflable: nada debe colgar sobre él.
 
-![Patio de una casa en CDMX con banderines a cuadros blanco y negro colgados en la barda, conos naranjas, llantas de cartón pintadas de negro y un arco de meta, sin personas, luz de mañana](/img/blog/fiesta-de-carros-de-carreras-con-inflable/escena-1.avif "Banderines a cuadros, conos y un arco de meta bastan para convertir el patio en autódromo")
-![Mesa de comida en un jardín con mantel a cuadros blanco y negro, dispensadores de agua de sabor con etiquetas, donas en un plato y cupcakes con banderitas, sin personas, luz de tarde](/img/blog/fiesta-de-carros-de-carreras-con-inflable/escena-2.avif "El pit stop concentra la comida lejos de la pista y del inflable, con nombres de taller en cada platillo")
+![Patio de una casa en CDMX con banderines a cuadros blanco y negro colgados en la barda, conos naranjas, llantas de cartón pintadas de negro y un arco de meta, sin personas, luz de mañana](/img/blog/fiesta-de-carros-de-carreras-con-inflable/arco-de-meta-a-cuadros-con-llantas.avif "Banderines a cuadros, conos y un arco de meta bastan para convertir el patio en autódromo")
+![Mesa de comida en un jardín con mantel a cuadros blanco y negro, dispensadores de agua de sabor con etiquetas, donas en un plato y cupcakes con banderitas, sin personas, luz de tarde](/img/blog/fiesta-de-carros-de-carreras-con-inflable/mesa-de-carreras-con-donas-y-aguas-frescas.avif "El pit stop concentra la comida lejos de la pista y del inflable, con nombres de taller en cada platillo")
 
 ## ¿Cómo armar la pista con cinta?
 

@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Castillo de Princesas"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
-heroImage: "/img/blog/castillos-inflables-comparativa-princesas-blanco-baby/portada.avif"
+heroImage: "/img/blog/castillos-inflables-comparativa-princesas-blanco-baby/mesas-con-globos-pastel-y-castillo-inflable.avif"
 heroImageAlt: "Jardín decorado para fiesta infantil con mesas, globos y un área de juego despejada al fondo"
 galleryImages:
   - "/img/inflables/castillo-princesas/mini-princess-renta-cdmx.avif"
@@ -114,7 +114,7 @@ Si el estilo pide Castillo Blanco y la mayoría de tus invitados tiene 2 años, 
 
 > **¿Ya sabes cuál te toca?** Dinos el tipo de evento, la fecha y las edades, y te confirmamos el castillo y si cabe en tu espacio. [Pregunta qué castillo conviene para tu evento](https://wa.me/525531281706?text=Hola%20BRINCOLINS%20quiero%20saber%20que%20castillo%20inflable%20conviene%20para%20mi%20evento.%20Es%20un)
 
-![Jardín de eventos con mesas de mantel blanco al frente y un área de juego infantil despejada a un costado, a la vista de las mesas](/img/blog/castillos-inflables-comparativa-princesas-blanco-baby/escena-1.avif "En eventos formales, el área de juego va a la vista de las mesas y lejos de las bocinas")
+![Jardín de eventos con mesas de mantel blanco al frente y un área de juego infantil despejada a un costado, a la vista de las mesas](/img/blog/castillos-inflables-comparativa-princesas-blanco-baby/mesas-redondas-junto-al-pasto-en-jardin.avif "En eventos formales, el área de juego va a la vista de las mesas y lejos de las bocinas")
 ![Inflable Castillo de Princesas instalado en un jardín de eventos junto a las mesas de la fiesta](/img/inflables/castillo-princesas/castillo-princesas-jardin-eventos.avif "Castillo de Princesas en un jardín de eventos")
 
 ## ¿En qué fiestas gana el Castillo de Princesas?

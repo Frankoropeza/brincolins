@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/fiesta-de-halloween-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-de-halloween-infantil-con-inflable/fiesta-de-halloween-con-calabazas-colgantes-e-inflable.avif"
 heroImageAlt: "Fiesta de Halloween infantil en un jardín al atardecer con calabazas de papel, guirnaldas naranjas y un inflable al fondo"
 intro:
   - "Una fiesta de Halloween para niños no necesita sangre falsa ni máscaras de terror. A los chicos les basta con disfrazarse, desfilar, buscar dulces y brincar con sus amigos mientras afuera oscurece."
@@ -91,8 +91,8 @@ Lista rápida de compras para decorar:
 5. Guirnaldas de luz cálida con batería o con conexión independiente.
 6. Mantel temático y platos de un solo color, que salen más baratos que los estampados.
 
-![Mesa de Halloween infantil en un patio de casa con mantel naranja, calabazas pequeñas sonrientes y frascos de dulces, luz de tarde](/img/blog/fiesta-de-halloween-infantil-con-inflable/escena-1.avif "Calabazas sonrientes y colores alegres funcionan para niños de todas las edades")
-![Niños disfrazados de espaldas caminando en fila por un jardín con guirnaldas de luz cálida al anochecer, fuera de foco](/img/blog/fiesta-de-halloween-infantil-con-inflable/escena-2.avif "El desfile de disfraces se hace con la última luz de la tarde, antes de encender las guirnaldas")
+![Mesa de Halloween infantil en un patio de casa con mantel naranja, calabazas pequeñas sonrientes y frascos de dulces, luz de tarde](/img/blog/fiesta-de-halloween-infantil-con-inflable/mesa-de-halloween-con-calabazas-y-dulces.avif "Calabazas sonrientes y colores alegres funcionan para niños de todas las edades")
+![Niños disfrazados de espaldas caminando en fila por un jardín con guirnaldas de luz cálida al anochecer, fuera de foco](/img/blog/fiesta-de-halloween-infantil-con-inflable/desfile-infantil-de-disfraces-en-jardin-iluminado.avif "El desfile de disfraces se hace con la última luz de la tarde, antes de encender las guirnaldas")
 
 ## ¿A qué hora conviene hacer la fiesta de Halloween infantil?
 

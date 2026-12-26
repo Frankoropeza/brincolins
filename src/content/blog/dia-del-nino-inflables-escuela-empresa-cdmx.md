@@ -203,7 +203,7 @@ Abril y mayo son de los meses más calurosos en la Ciudad de México y todavía 
 - Programa a los más chicos en la primera hora, cuando el sol pega menos.
 - Pide a los papás que manden gorra y protector solar.
 
-![Patio escolar con fila de espera marcada bajo la sombra de una lona, garrafones de agua y vasos en una mesa](/img/blog/dia-del-nino-inflables-escuela-empresa-cdmx/escena-1.avif "Fila a la sombra y agua a la mano: lo básico para un festejo de abril al mediodía")
+![Patio escolar con fila de espera marcada bajo la sombra de una lona, garrafones de agua y vasos en una mesa](/img/blog/dia-del-nino-inflables-escuela-empresa-cdmx/patio-escolar-con-fila-marcada-bajo-lona.avif "Fila a la sombra y agua a la mano: lo básico para un festejo de abril al mediodía")
 ![Inflable Jungla instalado en el patio de una escuela para la kermés](/img/inflables/mini-jungla/mini-jungla-kermes-escolar.avif "Jungla en una kermés escolar")
 
 ## ¿Qué conviene saber en Iztapalapa, Gustavo A. Madero y Tlalnepantla?

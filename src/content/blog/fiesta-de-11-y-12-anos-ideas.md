@@ -89,7 +89,7 @@ El truco está en poner un reto que sea claro en menos de un minuto y terminarlo
 | Relevo de objetos | Conos o marcas en el jardín, sin correr hacia el tobogán | 15 minutos | El barco queda fuera de la carrera y se usa después por turnos |
 | Mapa de misión | Cuatro pistas con una decisión en cada estación | 30 minutos | El barco es la base final, no el único juego de la tarde |
 
-![Mesa de jardín con sobres numerados, un mapa dibujado a mano, pulseras de colores y un cofre de cartón listos para un reto por equipos](/img/blog/fiesta-de-11-y-12-anos-ideas/escena-1.avif "Sobres con pistas, mapa y pulseras por equipo: el material de un reto de coordenadas")
+![Mesa de jardín con sobres numerados, un mapa dibujado a mano, pulseras de colores y un cofre de cartón listos para un reto por equipos](/img/blog/fiesta-de-11-y-12-anos-ideas/mapa-del-tesoro-con-sobres-cofre-y-brujula.avif "Sobres con pistas, mapa y pulseras por equipo: el material de un reto de coordenadas")
 ![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-kermes-escolar.avif "Barco Pirata en una kermés escolar")
 
 La [búsqueda del tesoro para una fiesta pirata](/blog/fiesta-pirata-infantil-tobogan-cdmx/) desarrolla el cuarto formato con pistas por edad y una secuencia para terminar en el inflable. Para que sea una fiesta mixta y no una historia asignada por adultos, puedes repartir papeles como cartógrafa, capitán, vigía o guardiana del cofre; la guía de [fiesta pirata para niñas y niños](/blog/fiesta-de-sirenas-y-piratas-con-inflable/) da más ideas de roles que no dependen del género.

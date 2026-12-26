@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Castillo Blanco"
 author: "Equipo BRINCOLINS"
 readTime: "14 min"
-heroImage: "/img/blog/inflable-en-pedida-de-mano-o-compromiso/portada.avif"
+heroImage: "/img/blog/inflable-en-pedida-de-mano-o-compromiso/mesas-de-jardin-con-manteles-y-flores-blancas.avif"
 heroImageAlt: "Jardín de una casa preparado para una pedida de mano, con mesas vestidas de blanco y un área lateral libre para juego infantil"
 galleryImages:
   - "/img/inflables/castillo-blanco/alquiler-castillo-blanco-bodas-terraza-cdmx.avif"
@@ -156,7 +156,7 @@ En las pedidas es común que haya sobrinos de todas las edades. El Castillo Blan
 
 Lo que no conviene es mezclar a un niño de 10 años con uno de 2 en el mismo inflable. La diferencia de tamaño es justo lo que causa choques.
 
-![Mesas familiares en un jardín con un área de juego infantil al fondo, separada por un pasillo de pasto](/img/blog/inflable-en-pedida-de-mano-o-compromiso/escena-1.avif "La zona infantil a un costado, visible desde las mesas y lejos del fondo de fotos.")
+![Mesas familiares en un jardín con un área de juego infantil al fondo, separada por un pasillo de pasto](/img/blog/inflable-en-pedida-de-mano-o-compromiso/jardin-con-mesas-y-brincolin-blanco-al-fondo.avif "La zona infantil a un costado, visible desde las mesas y lejos del fondo de fotos.")
 ![Inflable Castillo Blanco instalado en el área verde común de una privada](/img/inflables/castillo-blanco/castillo-blanco-privada-condominio.avif "Castillo Blanco en el área común de una privada")
 
 ## ¿Qué revisar el día de la pedida?

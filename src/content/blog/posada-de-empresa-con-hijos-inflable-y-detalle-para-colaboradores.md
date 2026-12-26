@@ -7,7 +7,7 @@ publishDate: "2026-12-23"
 category: "Eventos"
 author: "Equipo BRINCOLINS"
 readTime: "7 min"
-heroImage: "/img/blog/posada-de-empresa-con-hijos-inflable-y-detalle-para-colaboradores/portada.avif"
+heroImage: "/img/blog/posada-de-empresa-con-hijos-inflable-y-detalle-para-colaboradores/mesa-de-regalos-e-inflable-para-posada.avif"
 heroImageAlt: "Jardín preparado para una posada de empresa familiar con un castillo inflable colorido al fondo y una mesa con bolsas de regalo neutras decorada con pino y nochebuenas"
 intro:
   - "En BRINCOLINS rentamos brincolines para los hijos de quienes trabajan en tu empresa. Atendemos eventos corporativos en la Ciudad de México y el Estado de México."

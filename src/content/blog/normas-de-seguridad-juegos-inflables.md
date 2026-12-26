@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Seguridad"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/normas-de-seguridad-juegos-inflables/portada.avif"
+heroImage: "/img/blog/normas-de-seguridad-juegos-inflables/revision-del-anclaje-en-la-base-del-inflable.avif"
 heroImageAlt: "Persona adulta de espaldas revisando la costura y el punto de anclaje de un inflable genérico en un jardín"
 tags:
   - "normas de seguridad juegos inflables"
@@ -104,8 +104,8 @@ En superficies duras no se pueden clavar estacas. Ahí se usan lastres o sacos d
 
 Si un punto de anclaje queda libre, el inflable no está listo. Da igual que sea "solo uno" o que el patio esté protegido del viento.
 
-![Estacas y cintas de anclaje bien tensadas en la base de un inflable sobre pasto](/img/blog/normas-de-seguridad-juegos-inflables/escena-1.avif "Cada punto de anclaje sujeto y con la cinta tensa")
-![Familia retirando a los niños de un inflable genérico mientras el cielo se nubla sobre un jardín](/img/blog/normas-de-seguridad-juegos-inflables/escena-2.avif "Ante viento o lluvia, primero se baja a los niños")
+![Estacas y cintas de anclaje bien tensadas en la base de un inflable sobre pasto](/img/blog/normas-de-seguridad-juegos-inflables/estaca-y-cinta-de-anclaje-para-inflable.avif "Cada punto de anclaje sujeto y con la cinta tensa")
+![Familia retirando a los niños de un inflable genérico mientras el cielo se nubla sobre un jardín](/img/blog/normas-de-seguridad-juegos-inflables/familia-en-jardin-con-inflable-bajo-cielo-nublado.avif "Ante viento o lluvia, primero se baja a los niños")
 
 ## ¿Qué deben tener las paredes y las mallas?
 

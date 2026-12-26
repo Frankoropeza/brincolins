@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/ideas-fiesta-infantil-cdmx/img1.avif"
+heroImage: "/img/blog/ideas-fiesta-infantil-cdmx/castillo-inflable-azul-y-amarillo-con-globos.avif"
 heroImageAlt: "Fiesta infantil con inflable en casa, una de las dos opciones a comparar frente al salón de fiestas"
 intro:
   - "Es la primera decisión de cualquier fiesta infantil y la que define todas las demás: ¿la hacemos en casa o rentamos un salón? Cada opción resuelve problemas distintos."
@@ -88,7 +88,7 @@ Lo que tienes que resolver:
 - **Vecinos.** Avisar fecha y horario.
 - **Baño, limpieza y estacionamiento.**
 
-![Patio de una casa en la Ciudad de México preparado para una fiesta infantil, con mesas, sillas plegables y espacio libre al fondo](/img/blog/salon-de-fiestas-o-fiesta-en-casa-cdmx/escena-1.avif "En casa, el espacio se reparte entre inflable, mesa y paso de los adultos.")
+![Patio de una casa en la Ciudad de México preparado para una fiesta infantil, con mesas, sillas plegables y espacio libre al fondo](/img/blog/salon-de-fiestas-o-fiesta-en-casa-cdmx/patio-para-fiesta-infantil-con-sillas-plegables.avif "En casa, el espacio se reparte entre inflable, mesa y paso de los adultos.")
 ![Inflable Castillo de Princesas instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-princesas/castillo-princesas-patio-cochera.avif "Castillo de Princesas en un patio de cemento, sobre lona")
 
 ### ¿Y si vives en departamento?

@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Castillo Baby"
 author: "Equipo BRINCOLINS"
 readTime: "15 min"
-heroImage: "/img/blog/fiesta-primer-cumpleanos-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-primer-cumpleanos-con-inflable/sala-decorada-con-nubes-y-globos-pastel.avif"
 heroImageAlt: "Sala luminosa decorada en tonos suaves para la fiesta de primer cumpleaños de un bebé"
 galleryImages:
   - "/img/inflables/mini-castillo-primer-cumpleanos-bebe.avif"
@@ -112,7 +112,7 @@ El fondo no tiene que medir lo mismo que el inflable. Una tela lisa, letras de c
 
 La misma lógica de horario aparece en la guía de [fiesta de princesas con inflable](/blog/fiesta-princesas-ninas-inflable-cdmx/): aunque el modelo y la estética son otros, la idea que puedes trasladar es preparar el momento de la foto antes de que la fiesta esté en su punto más ocupado.
 
-![Rincón de fotos con tela lisa color crema, nubes de papel y letras de cartón en una sala luminosa](/img/blog/fiesta-primer-cumpleanos-con-inflable/escena-1.avif "Un fondo sencillo en una pared distinta al área de juego basta para las fotos familiares.")
+![Rincón de fotos con tela lisa color crema, nubes de papel y letras de cartón en una sala luminosa](/img/blog/fiesta-primer-cumpleanos-con-inflable/fondo-para-primer-cumple-con-nubes-y-estrellas.avif "Un fondo sencillo en una pared distinta al área de juego basta para las fotos familiares.")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")
 
 ## ¿Cómo aprovechas el Castillo Baby sin convertirlo en parte de la decoración?

@@ -112,7 +112,7 @@ Arma los enfrentamientos de dos en dos con el doble carril. Los ganadores avanza
 
 Dibuja la llave en un pliego de papel kraft y pégala junto a la salida del circuito. Escribe los nombres a mano conforme avanzan. Ver su nombre subir es media emoción. Te vas a topar con niños que regresan solos a revisar contra quién les toca.
 
-![Pliego de papel kraft pegado en una barda con una llave de eliminatoria dibujada a mano, junto a un cronómetro y un silbato sobre una mesa](/img/blog/fiesta-de-10-anos-ideas-actividades/escena-1.avif "Una llave dibujada a mano y un cronómetro bastan para organizar la eliminatoria")
+![Pliego de papel kraft pegado en una barda con una llave de eliminatoria dibujada a mano, junto a un cronómetro y un silbato sobre una mesa](/img/blog/fiesta-de-10-anos-ideas-actividades/llaves-de-torneo-en-papel-kraft.avif "Una llave dibujada a mano y un cronómetro bastan para organizar la eliminatoria")
 ![Inflable Extremo instalado en el patio de una escuela para la kermés](/img/inflables/extremo/extremo-kermes-escolar.avif "Extremo en una kermés escolar")
 
 #### Reglas que se dicen antes de la primera salida

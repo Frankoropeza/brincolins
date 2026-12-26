@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Gusanitos"
 author: "Equipo BRINCOLINS"
 readTime: "17 min"
-heroImage: "/img/blog/fiesta-en-patio-pequeno-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-en-patio-pequeno-con-inflable/patio-angosto-con-mesa-plegable-y-globos.avif"
 heroImageAlt: "Patio pequeño de cemento entre bardas, preparado para una fiesta infantil con mesa angosta y espacio libre al fondo"
 galleryImages:
   - "/img/inflables/gusanitos/gusanitos-vista-general.avif"
@@ -81,7 +81,7 @@ Macetas grandes, jardineras, tinacos, lavaderos, escalones y medidores de luz o 
 
 Muchos patios no son rectángulos: tienen forma de L, un pasillo lateral o una esquina ocupada. Un croquis a mano con las medidas de cada lado te dice más que dos números sueltos.
 
-![Patio pequeño preparado y medido antes de instalar un inflable, con cinta métrica y libreta en el piso](/img/blog/fiesta-en-patio-pequeno-con-inflable/escena-1.avif "Mide con cinta y anota cada lado en un croquis antes de cotizar.")
+![Patio pequeño preparado y medido antes de instalar un inflable, con cinta métrica y libreta en el piso](/img/blog/fiesta-en-patio-pequeno-con-inflable/cinta-metrica-y-libreta-en-patio.avif "Mide con cinta y anota cada lado en un croquis antes de cotizar.")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")
 
 #### Ubica puertas y ventanas

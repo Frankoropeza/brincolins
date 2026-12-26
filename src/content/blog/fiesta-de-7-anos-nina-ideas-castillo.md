@@ -124,7 +124,7 @@ Una distribución práctica es poner el fondo de fotos cerca de la mesa de paste
 | Mesa de actividad | A un costado, con sillas estables | Guarda tijeras y marcadores cuando inicia el bloque activo |
 | Alimentos y bebidas | Lejos de la lona y del motor | Programa una pausa completa antes de servir |
 
-![Mesa de pastel con fondo de fotos en tonos rosa y turquesa en un jardín, separada de la zona de juego](/img/blog/fiesta-de-7-anos-nina-ideas-castillo/escena-1.avif "Fondo de fotos y mesa de pastel en un extremo del jardín, lejos de la entrada del inflable.")
+![Mesa de pastel con fondo de fotos en tonos rosa y turquesa en un jardín, separada de la zona de juego](/img/blog/fiesta-de-7-anos-nina-ideas-castillo/mesa-de-pastel-con-globos-rosa-y-turquesa.avif "Fondo de fotos y mesa de pastel en un extremo del jardín, lejos de la entrada del inflable.")
 ![Inflable Castillo de Princesas instalado en el área verde común de una privada](/img/inflables/castillo-princesas/castillo-princesas-privada-condominio.avif "Castillo de Princesas en el área común de una privada")
 
 Si aún eliges colores y texturas, revisa cómo [combinar globos y decoración alrededor del inflable](/blog/decoracion-completa-fiesta-infantil-cdmx-globos-inflable/).

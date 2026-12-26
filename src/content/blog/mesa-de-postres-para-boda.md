@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-postres"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-postres-para-boda/portada.avif"
+heroImage: "/img/blog/mesa-de-postres-para-boda/mesa-de-postres-para-boda-al-atardecer.avif"
 heroImageAlt: "Mesa de postres para boda en un jardín de eventos del Estado de México al atardecer: tartaletas, macarons blancos y champagne, mini cheesecakes y petit fours en cake stands dorados, mantel de lino blanco, follaje de eucalipto y velas, luz cálida, encuadre frontal amplio, sin personas"
 intro:
   - "En una boda, el pastel suele ser una sola pieza y un solo momento. La mesa de postres, en cambio, acompaña la fiesta durante horas: es lo que los invitados visitan después de la cena, entre canción y canción, y lo que aparece en muchas fotos. Si se planea mal, se queda sin piezas a la mitad o se derrite antes del vals."
@@ -80,8 +80,8 @@ Depende de quién va. La tabla ayuda a decidir.
 
 Muchas bodas tienen las dos, lado a lado y en la misma paleta: la mesa de dulces para que los invitados se lleven algo y la de postres para después de la cena. Si te inclinas por los dulces, la guía de [qué dulces lleva una mesa de dulces para boda](/blog/que-dulces-lleva-una-mesa-de-dulces-para-boda/) trae la lista y las cajitas para llevar. El nivel Luxury de la mesa de dulces para boda de MEDEDUL ya incluye una mesa de postres gourmet complementaria.
 
-![Detalle de una mesa de postres de boda en un salón de la Ciudad de México: macarons blancos y verde salvia en un cake stand de cristal, mini cheesecakes con frutos rojos, tartaletas de fruta y petit fours en charola de espejo, flores blancas, luz cálida de candelabros, toma cerrada, sin texto](/img/blog/mesa-de-postres-para-boda/escena-1.avif "Seis a ocho postres en alturas distintas: menos variedades, más presencia")
-![Jardín de eventos en Huixquilucan con la mesa de postres de la boda bajo una carpa blanca a la izquierda y, al fondo y a buena distancia, el inflable Castillo Blanco, blanco puro y amplio, sobre el pasto en exterior, mesas con mantel de lino, luz dorada de atardecer, niños de espaldas fuera de foco](/img/blog/mesa-de-postres-para-boda/escena-2.avif "El Castillo Blanco no rompe la estética de la boda y deja a los niños en su propia zona")
+![Detalle de una mesa de postres de boda en un salón de la Ciudad de México: macarons blancos y verde salvia en un cake stand de cristal, mini cheesecakes con frutos rojos, tartaletas de fruta y petit fours en charola de espejo, flores blancas, luz cálida de candelabros, toma cerrada, sin texto](/img/blog/mesa-de-postres-para-boda/macarons-verdes-y-tartaletas-con-frutos-rojos.avif "Seis a ocho postres en alturas distintas: menos variedades, más presencia")
+![Jardín de eventos en Huixquilucan con la mesa de postres de la boda bajo una carpa blanca a la izquierda y, al fondo y a buena distancia, el inflable Castillo Blanco, blanco puro y amplio, sobre el pasto en exterior, mesas con mantel de lino, luz dorada de atardecer, niños de espaldas fuera de foco](/img/blog/mesa-de-postres-para-boda/postres-de-boda-bajo-carpa-con-inflable-blanco-2.avif "El Castillo Blanco no rompe la estética de la boda y deja a los niños en su propia zona")
 
 ## ¿Cuántos postres calcular para 50, 100 y 200 invitados?
 

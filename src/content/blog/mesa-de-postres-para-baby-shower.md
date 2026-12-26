@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-postres"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-postres-para-baby-shower/portada.avif"
+heroImage: "/img/blog/mesa-de-postres-para-baby-shower/mesa-de-postres-pastel-para-baby-shower.avif"
 heroImageAlt: "Mesa de postres para baby shower en una terraza techada de la Ciudad de México: cupcakes con betún rosa palo, macarons blancos y rosas, galletas en forma de osito y nube, tartaletas de fresa y mini cheesecakes en cake stands blancos, flores pastel, luz suave de mediodía, encuadre frontal, sin personas"
 intro:
   - "En un baby shower la mesa de postres tiene una invitada especial: la futura mamá. No todo lo que se pone en una mesa de repostería es para ella, y es incómodo que la festejada no pueda probar la mitad de la mesa. A eso se suma que muchas invitadas llegan con hijos pequeños que necesitan algo que hacer mientras las mamás platican."
@@ -83,8 +83,8 @@ La paleta decide el color de los macarons, el betún y las flores. Los postres d
 
 Para una mesa de postres baby shower niña, un ejemplo que funciona: macarons rosa palo, cupcakes blancos con betún rosa, galletas en forma de osito, tartaletas de fresa y mini cheesecakes horneados con frutos rojos. Todo apto para la festejada salvo que algún relleno lleve licor.
 
-![Detalle de postres de baby shower en un salón de Benito Juárez: galletas glaseadas en forma de osito y nube, macarons rosa palo y celeste en cake stand blanco, cupcakes con betún pastel y tartaletas de fresa, flores blancas pequeñas, luz natural suave, toma cerrada a 45 grados, sin personas ni texto](/img/blog/mesa-de-postres-para-baby-shower/escena-1.avif "Galletas, macarons y cupcakes en tonos pastel: postres claros que refuerzan la paleta del bebé")
-![Terraza techada en la Ciudad de México con la mesa de postres de baby shower contra la pared y, a varios metros, el inflable Castillo Baby, un castillo compacto de 2.5 por 2 metros para niños de 1 a 3 años, sobre tapete bajo techo, luz suave, niños de espaldas desenfocados](/img/blog/mesa-de-postres-para-baby-shower/escena-2.avif "El Castillo Baby cabe bajo techo y deja a los más pequeños jugando cerca de sus mamás")
+![Detalle de postres de baby shower en un salón de Benito Juárez: galletas glaseadas en forma de osito y nube, macarons rosa palo y celeste en cake stand blanco, cupcakes con betún pastel y tartaletas de fresa, flores blancas pequeñas, luz natural suave, toma cerrada a 45 grados, sin personas ni texto](/img/blog/mesa-de-postres-para-baby-shower/galletas-de-osito-y-cupcakes-para-baby-shower.avif "Galletas, macarons y cupcakes en tonos pastel: postres claros que refuerzan la paleta del bebé")
+![Terraza techada en la Ciudad de México con la mesa de postres de baby shower contra la pared y, a varios metros, el inflable Castillo Baby, un castillo compacto de 2.5 por 2 metros para niños de 1 a 3 años, sobre tapete bajo techo, luz suave, niños de espaldas desenfocados](/img/blog/mesa-de-postres-para-baby-shower/mesa-de-postres-con-castillo-inflable-en-terraza.avif "El Castillo Baby cabe bajo techo y deja a los más pequeños jugando cerca de sus mamás")
 
 ## ¿Cuántos postres calcular por invitada?
 

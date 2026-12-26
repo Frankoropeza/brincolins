@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Decoración"
 author: "Equipo BRINCOLINS"
 readTime: "14 min"
-heroImage: "/img/blog/arcos-globos-inflable-fiesta-infantil-cdmx/portada.avif"
+heroImage: "/img/blog/arcos-globos-inflable-fiesta-infantil-cdmx/arco-de-globos-pastel-en-entrada.avif"
 heroImageAlt: "Arco de globos en tonos pastel en la entrada de un jardín preparado para una fiesta infantil"
 intro:
   - "Una fiesta infantil en la **Ciudad de México** puede verse muy bien sin un presupuesto enorme. Lo que hace la diferencia es combinar bien los elementos, y la combinación con más impacto visual, a cualquier presupuesto, es un **inflable temático con arcos y decoración de globos** coordinados."
@@ -100,7 +100,7 @@ Coloca esta zona de modo que, en una foto amplia, aparezcan ambos elementos en e
 
 Aquí la decoración puede ser más sutil: centros de mesa con globos en los colores de la temática, guirnaldas de letras o números con la edad del festejado, servilleteros temáticos. No hace falta saturar. En nuestra experiencia, los adultos prefieren ver bien a los niños y sentarse cómodos antes que cualquier exceso decorativo. Si vas a armarlos tú, revisa estas [ideas de centros de mesa para fiesta infantil por temática y presupuesto](/blog/centros-de-mesa-para-cumpleanos-infantil/), con medidas para que no tapen la vista.
 
-![Jardín con mesas, sillas y arco de globos en la entrada, con la zona de juego despejada al fondo](/img/blog/arcos-globos-inflable-fiesta-infantil-cdmx/escena-1.avif "Cada elemento en su zona: arco en la entrada, mesas a un lado y el área de juego libre")
+![Jardín con mesas, sillas y arco de globos en la entrada, con la zona de juego despejada al fondo](/img/blog/arcos-globos-inflable-fiesta-infantil-cdmx/jardin-con-arco-de-globos-y-mesas.avif "Cada elemento en su zona: arco en la entrada, mesas a un lado y el área de juego libre")
 ![Inflable Castillo de Princesas instalado en el patio de una escuela para la kermés](/img/inflables/castillo-princesas/castillo-princesas-kermes-escolar.avif "Castillo de Princesas en una kermés escolar")
 
 ## ¿Qué temas se fotografían más en fiestas infantiles de CDMX?

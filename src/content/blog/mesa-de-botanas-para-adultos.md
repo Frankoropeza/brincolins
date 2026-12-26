@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-botanas"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-botanas-para-adultos/portada.avif"
+heroImage: "/img/blog/mesa-de-botanas-para-adultos/quesos-y-carnes-frias-en-terraza-al-atardecer.avif"
 heroImageAlt: "Mesa de botanas para fiestas de adultos en una terraza de la Ciudad de México al atardecer: tablas de madera y mármol con quesos en cuña, rollitos de carnes frías, uvas, higos, tazones con almendras y nuez, aceitunas y baguette, velas apagadas, mantel de lino crudo y luz dorada lateral"
 intro:
   - "En una reunión de adultos la mesa de botanas hace el trabajo de la cena, del pretexto para platicar y de la decoración al mismo tiempo. Si se arma con bolsas de frituras y un tazón de cacahuates, se nota; si se arma con tablas, alturas y una selección corta pero bien pensada, se vuelve el centro de la fiesta."
@@ -98,8 +98,8 @@ Una mesa de snacks para adultos funciona mejor con pocos elementos bien combinad
 - **Bocadillos.** Brochetas de queso, jitomate cherry y albahaca; tostaditas con frijol y queso; mini sándwiches; aceitunas rellenas.
 - **Toque mexicano.** Cacahuate enchilado, habas o pepitas con chile y limón, en una cazuela pequeña.
 
-![Detalle de una mesa de botanas elegante sobre tabla de madera oscura: cuñas de queso brie y manchego, cubos de queso Chihuahua con palillo, rollitos de jamón serrano, uvas rojas, higos partidos, almendras y nuez en tazones de cerámica blanca, miel en frasco de vidrio, luz natural lateral, encuadre cenital](/img/blog/mesa-de-botanas-para-adultos/escena-1.avif "Quesos, carnes frías, fruta y frutos secos agrupados por tipo sobre un solo material")
-![Jardín de una casa en el Estado de México al atardecer con una mesa de botanas para adultos en primer plano, tablas de madera y mantel de lino, y al fondo, separado por varios metros de pasto, el inflable Extremo con pista de obstáculos y tobogán doble, niños de espaldas fuera de foco](/img/blog/mesa-de-botanas-para-adultos/escena-2.avif "La mesa de los adultos cerca de la terraza y el inflable al fondo del jardín, a la vista pero sin cruzarse")
+![Detalle de una mesa de botanas elegante sobre tabla de madera oscura: cuñas de queso brie y manchego, cubos de queso Chihuahua con palillo, rollitos de jamón serrano, uvas rojas, higos partidos, almendras y nuez en tazones de cerámica blanca, miel en frasco de vidrio, luz natural lateral, encuadre cenital](/img/blog/mesa-de-botanas-para-adultos/tabla-de-quesos-con-jamon-serrano-e-higos.avif "Quesos, carnes frías, fruta y frutos secos agrupados por tipo sobre un solo material")
+![Jardín de una casa en el Estado de México al atardecer con una mesa de botanas para adultos en primer plano, tablas de madera y mantel de lino, y al fondo, separado por varios metros de pasto, el inflable Extremo con pista de obstáculos y tobogán doble, niños de espaldas fuera de foco](/img/blog/mesa-de-botanas-para-adultos/mesa-de-botanas-con-pista-inflable-en-jardin.avif "La mesa de los adultos cerca de la terraza y el inflable al fondo del jardín, a la vista pero sin cruzarse")
 
 ## ¿Qué botanas acompañan cada bebida?
 

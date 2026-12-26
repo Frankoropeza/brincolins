@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "primera-comunion"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-dulces-elegante-primera-comunion/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-elegante-primera-comunion/mesa-de-primera-comunion-con-caliz-de-cristal.avif"
 heroImageAlt: "Elegante mesa de dulces para primera comunión en un salón con ventanales de Polanco: mantel de lino blanco, cáliz de cristal al centro, bomboneras y cake stands a tres alturas con peladillas, macarons blancos y galletas tipo hostia, rosas blancas en floreros bajos, luz natural suave, encuadre frontal"
 intro:
   - "Casi todas las familias quieren que la mesa de dulces de la primera comunión se vea elegante, y casi todas caen en el mismo error: para que se vea más, le ponen más. Más variedades, más colores, más globos, más letreros. El resultado es una mesa llena que se ve de cumpleaños."
@@ -109,8 +109,8 @@ Las flores van bajas, en los huecos, sin tapar dulces. Las etiquetas con el nomb
 
 Aléjate y mira la mesa como la verá la cámara. Si algo llama más la atención que el cáliz, sobra. Quita una pieza antes de agregar otra.
 
-![Detalle de una elegante mesa de dulces para primera comunión: bomboneras de cristal a distintas alturas con peladillas blancas y chocolates envueltos en dorado, galletas redondas tipo hostia en cake stand de cristal y un florero bajo con rosas blancas, mantel de lino blanco, luz natural de ventana](/img/blog/mesa-de-dulces-elegante-primera-comunion/escena-1.avif "Cristal, un solo dulce por recipiente y flores bajas")
-![Mesa de dulces elegante de primera comunión en blanco y dorado bajo una carpa abierta en un jardín de eventos del Estado de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta, blanco puro, con luz de tarde](/img/blog/mesa-de-dulces-elegante-primera-comunion/escena-2.avif "El Castillo Blanco no compite con la mesa: misma paleta, otra zona")
+![Detalle de una elegante mesa de dulces para primera comunión: bomboneras de cristal a distintas alturas con peladillas blancas y chocolates envueltos en dorado, galletas redondas tipo hostia en cake stand de cristal y un florero bajo con rosas blancas, mantel de lino blanco, luz natural de ventana](/img/blog/mesa-de-dulces-elegante-primera-comunion/bomboneras-con-peladillas-blancas-y-chocolates-dorados.avif "Cristal, un solo dulce por recipiente y flores bajas")
+![Mesa de dulces elegante de primera comunión en blanco y dorado bajo una carpa abierta en un jardín de eventos del Estado de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta, blanco puro, con luz de tarde](/img/blog/mesa-de-dulces-elegante-primera-comunion/pastel-de-comunion-con-castillo-inflable-blanco.avif "El Castillo Blanco no compite con la mesa: misma paleta, otra zona")
 
 ## ¿Qué decoración lleva una mesa de dulces de primera comunión elegante?
 

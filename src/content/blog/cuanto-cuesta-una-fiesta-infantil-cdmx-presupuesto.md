@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/cuanto-cuesta-una-fiesta-infantil-cdmx-presupuesto/portada.avif"
+heroImage: "/img/blog/cuanto-cuesta-una-fiesta-infantil-cdmx-presupuesto/cuentas-de-fiesta-infantil-con-calculadora-y-recibos.avif"
 heroImageAlt: "Calculadora, libreta con cuentas y recibos sobre una mesa con globos y vasos de fiesta infantil"
 intro:
   - "Cuando preguntas cuánto cuesta una fiesta infantil, la respuesta honesta es: depende de cuántas partidas sumes y de qué nivel elijas en cada una. Lo útil es tener un mapa con cifras."
@@ -98,8 +98,8 @@ Pastel, comida, piñata, decoración y recuerdos los contratas o los haces tú. 
 
 Úsalos como punto de partida y reemplázalos con tus cotizaciones reales en cuanto las tengas. Para calcular la comida con más precisión, la guía de [cuánta comida por niño en una fiesta infantil](/blog/cuanta-comida-por-nino-fiesta-infantil/) trae cantidades por tipo de menú. Y para no pagar de más en la partida dulce, la tabla de [tamaños de pastel y porciones por invitado](/blog/pastel-fiesta-infantil-porciones-y-tamanos/) te ayuda a pedir el tamaño justo.
 
-![Mesa de cocina con hoja de presupuesto impresa, calculadora, pluma y tickets de compra, junto a una bolsa con platos desechables](/img/blog/cuanto-cuesta-una-fiesta-infantil-cdmx-presupuesto/escena-1.avif "Separar partidas fijas y variables hace que el presupuesto se arme en una tarde")
-![Patio de casa con mesa de pastel decorada de forma sencilla con globos de dos colores y mantel liso, sillas alrededor, luz natural](/img/blog/cuanto-cuesta-una-fiesta-infantil-cdmx-presupuesto/escena-2.avif "Pocos elementos bien puestos rinden más que mucha decoración dispersa")
+![Mesa de cocina con hoja de presupuesto impresa, calculadora, pluma y tickets de compra, junto a una bolsa con platos desechables](/img/blog/cuanto-cuesta-una-fiesta-infantil-cdmx-presupuesto/presupuesto-de-fiesta-con-recibos-y-platos-desechables.avif "Separar partidas fijas y variables hace que el presupuesto se arme en una tarde")
+![Patio de casa con mesa de pastel decorada de forma sencilla con globos de dos colores y mantel liso, sillas alrededor, luz natural](/img/blog/cuanto-cuesta-una-fiesta-infantil-cdmx-presupuesto/mesa-con-pastel-y-arco-de-globos-lila.avif "Pocos elementos bien puestos rinden más que mucha decoración dispersa")
 
 ## ¿Cuánto cuesta una fiesta infantil básica?
 

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "cumpleanos-infantil"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-sencilla-para-cumpleanos/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-sencilla-para-cumpleanos/pastel-blanco-con-gomitas-verdes-y-hojas-tropicales.avif"
 heroImageAlt: "Mesa de dulces sencilla para cumpleaños en un patio de Iztapalapa: mantel blanco hasta el piso, seis frascos de cristal llenos de gomitas verdes y malvaviscos blancos, un pastel pequeño al centro sobre base alta, hojas de palma de papel al fondo, luz suave de tarde, encuadre frontal"
 intro:
   - "Una mesa de dulces sencilla no tiene por qué verse pobre. Lo que hace que una mesa se vea improvisada casi nunca es el presupuesto: es tener quince colores, frascos a la mitad y todo a la misma altura."
@@ -106,8 +106,8 @@ La referencia de MEDEDUL es de 150 a 200 gramos por niño y de 250 a 300 gramos 
 
 Las bases de cristal y los cake stands son lo que más cuesta conseguir cuando armas la mesa tú. Hay salidas con lo que ya tienes en casa.
 
-![Detalle de una mesa de dulces sencilla para cumpleaños sobre mantel blanco en una terraza de Tlalpan: frascos de cristal de tres alturas con gomitas verdes, ositos amarillos y malvaviscos blancos, galletas glaseadas en forma de hoja sobre un cake stand, luz natural de tarde, plano cerrado](/img/blog/mesa-de-dulces-sencilla-para-cumpleanos/escena-1.avif "Dos colores y el blanco como neutro bastan para que la mesa se vea ordenada")
-![Mesa de dulces sencilla en verde y amarillo a la sombra de un toldo en un jardín de Ecatepec, y al fondo, a varios metros, el inflable Jungla con dinosaurios, palmeras y colores de selva instalado sobre pasto, niños de espaldas fuera de foco, luz de media tarde](/img/blog/mesa-de-dulces-sencilla-para-cumpleanos/escena-2.avif "Mesa e inflable comparten temática pero cada uno en su zona")
+![Detalle de una mesa de dulces sencilla para cumpleaños sobre mantel blanco en una terraza de Tlalpan: frascos de cristal de tres alturas con gomitas verdes, ositos amarillos y malvaviscos blancos, galletas glaseadas en forma de hoja sobre un cake stand, luz natural de tarde, plano cerrado](/img/blog/mesa-de-dulces-sencilla-para-cumpleanos/galletas-de-hojas-con-gomitas-y-malvaviscos.avif "Dos colores y el blanco como neutro bastan para que la mesa se vea ordenada")
+![Mesa de dulces sencilla en verde y amarillo a la sombra de un toldo en un jardín de Ecatepec, y al fondo, a varios metros, el inflable Jungla con dinosaurios, palmeras y colores de selva instalado sobre pasto, niños de espaldas fuera de foco, luz de media tarde](/img/blog/mesa-de-dulces-sencilla-para-cumpleanos/mesa-verde-de-postres-con-inflable-de-palmeras.avif "Mesa e inflable comparten temática pero cada uno en su zona")
 
 - **Cajas forradas.** Dos o tres cajas de zapatos o de cartón bajo el mantel crean escalones. Encima van los frascos.
 - **Platos sobre vasos.** Un plato pastelero sobre un vaso o una copa invertida funciona como cake stand improvisado. Pégalo con cinta doble cara si hay niños cerca.

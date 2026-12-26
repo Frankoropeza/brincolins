@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-frutas"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-frutas-y-botanas/portada.avif"
+heroImage: "/img/blog/mesa-de-frutas-y-botanas/mesa-de-frutas-y-botanas-con-mantel-verde.avif"
 heroImageAlt: "Mesa de frutas y botanas en el patio de una casa en la Ciudad de México: a la izquierda charolas de sandía, mango y piña en cubos, a la derecha tazones de papitas, cacahuates y chicharrones de harina, al centro chamoy, chile en polvo y limones, mantel verde olivo, sombra de toldo"
 intro:
   - "Quieres poner algo para picar que guste a todos: a los niños que salen del inflable con sed y a los adultos que platican con una bebida en la mano. Una mesa solo de dulces se queda corta, una solo de fruta no llena y una solo de botanas se acaba en grasa y sal."
@@ -79,8 +79,8 @@ No hay una proporción correcta para todas las fiestas. Lo que funciona es pensa
 
 Una manera práctica de ajustar: saca la primera tanda en mitad y mitad, observa qué se acaba primero en la primera hora y rellena según eso. Lo que no se mueve, se queda en la hielera o en la alacena.
 
-![Detalle de una mesa de frutas y botanas en una terraza de la Ciudad de México: vasos con bastones de jícama y pepino, cubos de mango, conos de papel con palomitas, tazón de cacahuates enchilados, botella de chamoy y limones partidos en un plato de barro, luz natural, encuadre cerrado](/img/blog/mesa-de-frutas-y-botanas/escena-1.avif "Fruta, botana y toppings separados: cada quien arma su vasito")
-![Jardín de una casa en el Estado de México con una mesa mixta de frutas y botanas a la sombra de un árbol y, a varios metros al fondo, el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla y mallas laterales sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-frutas-y-botanas/escena-2.avif "La mesa a la sombra y lejos del inflable: las filas no se cruzan")
+![Detalle de una mesa de frutas y botanas en una terraza de la Ciudad de México: vasos con bastones de jícama y pepino, cubos de mango, conos de papel con palomitas, tazón de cacahuates enchilados, botella de chamoy y limones partidos en un plato de barro, luz natural, encuadre cerrado](/img/blog/mesa-de-frutas-y-botanas/vasos-con-jicama-pepino-y-conos-de-palomitas.avif "Fruta, botana y toppings separados: cada quien arma su vasito")
+![Jardín de una casa en el Estado de México con una mesa mixta de frutas y botanas a la sombra de un árbol y, a varios metros al fondo, el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla y mallas laterales sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-frutas-y-botanas/mesa-de-frutas-y-botanas-frente-al-inflable.avif "La mesa a la sombra y lejos del inflable: las filas no se cruzan")
 
 ## ¿Cómo distribuir una mesa de frutas y botanas?
 

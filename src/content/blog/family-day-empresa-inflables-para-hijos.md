@@ -174,7 +174,7 @@ Tienes que cerrar el acceso del vehículo, el horario de montaje, la corriente, 
 
 Si el área es de concreto, lo que cambia (lastre, lona, pendiente) lo tienes en la guía para [instalar el circuito en explanada o estacionamiento](/blog/instalar-inflable-en-explanada-cancha-estacionamiento/). ¿Y dónde va el área? Cerca de las mesas de las familias, lejos de las bocinas y de la zona de comida, con sombra para la fila y agua a la mano.
 
-![Jardín de eventos con mesas para familias bajo carpas, un área infantil delimitada con vallas bajas y una mesa con agua junto a la fila](/img/blog/family-day-empresa-inflables-para-hijos/escena-1.avif "El área infantil, a la vista de las mesas y lejos de las bocinas y la cocina")
+![Jardín de eventos con mesas para familias bajo carpas, un área infantil delimitada con vallas bajas y una mesa con agua junto a la fila](/img/blog/family-day-empresa-inflables-para-hijos/carpas-familiares-con-area-infantil-cercada.avif "El área infantil, a la vista de las mesas y lejos de las bocinas y la cocina")
 ![Inflable Extremo instalado en el patio de una escuela para la kermés](/img/inflables/extremo/extremo-kermes-escolar.avif "Extremo en una kermés escolar")
 
 Para la logística del evento completo, la guía sobre inflables para eventos de empresa que enlazamos arriba complementa este plan.

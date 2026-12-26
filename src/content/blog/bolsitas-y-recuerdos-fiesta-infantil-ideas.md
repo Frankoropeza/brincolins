@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/portada.avif"
+heroImage: "/img/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/recuerdos-infantiles-con-bolsitas-crayones-y-libretas.avif"
 heroImageAlt: "Recuerdos para fiesta infantil en bolsitas de papel kraft y tela acomodadas en una canasta sobre una mesa de madera, con crayones, libretas y semillas"
 intro:
   - "Los recuerdos, bolsitas o bolos son el cierre de la fiesta: lo último que reciben los niños antes de irse. Bien pensados, alargan la fiesta en casa unos días; mal pensados, terminan en la basura antes de llegar al coche."
@@ -119,8 +119,8 @@ No hace falta gastar mucho. Lo que hace un buen recuerdo es que sirva o que divi
 
 La guía de [fiesta infantil con poco presupuesto en CDMX](/blog/fiesta-infantil-con-poco-presupuesto-cdmx/) explica en qué partidas recortar y en cuáles no.
 
-![Mesa de comedor con bolsitas de papel kraft abiertas, crayones, libretas pequeñas y etiquetas escritas a mano, mientras un adulto las arma con luz de tarde](/img/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/escena-1.avif "Armar los recuerdos 2 o 3 días antes, con una lista por edades, evita compras de última hora")
-![Canasta de mimbre con trompos de madera, baleros, sobres de semillas y bolsitas de tela sobre una mesa en un jardín, con luz suave de tarde](/img/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/escena-2.avif "Juguetes tradicionales de madera y semillas para sembrar son recuerdos útiles que no se quedan en la basura")
+![Mesa de comedor con bolsitas de papel kraft abiertas, crayones, libretas pequeñas y etiquetas escritas a mano, mientras un adulto las arma con luz de tarde](/img/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/armado-de-bolsitas-kraft-con-crayones.avif "Armar los recuerdos 2 o 3 días antes, con una lista por edades, evita compras de última hora")
+![Canasta de mimbre con trompos de madera, baleros, sobres de semillas y bolsitas de tela sobre una mesa en un jardín, con luz suave de tarde](/img/blog/bolsitas-y-recuerdos-fiesta-infantil-ideas/canasta-con-trompos-y-baleros-de-madera.avif "Juguetes tradicionales de madera y semillas para sembrar son recuerdos útiles que no se quedan en la basura")
 
 ## ¿Cuántos recuerdos preparar?
 

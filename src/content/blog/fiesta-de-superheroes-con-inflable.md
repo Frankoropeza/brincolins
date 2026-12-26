@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-de-superheroes-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-de-superheroes-con-inflable/fiesta-de-superheroes-con-capas-colgadas-e-inflable.avif"
 heroImageAlt: "Fiesta de superhéroes en un jardín de CDMX: capas de tela de colores colgadas en un tendedero, antifaces sobre una mesa y un inflable rojo al fondo, luz de tarde"
 intro:
   - "Una fiesta de superhéroes funciona porque cada niño llega queriendo ser alguien. No necesitas un personaje famoso: con una capa, un antifaz y una misión, cualquier invitado de 3 a 12 años se vuelve héroe por una tarde."
@@ -70,8 +70,8 @@ Menos de lo que crees. La decoración de superhéroes vive de tres cosas: colore
 
 El inflable es la pieza más grande de la decoración, así que acomoda lo demás a su alrededor sin invadir su área. Pon el horizonte de ciudad en la barda detrás de la mesa de pastel, el tendedero de capas en la entrada y deja libre la franja alrededor del inflable para la fila y la circulación.
 
-![Barda de un patio en CDMX decorada con siluetas de edificios recortadas en cartón negro, globos rojos, azules y amarillos y estrellas de cartulina, sin personas, luz de mediodía](/img/blog/fiesta-de-superheroes-con-inflable/escena-1.avif "Un horizonte de ciudad en cartón y tres colores de globo bastan para ambientar la fiesta de superhéroes")
-![Mesa de madera en una terraza con capas de fieltro dobladas, antifaces de colores, credenciales de cartulina y medallas de cartón dorado listas para entregar, sin personas](/img/blog/fiesta-de-superheroes-con-inflable/escena-2.avif "Capa, antifaz y credencial se entregan al llegar; la medalla y el certificado, al final")
+![Barda de un patio en CDMX decorada con siluetas de edificios recortadas en cartón negro, globos rojos, azules y amarillos y estrellas de cartulina, sin personas, luz de mediodía](/img/blog/fiesta-de-superheroes-con-inflable/fondo-de-superheroes-con-edificios-globos-y-estrellas.avif "Un horizonte de ciudad en cartón y tres colores de globo bastan para ambientar la fiesta de superhéroes")
+![Mesa de madera en una terraza con capas de fieltro dobladas, antifaces de colores, credenciales de cartulina y medallas de cartón dorado listas para entregar, sin personas](/img/blog/fiesta-de-superheroes-con-inflable/capas-antifaces-y-medallas-para-superheroes.avif "Capa, antifaz y credencial se entregan al llegar; la medalla y el certificado, al final")
 
 ## ¿Qué inflable elegir para una fiesta de superhéroes según la edad?
 

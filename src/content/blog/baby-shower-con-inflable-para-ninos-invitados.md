@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Castillo Blanco"
 author: "Equipo BRINCOLINS"
 readTime: "15 min"
-heroImage: "/img/blog/baby-shower-con-inflable-para-ninos-invitados/portada.avif"
+heroImage: "/img/blog/baby-shower-con-inflable-para-ninos-invitados/mesa-de-postres-con-globos-pastel.avif"
 heroImageAlt: "Mesa de baby shower decorada en tonos pastel en un jardín, con área de juego infantil al fondo"
 galleryImages:
   - "/img/inflables/castillo-blanco/alquiler-castillo-blanco-bodas-decoracion.avif"
@@ -109,7 +109,7 @@ Lejos no quiere decir escondido. Si una mamá no ve a su hijo desde su silla, se
 
 La misma lógica de ubicación, ruido y supervisión que se usa en la zona infantil de una boda te sirve para tu baby shower, solo que a menor escala.
 
-![Jardín preparado para un baby shower con mesas decoradas en tonos pastel al frente y un área de juego infantil separada al fondo](/img/blog/baby-shower-con-inflable-para-ninos-invitados/escena-1.avif "El área infantil queda a un costado: lejos de la mesa de regalos, pero a la vista de las mesas")
+![Jardín preparado para un baby shower con mesas decoradas en tonos pastel al frente y un área de juego infantil separada al fondo](/img/blog/baby-shower-con-inflable-para-ninos-invitados/mesas-florales-para-baby-shower-con-inflable.avif "El área infantil queda a un costado: lejos de la mesa de regalos, pero a la vista de las mesas")
 ![Inflable Castillo Blanco instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-blanco/castillo-blanco-patio-cochera.avif "Castillo Blanco en un patio de cemento, sobre lona")
 
 ## ¿Qué opciones hay si el baby shower es en departamento o espacio cerrado?

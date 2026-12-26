@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
-heroImage: "/img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/portada.avif"
+heroImage: "/img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/jardin-para-fiesta-con-banderines-y-mesas-picnic.avif"
 heroImageAlt: "Jardín de una casa en la Ciudad de México preparado para una fiesta infantil, con mesas de madera tipo picnic a la sombra"
 intro:
   - "Si vas a organizar una fiesta infantil en la **Ciudad de México** y tienes acceso a un jardín, una terraza amplia o un parque privado, tienes buena parte del trabajo hecho. Una **fiesta en exterior** da espacio para que los niños corran, luz natural para las fotos, menos restricciones de ruido y un ambiente de convivencia que un salón cerrado difícilmente iguala."
@@ -139,8 +139,8 @@ Entre el inflable y las mesas conviene dejar un espacio con actividades tranquil
 
 Al menos 20% del espacio debe quedar libre: el camino de la entrada a cada zona, el área de trabajo del equipo de instalación y las salidas. Es la zona que más se sacrifica cuando se quieren meter más mesas o más decoración. No la sacrifiques.
 
-![Jardín con mesas de madera tipo picnic a la sombra y un área de pasto libre al fondo para el juego](/img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/escena-1.avif "Mesas a la sombra con vista al área de juego y un pasillo libre entre zonas.")
-![Toldo plegable sobre una mesa de pastel en un jardín con cielo nublado de temporada de lluvias](/img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/escena-2.avif "En temporada de lluvias, un toldo sobre la mesa del pastel y la zona de adultos es el mejor seguro.")
+![Jardín con mesas de madera tipo picnic a la sombra y un área de pasto libre al fondo para el juego](/img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/mesas-de-picnic-a-la-sombra-en-jardin.avif "Mesas a la sombra con vista al área de juego y un pasillo libre entre zonas.")
+![Toldo plegable sobre una mesa de pastel en un jardín con cielo nublado de temporada de lluvias](/img/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/toldo-plegable-blanco-sobre-mesa-en-jardin.avif "En temporada de lluvias, un toldo sobre la mesa del pastel y la zona de adultos es el mejor seguro.")
 
 ## ¿Cómo protegerse del sol y la lluvia en CDMX?
 

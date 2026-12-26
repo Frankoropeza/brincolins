@@ -88,7 +88,7 @@ Rentar suele ser la ruta razonable si reconoces alguno de estos escenarios:
 
 Si estás organizando todo desde cero, la [preparación previa para tu primera renta de brincolín](/blog/como-rentar-inflable-brincolins-proceso-paso-a-paso/) te permite llegar a la cotización con las medidas y fotos que sí hacen falta.
 
-![Sala de departamento despejada con muebles recorridos a la pared y una cinta métrica junto a la ventana, lista para medir el espacio](/img/blog/castillo-inflable-pequeno-rentar-o-comprar/escena-1.avif "Antes de rentar o comprar, despeja y mide el lugar exacto donde iría el inflable")
+![Sala de departamento despejada con muebles recorridos a la pared y una cinta métrica junto a la ventana, lista para medir el espacio](/img/blog/castillo-inflable-pequeno-rentar-o-comprar/sala-despejada-con-flexometro-en-el-piso.avif "Antes de rentar o comprar, despeja y mide el lugar exacto donde iría el inflable")
 ![Inflable Castillo Baby instalado en el área verde común de una privada](/img/inflables/mini-castillo/mini-castillo-privada-condominio.avif "Castillo Baby en el área común de una privada")
 
 ## ¿Qué deberías resolver antes de comprar un inflable doméstico?

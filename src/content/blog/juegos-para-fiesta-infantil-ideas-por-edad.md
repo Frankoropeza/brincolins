@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/juegos-para-fiesta-infantil-ideas-por-edad/portada.avif"
+heroImage: "/img/blog/juegos-para-fiesta-infantil-ideas-por-edad/carrera-infantil-con-aros-y-conos-en-jardin.avif"
 heroImageAlt: "Niños de espaldas corriendo en un jardín con aros y conos de colores durante una fiesta infantil"
 intro:
   - "Un inflable mantiene ocupados a los niños buena parte de la tarde, pero no puede con todos a la vez ni durante seis horas seguidas. Los juegos de piso son los que ordenan los turnos, integran a los que llegan tarde y le dan ritmo a la fiesta."
@@ -104,8 +104,8 @@ Aquí ya hay competencia de verdad y ganas de demostrar habilidad. Los juegos en
 
 **Cómo combinarlo con el inflable:** con niños de esta edad un recorrido suma mucho, porque convierte el inflable en otra estación de competencia. El [inflable Gusanitos](/inflables/gusanitos/), con túnel de entrada, zona de brinco y resbaladilla doble, funciona bien para recorridos por turnos. Los relevos y la búsqueda del tesoro pueden terminar con una vuelta al inflable como premio.
 
-![Mesa con materiales para juegos de fiesta infantil: costales, conos, aros, pañuelos y una cubeta con pelotas](/img/blog/juegos-para-fiesta-infantil-ideas-por-edad/escena-1.avif "Tener los materiales separados por juego agiliza los cambios de estación")
-![Jardín de casa con niños de espaldas formando fila a distancia de un inflable al fondo mientras otro grupo juega con aros en el pasto](/img/blog/juegos-para-fiesta-infantil-ideas-por-edad/escena-2.avif "Dos estaciones a la vez: un grupo espera turno en el inflable y otro juega en el pasto")
+![Mesa con materiales para juegos de fiesta infantil: costales, conos, aros, pañuelos y una cubeta con pelotas](/img/blog/juegos-para-fiesta-infantil-ideas-por-edad/costales-conos-y-aros-para-juegos-infantiles.avif "Tener los materiales separados por juego agiliza los cambios de estación")
+![Jardín de casa con niños de espaldas formando fila a distancia de un inflable al fondo mientras otro grupo juega con aros en el pasto](/img/blog/juegos-para-fiesta-infantil-ideas-por-edad/juego-de-aros-frente-al-castillo-inflable.avif "Dos estaciones a la vez: un grupo espera turno en el inflable y otro juega en el pasto")
 
 ## ¿Qué juegos funcionan con niños de 10 a 12 años?
 

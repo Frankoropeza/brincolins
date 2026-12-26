@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chamoy"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/dulces-mexicanos-picantes/portada.avif"
+heroImage: "/img/blog/dulces-mexicanos-picantes/mesa-de-dulces-enchilados-con-papel-picado.avif"
 heroImageAlt: "Mesa de dulces mexicanos picantes en un jardín de Xochimilco con cazuelas de barro llenas de tamarindo enchilado, mango deshidratado con chile, cacahuates enchilados y gomitas con chile, sobre mantel de rayas bajo papel picado, luz cálida de tarde, encuadre frontal"
 intro:
   - "Los dulces enchilados son los que más platican los adultos frente a la mesa: el tamarindo de la tiendita de la escuela, el mango con chile, los cacahuates del recreo. En una fiesta infantil, además, son los que más dudas generan: cuáles pican de verdad, cuáles puede comer un niño de 5 años y cómo evitar que alguien se enchile y termine llorando."
@@ -130,8 +130,8 @@ Los dulces picantes se ven bien en una mesa mexicana: cazuelas de barro, canasta
 - **Vasitos individuales** para tamarindo en pulpa.
 - **Colores ordenados:** rojos de chile, cafés de tamarindo, amarillos de mango. La mesa se ve cuidada y se entiende sola.
 
-![Dulces enchilados en cazuelas de barro sobre mantel de rayas: bolitas de tamarindo con azúcar y chile, tiras rojas de tamarindo, mango deshidratado con chile y cacahuates enchilados, con etiquetas de chiles dibujados sin texto, en una terraza de la Ciudad de México, encuadre cenital](/img/blog/dulces-mexicanos-picantes/escena-1.avif "De menos a más picante, con etiquetas de chiles: la mesa se explica sola")
-![Jardín amplio en el Estado de México con una mesa de dulces mexicanos bajo papel picado y una fuente de chamoy a la sombra de un árbol, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios, niños de espaldas fuera de foco, luz de tarde](/img/blog/dulces-mexicanos-picantes/escena-2.avif "Dulces enchilados y fuente de chamoy en la misma zona, a la sombra y lejos del inflable Jungla")
+![Dulces enchilados en cazuelas de barro sobre mantel de rayas: bolitas de tamarindo con azúcar y chile, tiras rojas de tamarindo, mango deshidratado con chile y cacahuates enchilados, con etiquetas de chiles dibujados sin texto, en una terraza de la Ciudad de México, encuadre cenital](/img/blog/dulces-mexicanos-picantes/cazuelas-con-tamarindo-mango-y-cacahuates-enchilados.avif "De menos a más picante, con etiquetas de chiles: la mesa se explica sola")
+![Jardín amplio en el Estado de México con una mesa de dulces mexicanos bajo papel picado y una fuente de chamoy a la sombra de un árbol, y a varios metros al fondo el inflable Jungla verde con palmeras y dinosaurios, niños de espaldas fuera de foco, luz de tarde](/img/blog/dulces-mexicanos-picantes/fuente-de-chamoy-con-inflable-selvatico-al-fondo.avif "Dulces enchilados y fuente de chamoy en la misma zona, a la sombra y lejos del inflable Jungla")
 
 ## ¿Cómo acomodar los dulces picantes junto a la fuente de chamoy?
 

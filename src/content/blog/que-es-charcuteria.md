@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-quesos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/que-es-charcuteria/portada.avif"
+heroImage: "/img/blog/que-es-charcuteria/tabla-de-charcuteria-con-queso-uvas-y-pan.avif"
 heroImageAlt: "Tabla de charcutería sobre una mesa larga de madera en la terraza de un salón en Naucalpan: lonchas de jamón serrano en abanico, rodajas de salami y chorizo de Pamplona, cubos de queso manchego, baguette, pepinillos, uvas y nueces, luz natural de tarde, encuadre a tres cuartos"
 intro:
   - "La palabra charcutería aparece cada vez más en invitaciones, menús de salones y redes sociales, casi siempre junto a una foto de tabla de madera llena de embutidos y quesos. Pero no es lo mismo una tabla de charcutería que una tabla de quesos, y al cotizar para un evento conviene saber qué estás pidiendo."
@@ -88,8 +88,8 @@ Se cocinan durante su elaboración. Son más suaves, más húmedos y más delica
 | Cocido | Jamón de pierna, mortadela, pavo | Suave | Poco tiempo, por tandas | Niños y adultos |
 | Untable | Paté, terrina | Intenso, graso | Muy poco, en frío | Adultos |
 
-![Detalle de una tabla de charcutería sobre madera oscura en una cocina de la Ciudad de México: jamón serrano en lonchas finas, chorizo de Pamplona, salami, lomo embuchado y jamón de pierna enrollado, pepinillos y aceitunas en tazones, luz lateral de ventana, encuadre cenital](/img/blog/que-es-charcuteria/escena-1.avif "Curados y cocidos en la misma tabla: serrano, chorizo, salami, lomo y jamón de pierna")
-![Jardín amplio en el Estado de México con una mesa de charcutería bajo carpa blanca, tablas de madera con embutidos y quesos y, al fondo a varios metros, el inflable Extremo con pista de obstáculos, tobogán doble y doble carril, niños de espaldas desenfocados, luz de tarde](/img/blog/que-es-charcuteria/escena-2.avif "La mesa de charcutería con sombra y el Extremo lejos: dos zonas que no se cruzan")
+![Detalle de una tabla de charcutería sobre madera oscura en una cocina de la Ciudad de México: jamón serrano en lonchas finas, chorizo de Pamplona, salami, lomo embuchado y jamón de pierna enrollado, pepinillos y aceitunas en tazones, luz lateral de ventana, encuadre cenital](/img/blog/que-es-charcuteria/tabla-de-charcuteria-con-aceitunas-y-pepinillos.avif "Curados y cocidos en la misma tabla: serrano, chorizo, salami, lomo y jamón de pierna")
+![Jardín amplio en el Estado de México con una mesa de charcutería bajo carpa blanca, tablas de madera con embutidos y quesos y, al fondo a varios metros, el inflable Extremo con pista de obstáculos, tobogán doble y doble carril, niños de espaldas desenfocados, luz de tarde](/img/blog/que-es-charcuteria/mesa-de-charcuteria-con-pista-inflable-al-fondo.avif "La mesa de charcutería con sombra y el Extremo lejos: dos zonas que no se cruzan")
 
 ### ¿Qué embutidos mexicanos entran en la tabla?
 

@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Castillo de Princesas"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
-heroImage: "/img/blog/fiesta-de-3-anos-ideas-inflable-cdmx/portada.avif"
+heroImage: "/img/blog/fiesta-de-3-anos-ideas-inflable-cdmx/mesa-infantil-en-jardin-con-castillo-rosa.avif"
 heroImageAlt: "Jardín preparado para una fiesta de 3 años con mesa infantil, burbujas y globos, y un castillo inflable rosa al fondo"
 galleryImages:
   - "/img/inflables/castillo-princesas/mini-princess-renta-cdmx.avif"
@@ -154,7 +154,7 @@ Una máquina de burbujas o un par de botes con varitas resuelven veinte minutos.
 
 Crayones gruesos, hojas grandes, calcomanías y masa para modelar. Si la temática es de princesas o unicornios, imprime dibujos del mismo tema. Esa mesa también recibe a los que van llegando, mientras tú saludas en la puerta.
 
-![Mesa infantil baja con crayones gruesos, hojas para colorear, calcomanías y masa para modelar en un jardín](/img/blog/fiesta-de-3-anos-ideas-inflable-cdmx/escena-1.avif "Una mesa de colorear recibe a los que van llegando y no necesita animador")
+![Mesa infantil baja con crayones gruesos, hojas para colorear, calcomanías y masa para modelar en un jardín](/img/blog/fiesta-de-3-anos-ideas-inflable-cdmx/mesa-para-colorear-con-crayones-y-plastilina.avif "Una mesa de colorear recibe a los que van llegando y no necesita animador")
 ![Inflable Castillo de Princesas instalado en un jardín de eventos junto a las mesas de la fiesta](/img/inflables/castillo-princesas/castillo-princesas-jardin-eventos.avif "Castillo de Princesas en un jardín de eventos")
 
 #### Estatuas musicales

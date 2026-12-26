@@ -123,7 +123,7 @@ Los elementos de madera y mimbre funcionan en la zona de papás, no junto al inf
 
 Un tapete boho con cojines frente al castillo, a unos pasos, crea un lugar para que los adultos supervisen sentados. También sirve para dejar zapatos en orden. Te resuelve dos cosas con un solo objeto.
 
-![Zona de papás estilo boho en un jardín con tapete, cojines, banca de madera y jarrones con pampas](/img/blog/fiesta-infantil-all-white-boho-decoracion/escena-1.avif "Tapete y cojines a unos pasos del inflable: los adultos supervisan sentados.")
+![Zona de papás estilo boho en un jardín con tapete, cojines, banca de madera y jarrones con pampas](/img/blog/fiesta-infantil-all-white-boho-decoracion/picnic-boho-en-jardin-con-cojines-y-pampas.avif "Tapete y cojines a unos pasos del inflable: los adultos supervisan sentados.")
 ![Inflable Castillo Blanco instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-blanco/castillo-blanco-patio-cochera.avif "Castillo Blanco en un patio de cemento, sobre lona")
 
 > **¿Ya tienes tu paleta?** Mándanos una imagen de referencia y la medida de tu jardín; te confirmamos si el Castillo Blanco cabe y está libre para tu fecha. [Cotizar el Castillo Blanco para fiesta en blanco](https://wa.me/525531281706?text=Hola%20BRINCOLINS%20quiero%20cotizar%20el%20Castillo%20Blanco%20para%20una%20fiesta%20infantil%20en%20blanco)

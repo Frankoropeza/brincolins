@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-dulces-mexicanos"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/lista-de-dulces-mexicanos/portada.avif"
+heroImage: "/img/blog/lista-de-dulces-mexicanos/dulces-mexicanos-en-canastas-y-charolas-de-barro.avif"
 heroImageAlt: "Mesa larga con muchos dulces mexicanos tradicionales en un patio de la Ciudad de México: cocadas, jamoncillos, ates, alegrías, palanquetas, obleas de colores, tamarindos y charamuscas en charolas de barro y canastas de palma, papel picado multicolor arriba, luz de sombra, encuadre amplio en diagonal"
 intro:
   - "Buscas nombres de dulces mexicanos para armar una mesa, para una tarea o para recordar aquel dulce de tu infancia, y las listas que encuentras mezclan marcas, golosinas importadas y postres sin ningún orden."
@@ -202,8 +202,8 @@ No todo lo que está en la lista sirve para una mesa que se monta antes de que l
 
 La mesa de MEDEDUL ya resuelve la selección. En el nivel Esencial ($4,300 más IVA, 30 a 50 personas) van cocadas, jamoncillos, glorias, mazapán, obleas y tamarindos, con centro de mesa tradicional y papel picado. En el nivel Favorito ($7,200 más IVA, 50 a 100 personas) se suman dulces regionales, palanquetas, alegrías y borrachitos, con temática mexicana personalizada. En el nivel Luxury ($11,500 más IVA, más de 100 personas) entra un surtido de alto volumen con dulces típicos de cada región y golosinas artesanales.
 
-![Detalle de dulces mexicanos tradicionales sobre un mantel de manta en una terraza de la Ciudad de México: cocadas doradas en capacillos, jamoncillos de dos colores, glorias en celofán rojo, obleas de colores enrolladas en un jarrito de barro y alegrías en bolsitas transparentes, luz de sombra, toma cenital cercana, sin personas](/img/blog/lista-de-dulces-mexicanos/escena-1.avif "Dulces secos y envueltos al frente: aguantan toda la tarde sin perder forma")
-![Jardín de una casa en Naucalpan con una mesa de dulces mexicanos bajo una sombrilla grande, canastas de palma y papel picado, y a varios metros al fondo el inflable Jungla verde con dinosaurios y palmeras sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/lista-de-dulces-mexicanos/escena-2.avif "La mesa a la sombra y el inflable Jungla al fondo, cada uno en su zona")
+![Detalle de dulces mexicanos tradicionales sobre un mantel de manta en una terraza de la Ciudad de México: cocadas doradas en capacillos, jamoncillos de dos colores, glorias en celofán rojo, obleas de colores enrolladas en un jarrito de barro y alegrías en bolsitas transparentes, luz de sombra, toma cenital cercana, sin personas](/img/blog/lista-de-dulces-mexicanos/dulces-mexicanos-con-cocadas-jamoncillos-y-obleas.avif "Dulces secos y envueltos al frente: aguantan toda la tarde sin perder forma")
+![Jardín de una casa en Naucalpan con una mesa de dulces mexicanos bajo una sombrilla grande, canastas de palma y papel picado, y a varios metros al fondo el inflable Jungla verde con dinosaurios y palmeras sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/lista-de-dulces-mexicanos/mesa-de-dulces-mexicanos-con-inflable-tropical.avif "La mesa a la sombra y el inflable Jungla al fondo, cada uno en su zona")
 
 ### ¿Cuántos dulces distintos poner?
 

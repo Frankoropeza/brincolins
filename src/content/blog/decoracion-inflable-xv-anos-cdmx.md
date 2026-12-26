@@ -11,10 +11,10 @@ readTime: "13 min"
 heroImage: "/img/blog/decoracion-inflable-xv-anos-cdmx/main.avif"
 heroImageAlt: "Inflable integrado a la decoración elegante de una fiesta de XV años"
 galleryImages:
-  - "/img/blog/decoracion-inflable-xv-anos-cdmx/img1.avif"
-  - "/img/blog/decoracion-inflable-xv-anos-cdmx/img2.avif"
-  - "/img/blog/decoracion-inflable-xv-anos-cdmx/img3.avif"
-  - "/img/blog/decoracion-inflable-xv-anos-cdmx/img4.avif"
+  - "/img/blog/decoracion-inflable-xv-anos-cdmx/juegos-inflables-con-resbaladilla-amarilla-en-jardin.avif"
+  - "/img/blog/decoracion-inflable-xv-anos-cdmx/vinil-inflable-rosa-con-costuras-y-pliegues.avif"
+  - "/img/blog/decoracion-inflable-xv-anos-cdmx/decoracion-con-letra-x-inflable-y-globos.avif"
+  - "/img/blog/decoracion-inflable-xv-anos-cdmx/brincolin-con-faroles-de-papel-y-mesas-rosas.avif"
 intro:
   - "Organizar unos **XV años en la Ciudad de México** es todo un proyecto: el salón, el vestido, el vals, la cena y la decoración. Cuando decides agregar un **inflable para los invitados más jóvenes**, surge la pregunta: ¿cómo hago para que no desentone con una decoración elegante?"
   - "En **BRINCOLINS** hemos participado en cientos de **fiestas de XV años en la CDMX y el Estado de México**. Las familias que mejor integran el inflable siguen tres principios: coordinación de colores, buena ubicación y algunos elementos decorativos alrededor. No hace falta un presupuesto enorme, solo planeación."
@@ -125,7 +125,7 @@ Un letrero que diga "Zona de diversión", "Kids & Teens Lounge" o una frase pers
 
 > **Extra:** El inflable decorado funciona como fondo de fotos. Coloca un letrero de "Photo Zone" y accesorios (coronas, lentes gigantes, letreros con frases) para que los invitados se tomen fotos.
 
-![Área de un jardín de eventos preparada para XV años con arco de globos rosa y dorado, tul blanco y series de luces cálidas al anochecer](/img/blog/decoracion-inflable-xv-anos-cdmx/escena-1.avif "Globos, tul y luz cálida en los colores de la fiesta integran el área del inflable")
+![Área de un jardín de eventos preparada para XV años con arco de globos rosa y dorado, tul blanco y series de luces cálidas al anochecer](/img/blog/decoracion-inflable-xv-anos-cdmx/arco-rosa-y-dorado-para-xv-anos.avif "Globos, tul y luz cálida en los colores de la fiesta integran el área del inflable")
 ![Inflable Castillo Blanco instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-blanco/castillo-blanco-patio-cochera.avif "Castillo Blanco en un patio de cemento, sobre lona")
 
 ## ¿En qué momento de la fiesta se usa el inflable?

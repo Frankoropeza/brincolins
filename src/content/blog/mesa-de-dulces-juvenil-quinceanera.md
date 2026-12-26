@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "xv-anos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-juvenil-quinceanera/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-juvenil-quinceanera/mesa-para-xv-anos-con-arco-floral.avif"
 heroImageAlt: "Mesa de dulces juvenil para quinceañera en una terraza de la Ciudad de México al anochecer: frascos con gomitas ácidas rosa y lila, paletas de chocolate con mariposas de azúcar, backdrop de flores pastel con luz LED cálida sin letras legibles, encuadre frontal ligeramente bajo"
 intro:
   - "Muchas quinceañeras no quieren la mesa de dulces que tuvo su mamá. Quieren algo que se vea bien en el celular, que tenga que ver con su estilo y que lleve dulces que ellas y sus amigas sí se comen. Al mismo tiempo, la fiesta sigue siendo familiar: hay abuelos, tías y primos chicos que también van a pasar por la mesa."
@@ -88,8 +88,8 @@ Delicado y fácil de lograr. Las mariposas de papel van en el fondo y en algunas
 
 Negro y dorado o blanco y plata, con cristalería alta. Es el más formal de los cinco y el que se ve mejor con macarons y trufas, que llegan en el nivel Premium.
 
-![Detalle de una mesa de dulces juvenil para XV años en un salón de la Ciudad de México: paletas de chocolate con mariposas de azúcar lilas, frascos con gomitas ácidas rosa y malvaviscos blancos, macarons pastel en un soporte plateado, luz LED cálida desde atrás, encuadre cerrado de tres cuartos](/img/blog/mesa-de-dulces-juvenil-quinceanera/escena-1.avif "Gomitas ácidas, malvaviscos y paletas de chocolate: dulces que sí se comen las adolescentes")
-![Jardín de una casa en el Estado de México al atardecer con una mesa de dulces lila y plata bajo carpa en primer plano y, a varios metros al fondo, el inflable Extremo, un circuito inflable largo de obstáculos con doble carril y tobogán doble sobre el pasto, jóvenes de espaldas fuera de foco](/img/blog/mesa-de-dulces-juvenil-quinceanera/escena-2.avif "La mesa bajo carpa y el circuito Extremo al fondo, en zonas separadas")
+![Detalle de una mesa de dulces juvenil para XV años en un salón de la Ciudad de México: paletas de chocolate con mariposas de azúcar lilas, frascos con gomitas ácidas rosa y malvaviscos blancos, macarons pastel en un soporte plateado, luz LED cálida desde atrás, encuadre cerrado de tres cuartos](/img/blog/mesa-de-dulces-juvenil-quinceanera/macarons-lila-y-gomitas-rosas-para-xv-anos.avif "Gomitas ácidas, malvaviscos y paletas de chocolate: dulces que sí se comen las adolescentes")
+![Jardín de una casa en el Estado de México al atardecer con una mesa de dulces lila y plata bajo carpa en primer plano y, a varios metros al fondo, el inflable Extremo, un circuito inflable largo de obstáculos con doble carril y tobogán doble sobre el pasto, jóvenes de espaldas fuera de foco](/img/blog/mesa-de-dulces-juvenil-quinceanera/mesa-lila-de-postres-con-pista-inflable.avif "La mesa bajo carpa y el circuito Extremo al fondo, en zonas separadas")
 
 ## ¿Qué dulces les gustan a las adolescentes para su mesa de XV?
 

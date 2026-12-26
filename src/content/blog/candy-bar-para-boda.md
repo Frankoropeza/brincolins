@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "pared-de-dulces"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/candy-bar-para-boda/portada.avif"
+heroImage: "/img/blog/candy-bar-para-boda/pared-de-dulces-para-boda-con-flores-blancas.avif"
 heroImageAlt: "Candy bar de boda en un jardín de Huixquilucan al atardecer: pared de dulces floral en blanco y verde con dispensadores de acrílico llenos de chocolates y gomitas en tonos marfil y dorado, bolsitas de papel blanco en una charola, luz cálida, encuadre frontal sin personas"
 intro:
   - "En una boda, el candy bar cumple más funciones de las que parece. Es el postre de quienes no esperan al pastel, el recuerdo que se llevan los invitados y, si está bien puesto, uno de los fondos de fotos más usados de la noche. Por eso conviene decidirlo con el resto de la decoración y no al final, cuando ya no hay espacio ni presupuesto."
@@ -102,8 +102,8 @@ Con servicio contratado, el cálculo lo hace el equipo según tus invitados. Los
 
 Una recepción de boda dura muchas horas y el candy bar se queda abierto casi todo ese tiempo. Por eso conviene elegir dulces que no cambien de aspecto: confitados de chocolate en lugar de chocolate sin cubierta, gomitas firmes, malvaviscos, caramelos envueltos y dulces mexicanos secos como obleas o mazapán. Lo que se derrite o se humedece, como chocolate en barra o palomitas en un jardín con sereno, se saca por tandas. En la pared de dulces, los dispensadores cerrados ayudan a que el dulce no se ensucie ni se seque, y el operador repone lo que se acaba.
 
-![Detalle de una pared de dulces de boda en un salón con luz cálida de la Ciudad de México: dispensadores de acrílico llenos de chocolates confitados color marfil, gomitas doradas y malvaviscos blancos montados sobre panel de madera blanca con flores, bolsitas de papel con sello de cera sin letras, encuadre cerrado](/img/blog/candy-bar-para-boda/escena-1.avif "En la pared de dulces cada invitado arma su bolsita con la palanca del dispensador")
-![Jardín de boda en el Estado de México por la tarde: en primer plano, una pared de dulces floral en blanco y verde con dispensadores llenos, y al fondo, a buena distancia sobre el pasto, el inflable Castillo Blanco, blanco puro con torres, con niños de espaldas fuera de foco](/img/blog/candy-bar-para-boda/escena-2.avif "El Castillo Blanco en una zona aparte, lejos de la pared de dulces y de la pista")
+![Detalle de una pared de dulces de boda en un salón con luz cálida de la Ciudad de México: dispensadores de acrílico llenos de chocolates confitados color marfil, gomitas doradas y malvaviscos blancos montados sobre panel de madera blanca con flores, bolsitas de papel con sello de cera sin letras, encuadre cerrado](/img/blog/candy-bar-para-boda/dispensadores-de-dulces-para-boda-con-bolsitas.avif "En la pared de dulces cada invitado arma su bolsita con la palanca del dispensador")
+![Jardín de boda en el Estado de México por la tarde: en primer plano, una pared de dulces floral en blanco y verde con dispensadores llenos, y al fondo, a buena distancia sobre el pasto, el inflable Castillo Blanco, blanco puro con torres, con niños de espaldas fuera de foco](/img/blog/candy-bar-para-boda/mesa-de-dulces-floral-con-castillo-blanco.avif "El Castillo Blanco en una zona aparte, lejos de la pared de dulces y de la pista")
 
 ## ¿Cómo usar la pared de dulces como photo spot?
 

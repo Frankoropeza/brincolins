@@ -115,7 +115,7 @@ Es la zona activa. Banderines azul marino y dorado, cajas de madera como barrile
 
 Aquí está el truco que hace que todo parezca un solo mar. Un camino de arena con tela blanca o papel kraft, de la laguna al barco. Monedas doradas de chocolate repartidas en ambas zonas. Letreros de madera con nombres compartidos: «Bahía de las sirenas», «Muelle del capitán», «Isla del tesoro».
 
-![Zona de juego de sirenas en un jardín con telas turquesa en el piso, conchas de plástico y estrellas de mar de cartón](/img/blog/fiesta-de-sirenas-y-piratas-con-inflable/escena-1.avif "La laguna de las sirenas: la zona tranquila, a la sombra y con mesa baja para manualidades.")
+![Zona de juego de sirenas en un jardín con telas turquesa en el piso, conchas de plástico y estrellas de mar de cartón](/img/blog/fiesta-de-sirenas-y-piratas-con-inflable/rincon-de-sirenas-con-conchas-y-telas-turquesa.avif "La laguna de las sirenas: la zona tranquila, a la sombra y con mesa baja para manualidades.")
 ![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
 
 ## ¿Cómo se organiza la búsqueda del tesoro con equipos mixtos?

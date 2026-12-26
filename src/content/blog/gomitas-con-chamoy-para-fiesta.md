@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chamoy"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/gomitas-con-chamoy-para-fiesta/portada.avif"
+heroImage: "/img/blog/gomitas-con-chamoy-para-fiesta/gomitas-con-chamoy-en-copas-de-cristal.avif"
 heroImageAlt: "Gomitas con chamoy para fiesta en tazones de vidrio: ositos, aros y gusanitos de colores cubiertos de chamoy rojo y chile en polvo, sobre mesa de dulces con mantel blanco y papel picado en un salón de fiestas de Tecámac, luz natural de ventana, encuadre cerrado"
 intro:
   - "Las gomitas con chamoy son de lo primero que se acaba en la mesa de dulces. También son de lo que más sale mal cuando se preparan en casa: quedan aguadas, se pegan en un bloque, pican demasiado para los niños o se derriten en el sol antes de que alguien las pruebe."
@@ -98,8 +98,8 @@ Para un kilo de gomitas, el proceso toma unos 45 minutos contando el reposo.
 - Prepararlas con varios días de anticipación.
 - Dejarlas al sol en la mesa.
 
-![Gomitas con chamoy en preparación sobre una barra de cocina: tazón de vidrio con ositos y aros bañados en chamoy en pasta, tazón pequeño con chile en polvo y azúcar, cuchara de madera y charola con gomitas ya cubiertas, luz de ventana, encuadre cenital](/img/blog/gomitas-con-chamoy-para-fiesta/escena-1.avif "Poco chamoy, reposo y luego el polvo: así las gomitas quedan sueltas")
-![Jardín en el Estado de México con una mesa de dulces bajo sombrilla y vasitos de gomitas enchiladas en fila, y a varios metros al fondo el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla y mallas laterales sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/gomitas-con-chamoy-para-fiesta/escena-2.avif "Gomitas en vasitos a la sombra y a varios metros del inflable Dragones Rojos")
+![Gomitas con chamoy en preparación sobre una barra de cocina: tazón de vidrio con ositos y aros bañados en chamoy en pasta, tazón pequeño con chile en polvo y azúcar, cuchara de madera y charola con gomitas ya cubiertas, luz de ventana, encuadre cenital](/img/blog/gomitas-con-chamoy-para-fiesta/aros-de-gomita-con-chamoy-y-chile.avif "Poco chamoy, reposo y luego el polvo: así las gomitas quedan sueltas")
+![Jardín en el Estado de México con una mesa de dulces bajo sombrilla y vasitos de gomitas enchiladas en fila, y a varios metros al fondo el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla y mallas laterales sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/gomitas-con-chamoy-para-fiesta/vasitos-de-gomitas-enchiladas-junto-al-brincolin.avif "Gomitas en vasitos a la sombra y a varios metros del inflable Dragones Rojos")
 
 ## ¿Qué gomitas con chamoy elegir para la fiesta?
 

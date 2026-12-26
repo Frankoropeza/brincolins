@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "primera-comunion"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-primera-comunion-nina/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-primera-comunion-nina/mesa-de-comunion-con-caliz-y-macarons-blancos.avif"
 heroImageAlt: "Mesa de dulces para primera comunión de niña en blanco y rosa palo en una terraza con jardín de Naucalpan: cáliz decorativo al centro, rosas blancas, bomboneras de cristal con peladillas, galletas tipo hostia y macarons blancos, luz suave de mediodía, encuadre frontal completo"
 intro:
   - "La primera comunión de una niña suele tener dos públicos: la familia, que espera una mesa solemne y bonita para las fotos, y la festejada, que tiene entre 8 y 10 años y quiere que sus amigas se diviertan. Muchas mesas terminan pareciendo de XV años o de boda, y los niños pasan la tarde aburridos entre los adultos."
@@ -100,8 +100,8 @@ Las flores son lo que hace que una mesa se vea de niña sin personajes. El riesg
 
 Si la mesa va en jardín y a mediodía, elige flores que aguanten fuera del agua unas horas o mantenlas en floreros con agua. Evita flores con mucho polen cerca de los dulces destapados.
 
-![Detalle de la mesa de dulces para primera comunión de niña: cake stand blanco con macarons rosa palo, galletas redondas tipo hostia con borde dorado, un ramillete pequeño de rosas blancas y bolos con medalla atados con listón rosa pálido, sobre mantel blanco, luz natural lateral, encuadre cerrado de tres cuartos](/img/blog/mesa-de-dulces-primera-comunion-nina/escena-1.avif "Macarons, galletas hostia y bolos con medalla en rosa palo y blanco")
-![Mesa de dulces de primera comunión en blanco y rosa palo a la sombra de un toldo en un jardín de casa en el Estado de México, y al fondo, sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta y niñas de espaldas fuera de foco](/img/blog/mesa-de-dulces-primera-comunion-nina/escena-2.avif "La mesa a la sombra y el Castillo Blanco aparte, para las amigas de la festejada")
+![Detalle de la mesa de dulces para primera comunión de niña: cake stand blanco con macarons rosa palo, galletas redondas tipo hostia con borde dorado, un ramillete pequeño de rosas blancas y bolos con medalla atados con listón rosa pálido, sobre mantel blanco, luz natural lateral, encuadre cerrado de tres cuartos](/img/blog/mesa-de-dulces-primera-comunion-nina/galletas-tipo-hostia-con-macarons-rosas-y-bolos.avif "Macarons, galletas hostia y bolos con medalla en rosa palo y blanco")
+![Mesa de dulces de primera comunión en blanco y rosa palo a la sombra de un toldo en un jardín de casa en el Estado de México, y al fondo, sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta y niñas de espaldas fuera de foco](/img/blog/mesa-de-dulces-primera-comunion-nina/mesa-rosa-de-comunion-con-brincolin-blanco.avif "La mesa a la sombra y el Castillo Blanco aparte, para las amigas de la festejada")
 
 ## ¿Cómo integrar los símbolos religiosos con un estilo femenino?
 

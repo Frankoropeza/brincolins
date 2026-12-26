@@ -7,7 +7,7 @@ publishDate: "2026-12-09"
 category: "Organización de fiestas"
 author: "Equipo BRINCOLINS"
 readTime: "7 min"
-heroImage: "/img/blog/palomitas-en-fiesta-infantil-donde-ponerlas/portada.avif"
+heroImage: "/img/blog/palomitas-en-fiesta-infantil-donde-ponerlas/carrito-palomero-junto-a-mesa-de-dulces.avif"
 heroImageAlt: "Máquina de palomitas junto a una mesa de dulces en una fiesta con niños alrededor"
 intro:
   - "La máquina de palomitas es de las contrataciones que más rinden en una fiesta infantil: entretiene, huele bien y se sirve sola durante horas. También es la que más restos deja en el piso si se coloca en el lugar equivocado."

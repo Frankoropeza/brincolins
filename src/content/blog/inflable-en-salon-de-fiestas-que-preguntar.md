@@ -155,7 +155,7 @@ Si la fecha del salón todavía no es definitiva, lee la [política de cancelaci
 
 Por el acceso de carga más corto y sin escalones, si existe. El inflable enrollado y el motor pesan y ocupan espacio. Hay que moverlos de la camioneta al área, y ese recorrido define cuánto tarda la instalación.
 
-![Pasillo de servicio de un salón de fiestas con puerta doble abierta hacia un jardín, visto desde el estacionamiento](/img/blog/inflable-en-salon-de-fiestas-que-preguntar/escena-1.avif "El recorrido del estacionamiento al área define cuánto tarda la instalación.")
+![Pasillo de servicio de un salón de fiestas con puerta doble abierta hacia un jardín, visto desde el estacionamiento](/img/blog/inflable-en-salon-de-fiestas-que-preguntar/acceso-al-jardin-con-puerta-doble.avif "El recorrido del estacionamiento al área define cuánto tarda la instalación.")
 ![Inflable Castillo de Princesas instalado en el patio de una escuela para la kermés](/img/inflables/castillo-princesas/castillo-princesas-kermes-escolar.avif "Castillo de Princesas en una kermés escolar")
 
 Pregunta estas cuatro cosas en la visita y, si tienes dudas, toma fotos del recorrido:

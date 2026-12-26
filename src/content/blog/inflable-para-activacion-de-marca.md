@@ -95,7 +95,7 @@ La marca puede sumar una acción breve antes o después del recorrido, siempre f
 | Salida | Recibe a quienes terminan y libera el final | Staff de activación | Que se acumulen niños o materiales promocionales |
 | Módulo de marca | Conversa con acompañantes y entrega información | Promotor o anfitrión | Que el registro bloquee la entrada o la salida |
 
-![Fila de niños de espaldas detrás de una cinta delimitadora junto a un módulo informativo en una explanada al aire libre](/img/blog/inflable-para-activacion-de-marca/escena-1.avif "Fila lateral, salida despejada y módulo aparte: así se ordena la estación.")
+![Fila de niños de espaldas detrás de una cinta delimitadora junto a un módulo informativo en una explanada al aire libre](/img/blog/inflable-para-activacion-de-marca/fila-infantil-frente-a-modulo-en-explanada.avif "Fila lateral, salida despejada y módulo aparte: así se ordena la estación.")
 ![Inflable Extremo instalado sobre lona en el patio de cemento de una casa](/img/inflables/extremo/extremo-patio-cochera.avif "Extremo en un patio de cemento, sobre lona")
 
 Si el volumen será propio de una escuela o feria infantil, la [organización de un juego inflable de obstáculos para escuelas](/blog/organizar-kermesse-escolar-inflables-cdmx-checklist/) ayuda a adaptar la fila por bloques sin copiar una operación que no corresponda a tu sede.

@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/palomita-inflable-fiesta-infantil-cdmx/portada.avif"
+heroImage: "/img/blog/palomita-inflable-fiesta-infantil-cdmx/carrito-de-palomitas-con-inflable-al-fondo.avif"
 heroImageAlt: "Máquina de palomitas sobre una mesa en el jardín de una fiesta infantil, con un inflable al fondo"
 intro:
   - "Organizar una fiesta infantil en la Ciudad de México implica pensar en espacio, decoración, pastel, comida y entretenimiento. Dos elementos que casi nunca fallan son un **inflable profesional** y una **máquina de palomitas**. En **BRINCOLINS** llevamos más de 20 años rentando inflables en CDMX y hemos visto cómo esta combinación cambia el ritmo de una fiesta."
@@ -106,7 +106,7 @@ Es el detalle que más se descuida. Palomitas e inflable deben estar cerca para 
 - **Zona de manos limpias.** Servilletas o toallitas a medio camino. Con las manos engrasadas, los niños resbalan y dejan el inflable pegajoso.
 - **Mesa firme y lejos de donde corren.** Una máquina caliente y un niño corriendo no deben cruzarse. Si las palomitas forman parte de una estación más grande, la guía de [mesa de snacks para fiesta infantil](/blog/mesa-de-snacks-y-postres-fiesta-infantil/) explica qué otras botanas sumar y cómo acomodarla.
 
-![Mesa con una máquina de palomitas, vasos de papel y servilletas en el jardín de una casa mexicana, a varios pasos de un área de juego al fondo](/img/blog/palomita-inflable-fiesta-infantil-cdmx/escena-1.avif "Cerca pero no pegados: la máquina en mesa firme y un paso libre hacia el área de juego.")
+![Mesa con una máquina de palomitas, vasos de papel y servilletas en el jardín de una casa mexicana, a varios pasos de un área de juego al fondo](/img/blog/palomita-inflable-fiesta-infantil-cdmx/maquina-de-palomitas-con-vasos-en-jardin.avif "Cerca pero no pegados: la máquina en mesa firme y un paso libre hacia el área de juego.")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")
 
 ## ¿Cómo repartir la corriente entre los dos equipos?

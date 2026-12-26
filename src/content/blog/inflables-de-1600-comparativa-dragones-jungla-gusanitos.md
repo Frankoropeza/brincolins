@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Dragones Rojos"
 author: "Equipo BRINCOLINS"
 readTime: "15 min"
-heroImage: "/img/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/portada.avif"
+heroImage: "/img/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/jardin-con-pasto-libre-y-mesa-infantil.avif"
 heroImageAlt: "Jardín de una casa en la Ciudad de México preparado para una fiesta infantil, con mesa decorada y espacio libre para un inflable mediano"
 galleryImages:
   - "/img/inflables/dragones-rojos/dragones-frontal-resbaladilla.avif"
@@ -118,7 +118,7 @@ Mide con cinta desde el piso hasta el obstáculo más bajo sobre el área. ¿4.5
 
 Si es bajo techo, la única opción es Gusanitos, y se confirma al cotizar según la altura libre del lugar. Si el espacio techado es muy pequeño, revisa los [inflables que funcionan en interiores](/inflables/para-interiores/). Y si la fiesta va en el jardín de tu conjunto, lee antes los [permisos para una fiesta infantil en unidad habitacional](/blog/fiesta-infantil-en-privada-o-condominio-cdmx/).
 
-![Persona de espaldas midiendo con cinta métrica la altura de una rama sobre el pasto de un jardín familiar](/img/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/escena-1.avif "Una rama a 4.3 m deja fuera a un modelo y no a otro: mide antes de elegir.")
+![Persona de espaldas midiendo con cinta métrica la altura de una rama sobre el pasto de un jardín familiar](/img/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/medicion-horizontal-bajo-un-arbol-del-jardin.avif "Una rama a 4.3 m deja fuera a un modelo y no a otro: mide antes de elegir.")
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 
 ## ¿Cuál conviene según la edad de los invitados?

@@ -160,7 +160,7 @@ El circuito es el que más pide: el Extremo mide 8 × 4.5 m y necesita 4.5 m de 
 
 Por eso el Gusanitos es la opción natural cuando la fiesta va bajo techo, si la altura libre lo permite, y hay niños de 2 a 8 años. ¿Estás en temporada de lluvias? Revisa el [inflable bajo techo en temporada de lluvias](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/). ¿Tu problema es el tamaño del patio? Lee cómo elegir un [inflable para patio pequeño o azotea](/blog/fiesta-en-patio-pequeno-con-inflable/). El espacio libre exacto se confirma al cotizar, y puedes comparar todos los modelos en la [tabla de medidas de inflables](/blog/medidas-de-inflables-para-fiestas-tabla/).
 
-![Salón de usos múltiples techado de un conjunto habitacional, con piso despejado, sillas apiladas a un lado y una cinta métrica apuntando al techo](/img/blog/circuito-de-tuneles-vs-brincolin/escena-1.avif "Bajo techo, la altura libre decide antes que el precio o la temática")
+![Salón de usos múltiples techado de un conjunto habitacional, con piso despejado, sillas apiladas a un lado y una cinta métrica apuntando al techo](/img/blog/circuito-de-tuneles-vs-brincolin/salon-despejado-con-sillas-apiladas-y-flexometro.avif "Bajo techo, la altura libre decide antes que el precio o la temática")
 ![Inflable Gusanitos instalado en el área verde común de una privada](/img/inflables/gusanitos/gusanitos-privada-condominio.avif "Gusanitos en el área común de una privada")
 
 ### Requisitos que comparten

@@ -11,10 +11,10 @@ readTime: "10 min"
 heroImage: "/img/blog/fiesta-tematica-safari-inflable-cdmx/main.avif"
 heroImageAlt: "Fiesta temática safari con inflable de jungla en la Ciudad de México"
 galleryImages:
-  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/img1.avif"
-  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/img2.avif"
-  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/img3.avif"
-  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/img4.avif"
+  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/inflable-safari-con-animales-y-pelotas-en-jardin.avif"
+  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/piso-inflable-con-franjas-verdes-y-amarillas.avif"
+  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/inflable-safari-con-jirafas-en-salon-de-fiestas.avif"
+  - "/img/blog/fiesta-tematica-safari-inflable-cdmx/tobogan-inflable-con-palmeras-y-mesas-en-jardin.avif"
 intro:
   - "La **fiesta temática safari** es una de las opciones más pedidas para cumpleaños infantiles en la **Ciudad de México**. Un **inflable temático de jungla**, decoración de selva, actividades de exploración y un menú tropical bastan para que los niños se sientan dentro de una expedición. En **BRINCOLINS** te ayudamos con la pieza central: el inflable."
   - "En esta guía encontrarás lo necesario para organizar una **fiesta safari**: qué inflable elegir, ideas de decoración, actividades complementarias y comida temática. Atendemos la **CDMX** y municipios del **Estado de México**; escríbenos por **WhatsApp** para cotizar tu fecha."
@@ -124,7 +124,7 @@ Rodea el Jungla con plantas artificiales altas, palmeras de cartón y animales d
 
 > **Idea de presupuesto:** las hojas artificiales, los peluches y las guirnaldas se reutilizan en futuras fiestas o se revenden con facilidad. Invierte una vez y amortiza el costo.
 
-![Mesa de fiesta safari con mantel verde, camino de mesa de leopardo, hojas tropicales y animales de juguete en un jardín](/img/blog/fiesta-tematica-safari-inflable-cdmx/escena-1.avif "Verdes, dorados y un toque de animal print bastan para la mesa principal.")
+![Mesa de fiesta safari con mantel verde, camino de mesa de leopardo, hojas tropicales y animales de juguete en un jardín](/img/blog/fiesta-tematica-safari-inflable-cdmx/mesa-safari-con-animales-y-hojas-tropicales.avif "Verdes, dorados y un toque de animal print bastan para la mesa principal.")
 ![Inflable Jungla instalado sobre lona en el patio de cemento de una casa](/img/inflables/mini-jungla/mini-jungla-patio-cochera.avif "Jungla en un patio de cemento, sobre lona")
 
 ## ¿Qué actividades complementan la aventura safari?

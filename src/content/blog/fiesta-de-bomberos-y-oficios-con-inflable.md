@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/fiesta-de-bomberos-y-oficios-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-de-bomberos-y-oficios-con-inflable/fiesta-de-bomberos-con-cascos-rojos-y-obstaculos.avif"
 heroImageAlt: "Fiesta de bomberos infantil en un jardín con conos naranjas, cascos rojos de juguete sobre una mesa y un circuito inflable al fondo"
 intro:
   - "A los niños de 3 a 8 años les fascinan los oficios que ven en la calle: el camión de bomberos, la patrulla, la ambulancia, la grúa de la obra. Una fiesta de bomberos convierte esa admiración en una misión: entrenar, rescatar y recibir su insignia."
@@ -114,8 +114,8 @@ Si tu espacio no da para 8 × 4.5 m, el [inflable Dragones Rojos](/inflables/dra
 
 Los precios son por evento de 4 a 6 horas e incluyen entrega, instalación, motor, sanitización y recolección. Son netos; con factura se suma el 16% de IVA.
 
-![Jardín con un circuito de conos naranjas, una cuerda gruesa extendida en el pasto, cubetas de plástico rojas y un túnel de tela, con un inflable fuera de foco al fondo](/img/blog/fiesta-de-bomberos-y-oficios-con-inflable/escena-1.avif "El circuito de entrenamiento se arma con conos, cuerdas y cubetas, y termina en el inflable")
-![Mesa de jardín con estaciones de oficios: cascos amarillos de juguete, estetoscopios de juguete, tarjetas con huellas de tinta azul y bloques de cartón, luz de mediodía](/img/blog/fiesta-de-bomberos-y-oficios-con-inflable/escena-2.avif "Una fiesta de oficios por estaciones deja que cada niño pase por bomberos, policías, doctores y constructores")
+![Jardín con un circuito de conos naranjas, una cuerda gruesa extendida en el pasto, cubetas de plástico rojas y un túnel de tela, con un inflable fuera de foco al fondo](/img/blog/fiesta-de-bomberos-y-oficios-con-inflable/circuito-infantil-con-tunel-cuerda-y-conos.avif "El circuito de entrenamiento se arma con conos, cuerdas y cubetas, y termina en el inflable")
+![Mesa de jardín con estaciones de oficios: cascos amarillos de juguete, estetoscopios de juguete, tarjetas con huellas de tinta azul y bloques de cartón, luz de mediodía](/img/blog/fiesta-de-bomberos-y-oficios-con-inflable/juegos-de-oficios-con-cascos-estetoscopios-y-huellas.avif "Una fiesta de oficios por estaciones deja que cada niño pase por bomberos, policías, doctores y constructores")
 
 ## ¿Cómo hacer la misión de rescate?
 

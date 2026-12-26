@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/inflables-jardin-exterior-cdmx/img1.avif"
+heroImage: "/img/blog/inflables-jardin-exterior-cdmx/brincolin-verde-con-resbaladilla-sobre-pasto.avif"
 heroImageAlt: "Inflable instalado en un jardín exterior a pleno sol, el mejor momento para una fiesta en invierno"
 intro:
   - "Si tu hijo cumple años entre diciembre y febrero, ya sabes la pregunta que viene: ¿se puede hacer la fiesta afuera con el frío? Sí, y en muchos sentidos es mejor temporada que el verano."
@@ -105,7 +105,7 @@ Los niños entran al inflable sin zapatos. Eso, en invierno, es lo que más hay 
 - **Una zona de zapatos y chamarras** junto a la entrada, con una banca o una caja por niño.
 - **Una cobija o dos** en la mesa para los que se cansan y se sientan.
 
-![Zona de zapatos y chamarras infantiles junto a la entrada de un jardín soleado en invierno](/img/blog/fiesta-infantil-en-invierno-al-aire-libre-cdmx/escena-1.avif "Una banca para zapatos y chamarras junto a la entrada evita que los niños se enfríen al salir.")
+![Zona de zapatos y chamarras infantiles junto a la entrada de un jardín soleado en invierno](/img/blog/fiesta-infantil-en-invierno-al-aire-libre-cdmx/banca-con-chamarras-y-zapatos-infantiles.avif "Una banca para zapatos y chamarras junto a la entrada evita que los niños se enfríen al salir.")
 ![Inflable Jungla instalado en el patio de una escuela para la kermés](/img/inflables/mini-jungla/mini-jungla-kermes-escolar.avif "Jungla en una kermés escolar")
 
 Las reglas generales de uso siguen igual: sin objetos en los bolsillos, por grupos de edad y con un adulto supervisando. Las tienes en la guía de [seguridad en inflables](/blog/seguridad-inflables-fiestas-infantiles/).

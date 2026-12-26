@@ -171,7 +171,7 @@ Dos consejos para que la plantilla funcione. Primero, avisa a cada sala su hora 
 
 Entre junio y septiembre llueve con frecuencia en el Valle de México, casi siempre por la tarde. Si tu festejo de fin de cursos cae en esas semanas y el inflable va en el patio, decide desde la junta cuál es el plan B: adelantar los turnos a primera hora, pasar el Castillo Baby a un salón con 3.2 m de altura libre o mover la actividad a otro día; si la lluvia impide el evento, la reprogramación no tiene costo. Las opciones para [instalar bajo techo en temporada de lluvias](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/) te ayudan a elegir el espacio alterno.
 
-![Salón de usos múltiples de una estancia infantil con colchonetas, zapatos de niños formados junto a la puerta y sillas pequeñas](/img/blog/inflable-para-guarderia-estancia-infantil-cdmx/escena-1.avif "Zapatos fuera y bloque por sala: así se ordena el cambio de turno.")
+![Salón de usos múltiples de una estancia infantil con colchonetas, zapatos de niños formados junto a la puerta y sillas pequeñas](/img/blog/inflable-para-guarderia-estancia-infantil-cdmx/salon-infantil-con-colchonetas-y-sillas-pequenas.avif "Zapatos fuera y bloque por sala: así se ordena el cambio de turno.")
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")
 
 ## ¿Quién supervisa cada turno y qué hace nuestro equipo?

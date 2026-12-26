@@ -98,7 +98,7 @@ El error más común es colocar cada equipo donde quedó espacio, sin pensar en 
 3. Las mesas se acomodan frente al inflable, con vista directa a la pantalla.
 4. Se deja un pasillo central libre para que los niños lleguen al inflable.
 
-![Salón de eventos preparado antes de la llegada de los invitados, con mesas de banquete al frente, una pantalla LED encendida a un costado y un área libre al fondo para el área de juegos](/img/blog/pantalla-led-inflable-evento-cdmx/escena-1.avif "Distribución en L: pantalla a un costado, mesas al frente y el fondo libre para el inflable.")
+![Salón de eventos preparado antes de la llegada de los invitados, con mesas de banquete al frente, una pantalla LED encendida a un costado y un área libre al fondo para el área de juegos](/img/blog/pantalla-led-inflable-evento-cdmx/salon-de-eventos-con-pantalla-led-y-mesas.avif "Distribución en L: pantalla a un costado, mesas al frente y el fondo libre para el inflable.")
 ![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ### Zona de cámara

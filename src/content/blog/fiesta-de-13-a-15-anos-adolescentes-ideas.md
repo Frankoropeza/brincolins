@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/portada.avif"
+heroImage: "/img/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/fiesta-para-adolescentes-con-inflable-al-atardecer.avif"
 heroImageAlt: "Fiesta para adolescentes de 13 años en un jardín de la Ciudad de México al atardecer, con luces colgantes, mesa de botanas y un circuito inflable al fondo, grupo de espaldas y fuera de foco"
 intro:
   - "A los 13, 14 y 15 años nadie quiere una fiesta que se vea infantil, pero casi todos siguen disfrutando moverse, competir y hacer algo con sus amistades que no sea sólo estar sentados con el celular. El reto del anfitrión es dar estructura sin que se note demasiado."
@@ -77,8 +77,8 @@ Los retos que mejor funcionan a esta edad comparten tres rasgos: se entienden en
 
 La clave está en no encadenar todos. Elige dos, máximo tres, y deja lo demás como opción por si el ánimo da para más.
 
-![Jardín de una casa en la Ciudad de México con un circuito inflable de doble carril, una mesa con cronómetro, marcador de pizarrón y vasos apilados, luz de tarde, grupo de adolescentes de espaldas](/img/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/escena-1.avif "Un marcador visible y rondas cortas convierten el inflable en un torneo que el grupo sigue de principio a fin")
-![Patio de una casa con mesa de botanas y vasos de agua, cojines en el piso y una bocina sobre una repisa lejos de un inflable, luz de atardecer y guirnaldas de focos, sin personas en primer plano](/img/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/escena-2.avif "La zona de convivencia, la comida y la bocina van separadas del acceso al inflable")
+![Jardín de una casa en la Ciudad de México con un circuito inflable de doble carril, una mesa con cronómetro, marcador de pizarrón y vasos apilados, luz de tarde, grupo de adolescentes de espaldas](/img/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/reto-inflable-para-adolescentes-con-cronometro-y-pizarron.avif "Un marcador visible y rondas cortas convierten el inflable en un torneo que el grupo sigue de principio a fin")
+![Patio de una casa con mesa de botanas y vasos de agua, cojines en el piso y una bocina sobre una repisa lejos de un inflable, luz de atardecer y guirnaldas de focos, sin personas en primer plano](/img/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/mesa-baja-con-botanas-y-cojines-en-patio.avif "La zona de convivencia, la comida y la bocina van separadas del acceso al inflable")
 
 ## ¿Qué inflables admiten adolescentes de 13, 14 y 15 años?
 

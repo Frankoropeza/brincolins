@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/como-se-limpia-y-sanitiza-un-inflable/portada.avif"
+heroImage: "/img/blog/como-se-limpia-y-sanitiza-un-inflable/limpieza-manual-de-lona-inflable-en-patio.avif"
 heroImageAlt: "Lona de un inflable genérico extendida sobre un patio de cemento mientras una persona de espaldas la limpia con un paño"
 tags:
   - "cómo se limpia un inflable"
@@ -90,8 +90,8 @@ El inflable se seca por completo, por dentro de los pliegues y en las costuras, 
 
 Con el inflable limpio y seco es más fácil revisar costuras, mallas, parches y puntos de anclaje. Muchos proveedores aprovechan este momento para detectar desgaste antes del siguiente evento.
 
-![Lona de un inflable genérico extendida al sol sobre un patio de cemento para secarse por completo](/img/blog/como-se-limpia-y-sanitiza-un-inflable/escena-1.avif "El secado completo evita moho y mal olor")
-![Entrada de un inflable genérico con tapete, caja para zapatos y bote de basura acomodados en un jardín](/img/blog/como-se-limpia-y-sanitiza-un-inflable/escena-2.avif "Tapete, caja para zapatos y bote de basura en la entrada")
+![Lona de un inflable genérico extendida al sol sobre un patio de cemento para secarse por completo](/img/blog/como-se-limpia-y-sanitiza-un-inflable/lona-de-inflable-desinflado-extendida-en-patio.avif "El secado completo evita moho y mal olor")
+![Entrada de un inflable genérico con tapete, caja para zapatos y bote de basura acomodados en un jardín](/img/blog/como-se-limpia-y-sanitiza-un-inflable/entrada-de-brincolin-con-tapete-y-zapatera.avif "Tapete, caja para zapatos y bote de basura en la entrada")
 
 ## ¿Qué productos se usan y cuáles se evitan?
 

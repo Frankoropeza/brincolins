@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Barco Pirata"
 author: "Equipo BRINCOLINS"
 readTime: "14 min"
-heroImage: "/img/blog/fiesta-de-8-anos-ideas-actividades/portada.avif"
+heroImage: "/img/blog/fiesta-de-8-anos-ideas-actividades/carrera-por-equipos-con-conos-y-cubetas.avif"
 heroImageAlt: "Niños de 8 años divididos en dos equipos con pañuelos de colores en el jardín de una casa"
 galleryImages: []
 intro:
@@ -137,7 +137,7 @@ Con coordenadas y acertijos de verdad. A los 8, si las pistas son obvias, la bú
 
 Dibuja tu jardín o tu casa con una cuadrícula de letras y números. Dale una copia a cada tripulación, con un lápiz para rayarla. La coordenada dice la zona; el acertijo dice el objeto donde está la siguiente pista.
 
-![Mapa del tesoro dibujado a mano con cuadrícula de letras y números sobre una mesa de jardín, junto a lápices y sobres con pistas](/img/blog/fiesta-de-8-anos-ideas-actividades/escena-1.avif "Un mapa con cuadrícula y acertijos hace que la búsqueda dure y les cueste pensar.")
+![Mapa del tesoro dibujado a mano con cuadrícula de letras y números sobre una mesa de jardín, junto a lápices y sobres con pistas](/img/blog/fiesta-de-8-anos-ideas-actividades/mapa-del-tesoro-con-lapices-y-sobres.avif "Un mapa con cuadrícula y acertijos hace que la búsqueda dure y les cueste pensar.")
 ![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
 
 ### Las pistas y el cofre final

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "stand-para-pastel"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/pastel-para-primera-comunion/portada.avif"
+heroImage: "/img/blog/pastel-para-primera-comunion/pastel-de-primera-comunion-con-espigas-doradas.avif"
 heroImageAlt: "Pastel para primera comunión de dos pisos con betún blanco, espigas de trigo y uvas de azúcar en dorado y un cáliz pequeño en la cima, sobre un stand clásico blanco con flores blancas, en el jardín de una casa en Tlalpan, sombra de árbol, encuadre frontal"
 intro:
   - "En la primera comunión el pastel tiene un papel doble: es el postre de la comida familiar y es la foto del niño o la niña con su ropa de ceremonia. Por eso conviene pensarlo con tiempo: qué diseño elegir, de cuántos pisos, dónde ponerlo y a qué hora cortarlo para que la foto salga antes de que la ropa blanca termine con pasto o chocolate."
@@ -92,8 +92,8 @@ Dos consejos al platicar con el pastelero:
 
 La guía de [porciones y tamaños de pastel](/blog/pastel-fiesta-infantil-porciones-y-tamanos/) explica cómo sumar el margen y qué preguntar sobre diámetros.
 
-![Detalle del piso superior de un pastel de primera comunión para niña con betún marfil, encaje en relieve, perlas comestibles y una paloma blanca de azúcar, sobre stand de cristal con base dorada, flores blancas pequeñas alrededor, luz natural de ventana, encuadre cerrado](/img/blog/pastel-para-primera-comunion/escena-1.avif "Encaje, perlas y un solo símbolo: el pastel de niña se ve delicado sin llenarse de figuras")
-![Jardín de una casa en el sur de la Ciudad de México con la mesa de pastel bajo una carpa blanca, pastel de tres pisos blanco y dorado sobre stand clásico y, a varios metros sobre el pasto, el inflable Castillo Blanco de 5 por 7 metros, luz de tarde, sin personas](/img/blog/pastel-para-primera-comunion/escena-2.avif "El Castillo Blanco combina con la decoración de la comunión y queda lejos de la mesa del pastel")
+![Detalle del piso superior de un pastel de primera comunión para niña con betún marfil, encaje en relieve, perlas comestibles y una paloma blanca de azúcar, sobre stand de cristal con base dorada, flores blancas pequeñas alrededor, luz natural de ventana, encuadre cerrado](/img/blog/pastel-para-primera-comunion/pastel-de-comunion-con-paloma-encaje-y-perlas.avif "Encaje, perlas y un solo símbolo: el pastel de niña se ve delicado sin llenarse de figuras")
+![Jardín de una casa en el sur de la Ciudad de México con la mesa de pastel bajo una carpa blanca, pastel de tres pisos blanco y dorado sobre stand clásico y, a varios metros sobre el pasto, el inflable Castillo Blanco de 5 por 7 metros, luz de tarde, sin personas](/img/blog/pastel-para-primera-comunion/pastel-de-comunion-con-cruz-e-inflable-blanco.avif "El Castillo Blanco combina con la decoración de la comunión y queda lejos de la mesa del pastel")
 
 ## ¿Cómo se arma la mesa de pastel para primera comunión?
 

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "bautizo"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-dulces-para-bautizo-nino/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-bautizo-nino/mesa-de-bautizo-con-palomas-y-grageas-celestes.avif"
 heroImageAlt: "Mesa de dulces para bautizo niño en la terraza de una casa en Tlalpan: mantel blanco, frascos de vidrio con malvaviscos blancos y grageas celestes, galletas glaseadas de paloma en base de cristal, una cruz de madera clara y follaje verde, luz de mañana, encuadre frontal"
 intro:
   - "Para el bautizo de un niño casi todos piensan en azul, y ahí empiezan las dudas: ¿qué tan azul?, ¿celeste o marino?, ¿con dorado o con plata? Un azul fuerte con muchos dulces de colores puede verse de fiesta infantil; uno muy pálido sin contraste se pierde en las fotos del salón."
@@ -101,8 +101,8 @@ Los bautizos de gemelos, o de dos primos el mismo día, piden una sola mesa que 
 
 Se cotiza como un solo evento con el total de invitados. Si son más de 50, corresponde el nivel Premium, que incluye **backdrop con monograma**: puede llevar las iniciales de los dos bebés. Para el lado rosa, la guía de [mesa de dulces para bautizo de niña](/blog/mesa-de-dulces-para-bautizo-nina/) trae paletas en rosa palo, dorado y lila con los dulces de cada una.
 
-![Detalle de dulces para bautizo de niño sobre mantel blanco en un jardín con sombra: macarons celestes y verde salvia en base de cristal, galletas glaseadas blancas en forma de cruz, peladillas blancas en copa de vidrio y una rama de eucalipto apoyada al lado, luz natural difusa, encuadre cerrado](/img/blog/mesa-de-dulces-para-bautizo-nino/escena-1.avif "Celeste y verde salvia como acento, el resto en blanco: así se ve de bautizo y no de cumpleaños")
-![Jardín amplio de una casa en el Estado de México con una mesa de dulces blanca y celeste a la sombra, pegada a una barda, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, grande, todo blanco, con torres y mallas laterales, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-dulces-para-bautizo-nino/escena-2.avif "El Castillo Blanco va en exterior y combina con la mesa blanca sin competir con ella")
+![Detalle de dulces para bautizo de niño sobre mantel blanco en un jardín con sombra: macarons celestes y verde salvia en base de cristal, galletas glaseadas blancas en forma de cruz, peladillas blancas en copa de vidrio y una rama de eucalipto apoyada al lado, luz natural difusa, encuadre cerrado](/img/blog/mesa-de-dulces-para-bautizo-nino/galletas-de-cruz-con-macarons-verdes-y-celestes.avif "Celeste y verde salvia como acento, el resto en blanco: así se ve de bautizo y no de cumpleaños")
+![Jardín amplio de una casa en el Estado de México con una mesa de dulces blanca y celeste a la sombra, pegada a una barda, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, grande, todo blanco, con torres y mallas laterales, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-dulces-para-bautizo-nino/mesa-celeste-de-bautizo-con-castillo-blanco.avif "El Castillo Blanco va en exterior y combina con la mesa blanca sin competir con ella")
 
 ## ¿Qué ideas de decoración van con la mesa del bautizo de niño?
 

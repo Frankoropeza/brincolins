@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-frutas"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/centros-de-mesa-con-frutas/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-con-frutas/centro-frutal-con-pina-uvas-y-naranjas.avif"
 heroImageAlt: "Centros de mesa con frutas sencillos sobre mesas redondas con mantel blanco en un jardín de eventos del Estado de México: piña entera con corona sobre base de madera, limones y naranjas en frasco de vidrio, racimos de uva verde y ramitas de eucalipto, luz cálida de tarde"
 intro:
   - "Los centros de mesa son de lo primero que se ve al entrar a la fiesta y de lo último que se recuerda cuando terminan en la basura. Los de fruta resuelven las dos cosas: decoran, perfuman la mesa y, si están bien pensados, se reparten o se comen al final."
@@ -70,8 +70,8 @@ La piña es la reina de los centros de mesa con frutas, porque ya trae altura, c
 
 La piña es la excepción a la regla del centro bajo: su corona es delgada y deja ver a través. Si la mesa es chica, elige piñas medianas.
 
-![Detalle de un centro de mesa con piña entera con corona sobre una rodaja de tronco, rodeada de limones, mandarinas y racimos de uva verde que cuelgan por la orilla de un plato de barro, sobre mantel de lino crudo en una terraza de la Ciudad de México, luz natural lateral, encuadre cerrado](/img/blog/centros-de-mesa-con-frutas/escena-1.avif "Piña con corona, cítricos y uvas: el centro más fácil y el que más dura")
-![Jardín de una casa en el Estado de México con mesas redondas decoradas con centros de fruta entera y, a varios metros al fondo, el inflable Jungla con palmeras y dinosaurios en colores de selva sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/centros-de-mesa-con-frutas/escena-2.avif "Las mesas de los invitados lejos del inflable: los centros no terminan en el piso")
+![Detalle de un centro de mesa con piña entera con corona sobre una rodaja de tronco, rodeada de limones, mandarinas y racimos de uva verde que cuelgan por la orilla de un plato de barro, sobre mantel de lino crudo en una terraza de la Ciudad de México, luz natural lateral, encuadre cerrado](/img/blog/centros-de-mesa-con-frutas/centro-de-mesa-con-pina-uvas-y-citricos.avif "Piña con corona, cítricos y uvas: el centro más fácil y el que más dura")
+![Jardín de una casa en el Estado de México con mesas redondas decoradas con centros de fruta entera y, a varios metros al fondo, el inflable Jungla con palmeras y dinosaurios en colores de selva sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/centros-de-mesa-con-frutas/mesas-con-fruta-fresca-e-inflable-selvatico.avif "Las mesas de los invitados lejos del inflable: los centros no terminan en el piso")
 
 ## ¿Cómo combinar centros de mesa con frutas y flores?
 

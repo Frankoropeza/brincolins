@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Gusanitos"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
-heroImage: "/img/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/portada.avif"
+heroImage: "/img/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/fiesta-infantil-en-terraza-techada-con-lluvia.avif"
 heroImageAlt: "Terraza techada de una casa en la Ciudad de México preparada para una fiesta infantil mientras llueve afuera"
 galleryImages:
   - "/img/inflables/gusanitos/gusanitos-vista-general.avif"
@@ -112,8 +112,8 @@ En una terraza con lámina inclinada o con toldo, la altura cambia de un extremo
 
 La superficie tiene que ser plana y estar despejada, sin vidrio ni objetos punzantes. Un escalón a media terraza o una jardinera empotrada cambian dónde puede ir el inflable. Si hay desnivel, mándalo en la foto.
 
-![Persona midiendo con cinta métrica la altura bajo una viga en una cochera techada](/img/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/escena-1.avif "La altura útil se mide en el punto más bajo: debajo de vigas, lámparas y travesaños.")
-![Terraza techada con mesa infantil, sillas y un pasillo libre mientras llueve en el jardín](/img/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/escena-2.avif "Mesa a un costado y pasillo libre: así se reparte una fiesta techada.")
+![Persona midiendo con cinta métrica la altura bajo una viga en una cochera techada](/img/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/medicion-de-altura-en-cochera-techada.avif "La altura útil se mide en el punto más bajo: debajo de vigas, lámparas y travesaños.")
+![Terraza techada con mesa infantil, sillas y un pasillo libre mientras llueve en el jardín](/img/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/terraza-techada-con-mesa-infantil-y-pasillo-libre.avif "Mesa a un costado y pasillo libre: así se reparte una fiesta techada.")
 
 ### Corriente y acceso hasta el área
 

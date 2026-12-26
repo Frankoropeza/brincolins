@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "xv-anos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/centros-de-mesa-con-dulces-para-15-anos/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-con-dulces-para-15-anos/centro-de-mesa-con-dulces-para-xv-anos.avif"
 heroImageAlt: "Centros de mesa con dulces para 15 años sobre mesas redondas de un salón de eventos en la Ciudad de México: frascos bajos de vidrio con malvaviscos y chocolates envueltos en rosa palo y dorado, flores pequeñas alrededor, mantel blanco, luz cálida, al fondo la mesa de dulces principal desenfocada"
 intro:
   - "Los centros de mesa son lo que cada invitado tiene enfrente durante toda la cena. En unos XV, si llevan dulces, también son lo primero que los niños abren y lo que las tías se llevan a casa al final. Mal pensados estorban: tapan la vista, se derriten o no tienen nada que ver con la mesa de dulces principal."
@@ -92,8 +92,8 @@ Algunas precisiones:
 
 Para calcular el dulce de la mesa principal por número de invitados, la guía de [mesa de dulces para XV años de 100 personas](/blog/mesa-de-dulces-para-xv-anos-100-personas/) trae las cuentas por adulto y por niño.
 
-![Detalle de un centro de mesa con dulces para XV años en un salón de la Ciudad de México: frasco bajo de vidrio con malvaviscos blancos y chocolates envueltos en dorado sobre una base de espejo redonda, rodeado de rosas pequeñas rosa palo, etiqueta sin texto legible, luz cálida lateral, encuadre cerrado](/img/blog/centros-de-mesa-con-dulces-para-15-anos/escena-1.avif "Un centro bajo con dulces envueltos: se ve desde toda la mesa y no tapa a nadie")
-![Jardín de eventos en el Estado de México al atardecer con mesas redondas vestidas en blanco y centros de mesa con dulces en primer plano y, a varios metros al fondo sobre el pasto, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, con niños de espaldas fuera de foco](/img/blog/centros-de-mesa-con-dulces-para-15-anos/escena-2.avif "Las mesas de los invitados y el inflable al fondo, separados por un pasillo amplio")
+![Detalle de un centro de mesa con dulces para XV años en un salón de la Ciudad de México: frasco bajo de vidrio con malvaviscos blancos y chocolates envueltos en dorado sobre una base de espejo redonda, rodeado de rosas pequeñas rosa palo, etiqueta sin texto legible, luz cálida lateral, encuadre cerrado](/img/blog/centros-de-mesa-con-dulces-para-15-anos/centro-de-mesa-con-malvaviscos-rosas-y-espejo.avif "Un centro bajo con dulces envueltos: se ve desde toda la mesa y no tapa a nadie")
+![Jardín de eventos en el Estado de México al atardecer con mesas redondas vestidas en blanco y centros de mesa con dulces en primer plano y, a varios metros al fondo sobre el pasto, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, con niños de espaldas fuera de foco](/img/blog/centros-de-mesa-con-dulces-para-15-anos/mesa-con-postres-florales-y-castillo-blanco.avif "Las mesas de los invitados y el inflable al fondo, separados por un pasillo amplio")
 
 ## ¿Qué medidas debe tener un centro de mesa de dulces para 15 años?
 

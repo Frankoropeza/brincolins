@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/mesa-de-snacks-y-postres-fiesta-infantil/portada.avif"
+heroImage: "/img/blog/mesa-de-snacks-y-postres-fiesta-infantil/mesa-de-botanas-con-palomitas-chicharrones-y-gelatinas.avif"
 heroImageAlt: "Mesa de snacks para fiesta infantil a la sombra en un jardín del Estado de México: conos de papel con palomitas, vasos con jícama y pepino con chile, charolas de chicharrones de harina, gelatinas en vasitos y cupcakes, luz suave de tarde"
 intro:
   - "La mesa de snacks es lo que mantiene a los invitados contentos entre el inflable, la comida y el pastel. Los niños llegan con hambre de algo rápido, salen a tomar agua entre turnos y vuelven por otro puño de palomitas. Si está bien pensada, la tarde fluye; si no, se vacía en media hora o se queda llena de moscas."
@@ -110,8 +110,8 @@ Los postres de la mesa no compiten con el pastel: lo acompañan. Elige dos o tre
 
 Para calcular el pastel y no quedarte corto, la guía de [porciones y tamaños del pastel para fiesta infantil](/blog/pastel-fiesta-infantil-porciones-y-tamanos/) trae una fórmula sencilla. Si hay mesa de postres, no hace falta subir el tamaño del pastel.
 
-![Mesa de postres en el jardín de una casa en la Ciudad de México con gelatinas de colores en vasitos transparentes, cupcakes con betún pastel en una base de dos niveles, galletas decoradas en un frasco de vidrio y servilletas de papel, a la sombra de un árbol, sin personas, luz suave de tarde](/img/blog/mesa-de-snacks-y-postres-fiesta-infantil/escena-1.avif "Gelatinas, cupcakes y galletas en porción individual: se sirven solos y no hay que partir nada")
-![Patio de una casa en el Estado de México con una mesa de snacks bajo la sombra de un techo de lámina, conos de palomitas y vasos de fruta con chile, un bote de basura a un lado y, a varios metros, un inflable de colores fuera de foco al fondo, luz de tarde](/img/blog/mesa-de-snacks-y-postres-fiesta-infantil/escena-2.avif "La mesa a la sombra y a varios metros del inflable: las filas no se cruzan y nadie entra a brincar con comida")
+![Mesa de postres en el jardín de una casa en la Ciudad de México con gelatinas de colores en vasitos transparentes, cupcakes con betún pastel en una base de dos niveles, galletas decoradas en un frasco de vidrio y servilletas de papel, a la sombra de un árbol, sin personas, luz suave de tarde](/img/blog/mesa-de-snacks-y-postres-fiesta-infantil/gelatinas-de-colores-y-cupcakes-en-jardin.avif "Gelatinas, cupcakes y galletas en porción individual: se sirven solos y no hay que partir nada")
+![Patio de una casa en el Estado de México con una mesa de snacks bajo la sombra de un techo de lámina, conos de palomitas y vasos de fruta con chile, un bote de basura a un lado y, a varios metros, un inflable de colores fuera de foco al fondo, luz de tarde](/img/blog/mesa-de-snacks-y-postres-fiesta-infantil/mesa-de-palomitas-y-fruta-con-inflable.avif "La mesa a la sombra y a varios metros del inflable: las filas no se cruzan y nadie entra a brincar con comida")
 
 ## ¿Cuánto poner en una mesa de snack para fiesta infantil?
 

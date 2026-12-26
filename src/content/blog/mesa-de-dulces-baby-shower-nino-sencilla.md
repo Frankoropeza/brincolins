@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "baby-shower"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-dulces-baby-shower-nino-sencilla/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-baby-shower-nino-sencilla/baby-shower-con-osito-nubes-y-dulces-celestes.avif"
 heroImageAlt: "Mesa de dulces sencilla para baby shower de niño en un jardín del Estado de México: mantel blanco, frascos con malvaviscos azul cielo y grageas beige, cupcakes con betún verde salvia, nubes de papel colgadas al fondo y un osito café al centro, sombra de árbol, encuadre frontal"
 intro:
   - "El baby shower de niño suele resolverse con azul, pero hay muchos azules y no todos se ven bien juntos. Si a eso le sumas poco tiempo, un presupuesto ajustado y niños invitados corriendo alrededor de la mesa, armarla se complica más de lo que parece."
@@ -94,8 +94,8 @@ Algunas reglas para que la paleta se sostenga:
 
 Si buscas más temáticas (safari bebé, jardín, Winnie Pooh como inspiración, revelación de género), en [ideas de mesa de dulces para baby shower](/blog/ideas-mesa-de-dulces-baby-shower-tematicas/) cada una tiene su paleta y sus dulces.
 
-![Detalle de una mesa de dulces para baby shower de niño en un salón de Naucalpan: galletas decoradas con forma de osito y nube en una charola blanca, cupcakes con betún azul cielo, frasco de vidrio con malvaviscos blancos y celestes y mini donas glaseadas en blanco, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-baby-shower-nino-sencilla/escena-1.avif "Galletas de osito, cupcakes celestes y mini donas: tres piezas que resuelven la mesa")
-![Salón con techo alto en el Estado de México: una mesa de dulces en azul cielo y beige contra la pared y, a varios metros, el inflable Gusanitos con su túnel verde de entrada, arcos de colores y resbaladilla doble con dos gusanos sonrientes, sin personas, luz interior suave](/img/blog/mesa-de-dulces-baby-shower-nino-sencilla/escena-2.avif "La mesa contra la pared y el Gusanitos aparte, con la resbaladilla apuntando lejos de los dulces")
+![Detalle de una mesa de dulces para baby shower de niño en un salón de Naucalpan: galletas decoradas con forma de osito y nube en una charola blanca, cupcakes con betún azul cielo, frasco de vidrio con malvaviscos blancos y celestes y mini donas glaseadas en blanco, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-baby-shower-nino-sencilla/galletas-de-ositos-y-nubes-con-cupcakes-azules.avif "Galletas de osito, cupcakes celestes y mini donas: tres piezas que resuelven la mesa")
+![Salón con techo alto en el Estado de México: una mesa de dulces en azul cielo y beige contra la pared y, a varios metros, el inflable Gusanitos con su túnel verde de entrada, arcos de colores y resbaladilla doble con dos gusanos sonrientes, sin personas, luz interior suave](/img/blog/mesa-de-dulces-baby-shower-nino-sencilla/mesa-azul-de-postres-con-inflable-de-gusanos.avif "La mesa contra la pared y el Gusanitos aparte, con la resbaladilla apuntando lejos de los dulces")
 
 ## ¿Cómo armar la mesa con osito o con nubes paso a paso?
 

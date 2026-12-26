@@ -110,8 +110,8 @@ Porque el rango de edad de cada inflable es una condición de uso, no una sugere
 
 Que haya una persona adulta en la entrada durante todo el evento. Que los niños entren sin zapatos y sin comida. Que no entren niños mayores «un ratito». El modelo correcto no sustituye a la supervisión.
 
-![Mesa infantil baja con vasitos, plastilina y burbujas en el patio de una casa, junto a una zona de juego para bebés](/img/blog/mejor-inflable-para-ninos-menores-de-3-anos/escena-1.avif "Con bebés, la zona de juego va cerca de las mesas de los papás y con actividades tranquilas a un lado.")
-![Jardín familiar con dos zonas de juego separadas por un pasillo de pasto, una cerca de las mesas y otra al fondo](/img/blog/mejor-inflable-para-ninos-menores-de-3-anos/escena-2.avif "Dos zonas separadas: los pequeños cerca de las mesas, los grandes al fondo.")
+![Mesa infantil baja con vasitos, plastilina y burbujas en el patio de una casa, junto a una zona de juego para bebés](/img/blog/mejor-inflable-para-ninos-menores-de-3-anos/mesa-infantil-con-plastilina-y-tapete-de-colores.avif "Con bebés, la zona de juego va cerca de las mesas de los papás y con actividades tranquilas a un lado.")
+![Jardín familiar con dos zonas de juego separadas por un pasillo de pasto, una cerca de las mesas y otra al fondo](/img/blog/mejor-inflable-para-ninos-menores-de-3-anos/jardin-con-resbaladilla-infantil-y-brincolin-al-fondo.avif "Dos zonas separadas: los pequeños cerca de las mesas, los grandes al fondo.")
 
 ### De 2 a 3 años: tres opciones válidas
 

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "fuente-de-chocolate"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/como-funciona-una-fuente-de-chocolate/portada.avif"
+heroImage: "/img/blog/como-funciona-una-fuente-de-chocolate/fuente-de-chocolate-sobre-mantel-negro.avif"
 heroImageAlt: "Fuente de chocolate en funcionamiento sobre una mesa con mantel oscuro en un salón con ventanales de la Ciudad de México: torre de acero inoxidable con tres niveles y cortina continua de chocolate con leche, base metálica brillante, luz natural lateral, encuadre frontal que muestra la torre completa"
 intro:
   - "Una fuente de chocolate parece magia hasta que la cortina se corta a media fiesta. Ahí todos se acercan a ver qué pasó, alguien sugiere echarle leche y la fila se queda esperando. Entender cómo funciona la máquina evita casi todos esos problemas."
@@ -116,8 +116,8 @@ Unas gotas de agua bastan para que el chocolate se vuelva grumoso. Viene casi si
 
 Una galleta que se rompe en la cortina, un malvavisco que se suelta, migas de churro. Todo cae a la base y puede trabar el tornillo. El operador retira lo que cae con una cuchara; en casa, alguien tiene que hacerlo.
 
-![Detalle cercano del tubo central de una fuente de chocolate y el primer nivel de acero inoxidable, con el chocolate con leche desbordándose en lámina pareja sobre el borde del plato, fondo oscuro fuera de foco, luz lateral que resalta el brillo del chocolate](/img/blog/como-funciona-una-fuente-de-chocolate/escena-1.avif "Así se ve una cortina sana: lámina pareja, sin huecos y con brillo")
-![Jardín amplio de una casa en Tlalpan con la mesa de la fuente de chocolate bajo carpa blanca, cable de la fuente fijado con cinta por la orilla del pasto, y a varios metros al fondo el inflable Dragones Rojos con sus dos dragones rojos altos, resbaladilla y mallas laterales, sin personas, luz de tarde](/img/blog/como-funciona-una-fuente-de-chocolate/escena-2.avif "Cada equipo con su contacto y su ruta de cable: la fuente bajo carpa y el inflable en su zona")
+![Detalle cercano del tubo central de una fuente de chocolate y el primer nivel de acero inoxidable, con el chocolate con leche desbordándose en lámina pareja sobre el borde del plato, fondo oscuro fuera de foco, luz lateral que resalta el brillo del chocolate](/img/blog/como-funciona-una-fuente-de-chocolate/cascada-de-chocolate-sobre-plato-metalico.avif "Así se ve una cortina sana: lámina pareja, sin huecos y con brillo")
+![Jardín amplio de una casa en Tlalpan con la mesa de la fuente de chocolate bajo carpa blanca, cable de la fuente fijado con cinta por la orilla del pasto, y a varios metros al fondo el inflable Dragones Rojos con sus dos dragones rojos altos, resbaladilla y mallas laterales, sin personas, luz de tarde](/img/blog/como-funciona-una-fuente-de-chocolate/fuente-de-chocolate-bajo-carpa-con-inflable.avif "Cada equipo con su contacto y su ruta de cable: la fuente bajo carpa y el inflable en su zona")
 
 ## ¿Cómo se usa la fuente de chocolate paso a paso?
 

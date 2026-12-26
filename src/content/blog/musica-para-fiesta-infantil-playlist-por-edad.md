@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/musica-para-fiesta-infantil-playlist-por-edad/portada.avif"
+heroImage: "/img/blog/musica-para-fiesta-infantil-playlist-por-edad/bocina-portatil-y-celular-para-fiesta-infantil.avif"
 heroImageAlt: "Bocina portátil sobre una mesa de jardín junto a un celular, con banderines de colores y globos al fondo, preparada para poner música para fiesta infantil"
 intro:
   - "La música de una fiesta infantil se nota más cuando falla: silencio incómodo en la llegada, una canción con letra que no era para niños o una bocina tan fuerte que los papás no pueden platicar."
@@ -76,8 +76,8 @@ Siguen bailando, pero ya no quieren canciones "de bebés". Funcionan las cumbias
 
 Pregúntale al festejado. A esta edad la música es parte de su identidad y a veces la lista que armaron sus papás les da vergüenza frente a sus amigos. Pídele que proponga canciones y revisa tú las letras antes: casi todas las plataformas tienen versiones sin contenido explícito. Si la fiesta es de preadolescentes, conviene sumar actividades que los hagan sentir grandes, como un concurso de baile por equipos o un karaoke.
 
-![Mesa de jardín con una bocina portátil, un celular y una libreta con lista de canciones escrita a mano, junto a vasos y una jarra de agua, luz de mediodía](/img/blog/musica-para-fiesta-infantil-playlist-por-edad/escena-1.avif "Separar la música en listas por momento evita buscar canciones con la fiesta encima")
-![Patio de casa con una bocina sobre una mesa firme junto a la pared de la casa, orientada hacia el interior del patio, con el área de juego despejada al fondo, luz de tarde](/img/blog/musica-para-fiesta-infantil-playlist-por-edad/escena-2.avif "La bocina sobre una mesa firme, orientada hacia la casa y lejos del área de juego, se escucha bien sin molestar")
+![Mesa de jardín con una bocina portátil, un celular y una libreta con lista de canciones escrita a mano, junto a vasos y una jarra de agua, luz de mediodía](/img/blog/musica-para-fiesta-infantil-playlist-por-edad/bocina-portatil-con-celular-y-lista-de-canciones.avif "Separar la música en listas por momento evita buscar canciones con la fiesta encima")
+![Patio de casa con una bocina sobre una mesa firme junto a la pared de la casa, orientada hacia el interior del patio, con el área de juego despejada al fondo, luz de tarde](/img/blog/musica-para-fiesta-infantil-playlist-por-edad/bocina-sobre-mesa-de-madera-en-patio.avif "La bocina sobre una mesa firme, orientada hacia la casa y lejos del área de juego, se escucha bien sin molestar")
 
 ## ¿Qué canciones poner en cada momento de la fiesta infantil?
 

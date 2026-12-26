@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Eventos"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-para-adultos-con-zona-infantil-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-para-adultos-con-zona-infantil-inflable/banquete-en-jardin-con-zona-infantil-e-inflable.avif"
 heroImageAlt: "Fiesta con zona infantil en el jardín de una casa en la Ciudad de México: mesas de adultos con mantel blanco al frente y, al fondo, un área para niños con inflable, tapete y mesita, niños de espaldas y fuera de foco"
 intro:
   - "Un cumpleaños de 40, un aniversario o una boda civil en casa casi siempre tienen niños entre los invitados. Si no hay un lugar pensado para ellos, terminan corriendo entre mesas, cerca de la barra o junto a las bocinas, y los papás no disfrutan la fiesta."
@@ -98,8 +98,8 @@ La ubicación decide casi todo. Un inflable en el lugar equivocado puede generar
 | Baño | Con camino directo | Que no crucen toda la fiesta |
 | Mesa infantil | Junto a la zona, fuera del acceso al inflable | Comer, dibujar y descansar sin bloquear la entrada |
 
-![Jardín de una casa con mesas redondas de mantel blanco en primer plano y, al fondo, un área infantil con inflable de túneles, tapete de colores y mesita con sillitas, luz de tarde](/img/blog/fiesta-para-adultos-con-zona-infantil-inflable/escena-1.avif "La zona infantil queda a la vista de las mesas de adultos y lejos de bocinas y barra")
-![Mesa infantil con mantel de colores, sillitas, hojas para dibujar, crayones y vasos de agua junto a un tapete, en un patio de casa con luz suave de tarde, sin personas en primer plano](/img/blog/fiesta-para-adultos-con-zona-infantil-inflable/escena-2.avif "Una mesa con sillitas y una actividad tranquila reparten a los niños y bajan la fila del inflable")
+![Jardín de una casa con mesas redondas de mantel blanco en primer plano y, al fondo, un área infantil con inflable de túneles, tapete de colores y mesita con sillitas, luz de tarde](/img/blog/fiesta-para-adultos-con-zona-infantil-inflable/mesas-redondas-en-jardin-con-tunel-inflable.avif "La zona infantil queda a la vista de las mesas de adultos y lejos de bocinas y barra")
+![Mesa infantil con mantel de colores, sillitas, hojas para dibujar, crayones y vasos de agua junto a un tapete, en un patio de casa con luz suave de tarde, sin personas en primer plano](/img/blog/fiesta-para-adultos-con-zona-infantil-inflable/mesa-infantil-con-crayones-y-tapete-de-colores.avif "Una mesa con sillitas y una actividad tranquila reparten a los niños y bajan la fila del inflable")
 
 ### ¿Y si el espacio es pequeño?
 

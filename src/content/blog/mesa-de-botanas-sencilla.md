@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-botanas"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-botanas-sencilla/portada.avif"
+heroImage: "/img/blog/mesa-de-botanas-sencilla/botanas-para-fiesta-con-frituras-pepino-y-cacahuates.avif"
 heroImageAlt: "Mesa de botanas sencillas para cumpleaños en el patio de una casa de la Ciudad de México: mantel liso amarillo, seis recipientes de vidrio y cerámica con palomitas, cacahuate japonés, frituras de maíz, chicharrón de harina, pretzels y vasos de pepino con limón, guirnalda de banderines lisos de fondo, luz suave de tarde"
 intro:
   - "No todas las fiestas necesitan una mesa de botanas de revista. Muchas veces lo que hace falta es algo rápido, ordenado y suficiente: que los invitados tengan qué comer al llegar, que los niños encuentren algo que les guste y que la mesa no se vea vacía a la mitad del cumpleaños."
@@ -107,8 +107,8 @@ El montaje es rápido si haces la preparación antes. La mañana de la fiesta: l
 
 Para no olvidar nada del resto del cumpleaños (platos, velas, encendedor, extensiones, bolsas de basura), usa la [lista de cosas para fiesta infantil](/blog/lista-de-cosas-para-fiesta-infantil-checklist/), que va por categorías y por días.
 
-![Detalle de una mesa de botanas sencilla sobre mantel liso amarillo: tazones de vidrio iguales con cacahuate japonés, frituras de maíz, chicharrón de harina y pretzels, una canasta alta con palomitas, vasos transparentes con bastones de pepino, limones partidos y etiquetas en blanco, luz natural de tarde, encuadre en diagonal](/img/blog/mesa-de-botanas-sencilla/escena-1.avif "Seis botanas en recipientes iguales: la mesa se ve ordenada sin decoración extra")
-![Patio de una casa en la Ciudad de México con una mesa de botanas sencilla a la sombra de una pared, y al fondo, a varios metros sobre el piso del patio, el inflable Dragones Rojos con dos dragones rojos, resbaladilla y mallas laterales, niños de espaldas fuera de foco](/img/blog/mesa-de-botanas-sencilla/escena-2.avif "Mesa contra la pared con sombra e inflable en el centro del patio, sin cruzar filas")
+![Detalle de una mesa de botanas sencilla sobre mantel liso amarillo: tazones de vidrio iguales con cacahuate japonés, frituras de maíz, chicharrón de harina y pretzels, una canasta alta con palomitas, vasos transparentes con bastones de pepino, limones partidos y etiquetas en blanco, luz natural de tarde, encuadre en diagonal](/img/blog/mesa-de-botanas-sencilla/mesa-de-botanas-con-palomitas-pepino-y-pretzels.avif "Seis botanas en recipientes iguales: la mesa se ve ordenada sin decoración extra")
+![Patio de una casa en la Ciudad de México con una mesa de botanas sencilla a la sombra de una pared, y al fondo, a varios metros sobre el piso del patio, el inflable Dragones Rojos con dos dragones rojos, resbaladilla y mallas laterales, niños de espaldas fuera de foco](/img/blog/mesa-de-botanas-sencilla/mesa-de-botanas-junto-al-inflable-de-dragones.avif "Mesa contra la pared con sombra e inflable en el centro del patio, sin cruzar filas")
 
 ## ¿Cuánto calcular de cada botana para 30 invitados?
 

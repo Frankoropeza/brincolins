@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-dulces-mexicanos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/dulces-navidenos-mexicanos/portada.avif"
+heroImage: "/img/blog/dulces-navidenos-mexicanos/mesa-de-posada-con-dulces-ponche-y-bunuelos.avif"
 heroImageAlt: "Mesa de dulces navideños mexicanos en el patio de una casa en la Ciudad de México al anochecer: canastas de palma con colación de colores, cacahuates con cáscara, tejocotes, mandarinas y buñuelos, una olla de barro de ponche al lado, nochebuenas y series de luces cálidas, encuadre frontal"
 intro:
   - "En una posada todo pasa a la vez: hay que pedir posada, romper la piñata, servir el ponche, repartir aguinaldos y cuidar a los niños, que preguntan cada cinco minutos cuándo toca la piñata. Los dulces son parte de cada momento, pero si no los planeas, terminas comprando colación de más, ponche de menos y bolsitas a última hora."
@@ -93,8 +93,8 @@ La fruta le da el sabor de posada, pero pesa. Cuando la piñata se rompe, una j�
 4. **Un adulto marcando el turno** y otro cuidando que nadie se acerque mientras alguien pega con el palo.
 5. **La piñata lejos del inflable**, en otro extremo del patio o de la calle cerrada.
 
-![Detalle de una canasta de palma sobre una mesa de madera en un patio de Coyoacán con colación de colores pastel, cacahuates con cáscara, tejocotes amarillos, mandarinas y trozos de caña de azúcar, con una ramita de pino y luces cálidas desenfocadas al fondo, sin personas, toma cercana](/img/blog/dulces-navidenos-mexicanos/escena-1.avif "Colación, cacahuates, tejocotes y caña: el relleno de piñata que todos reconocen")
-![Garage techado de una casa en el Estado de México preparado para posada, con una mesa de dulces navideños con canastas, nochebuenas y luces, y a varios metros al fondo el inflable Gusanitos con su túnel verde de entrada, arcos y resbaladilla doble con dos gusanos amarillos, niños de espaldas fuera de foco](/img/blog/dulces-navidenos-mexicanos/escena-2.avif "Con frío, el Gusanitos puede ir bajo techo; la mesa queda en su propia zona")
+![Detalle de una canasta de palma sobre una mesa de madera en un patio de Coyoacán con colación de colores pastel, cacahuates con cáscara, tejocotes amarillos, mandarinas y trozos de caña de azúcar, con una ramita de pino y luces cálidas desenfocadas al fondo, sin personas, toma cercana](/img/blog/dulces-navidenos-mexicanos/canasta-de-posada-con-mandarinas-tejocotes-y-cacahuates.avif "Colación, cacahuates, tejocotes y caña: el relleno de piñata que todos reconocen")
+![Garage techado de una casa en el Estado de México preparado para posada, con una mesa de dulces navideños con canastas, nochebuenas y luces, y a varios metros al fondo el inflable Gusanitos con su túnel verde de entrada, arcos y resbaladilla doble con dos gusanos amarillos, niños de espaldas fuera de foco](/img/blog/dulces-navidenos-mexicanos/mesa-para-posada-con-nochebuenas-e-inflable.avif "Con frío, el Gusanitos puede ir bajo techo; la mesa queda en su propia zona")
 
 ## ¿Cómo armar una mesa de posada con dulces mexicanos?
 

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "bautizo"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-dulces-para-bautizo-economica/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-bautizo-economica/mesa-de-bautizo-con-cruz-y-bomboneras.avif"
 heroImageAlt: "Mesa de dulces para bautizo económica en el jardín de una casa en Coyoacán: mantel blanco largo, cinco frascos altos de vidrio con malvaviscos, peladillas y chocolates en papel dorado, una cruz de madera clara al centro y flores blancas en jarrón bajo, luz suave de mañana, encuadre frontal"
 intro:
   - "Un bautizo junta a toda la familia y el presupuesto casi siempre se va primero en la comida, el lugar y la ropa del bebé. La mesa de dulces queda al final de la lista, con poco dinero y la duda de siempre: ¿la armo yo con lo que compre en el mercado o la contrato para no batallar el mismo día de la misa?"
@@ -137,8 +137,8 @@ El ahorro se nota cuando la mesa se ve vacía, revuelta o improvisada. Si cuidas
 
 Si la fecha también coincide con un baby shower en la familia o quieres una mesa más de postres que de golosinas, la guía de [mesa de postres para baby shower y bautizo](/blog/mesa-de-postres-para-baby-shower/) explica qué postres aguantan varias horas fuera del refrigerador.
 
-![Detalle de una mesa de dulces sencilla para bautizo en un salón con luz natural: frascos de vidrio iguales con malvaviscos blancos y peladillas, chocolates envueltos en papel dorado sobre una base blanca, galletas de mantequilla en charola de cristal y una ramita de olivo, fondo de pared lisa, encuadre cerrado](/img/blog/mesa-de-dulces-para-bautizo-economica/escena-1.avif "Frascos iguales y dulces blancos: lo que hace que una mesa económica se vea cuidada")
-![Jardín de una casa en el Estado de México con una mesa de dulces blanca a la sombra de un árbol y, a varios metros al fondo, el inflable Gusanitos con su túnel verde de entrada, arcos de colores y resbaladilla doble con dos gusanos, niños de espaldas fuera de foco, luz de mediodía](/img/blog/mesa-de-dulces-para-bautizo-economica/escena-2.avif "La mesa a la sombra y el inflable a varios metros: cada zona con su propio paso")
+![Detalle de una mesa de dulces sencilla para bautizo en un salón con luz natural: frascos de vidrio iguales con malvaviscos blancos y peladillas, chocolates envueltos en papel dorado sobre una base blanca, galletas de mantequilla en charola de cristal y una ramita de olivo, fondo de pared lisa, encuadre cerrado](/img/blog/mesa-de-dulces-para-bautizo-economica/dulces-blancos-para-bautizo-con-chocolates-dorados.avif "Frascos iguales y dulces blancos: lo que hace que una mesa económica se vea cuidada")
+![Jardín de una casa en el Estado de México con una mesa de dulces blanca a la sombra de un árbol y, a varios metros al fondo, el inflable Gusanitos con su túnel verde de entrada, arcos de colores y resbaladilla doble con dos gusanos, niños de espaldas fuera de foco, luz de mediodía](/img/blog/mesa-de-dulces-para-bautizo-economica/mesa-de-bautizo-en-jardin-con-brincolin-multicolor.avif "La mesa a la sombra y el inflable a varios metros: cada zona con su propio paso")
 
 ## ¿La mesa de dulces para bautizo de niña económica cambia en algo?
 

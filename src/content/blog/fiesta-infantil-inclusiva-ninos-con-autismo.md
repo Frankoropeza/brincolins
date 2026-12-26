@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-infantil-inclusiva-ninos-con-autismo/portada.avif"
+heroImage: "/img/blog/fiesta-infantil-inclusiva-ninos-con-autismo/fiesta-inclusiva-con-tipi-audifonos-y-tunel-inflable.avif"
 heroImageAlt: "Fiesta infantil inclusiva en un patio de casa de la Ciudad de México con un inflable de túneles, una carpa tranquila con cojines y audífonos de protección auditiva sobre una mesa, luz suave de tarde, niños de espaldas y fuera de foco"
 intro:
   - "Una fiesta puede ser muy disfrutable o muy abrumadora para el mismo niño, según cómo se organice. Ruido, gente nueva, filas, cambios de actividad sin aviso y comida desconocida son detalles que la mayoría de los invitados ni nota, pero que para algunos niños autistas, con discapacidad o con sensibilidad sensorial pesan mucho."
@@ -99,8 +99,8 @@ Algunas ideas para usarla:
 
 Si quieres ideas sobre cómo preparar a un niño que se siente inseguro frente al inflable, la guía para [acompañar a un niño con miedo al inflable](/blog/inflable-para-ninos-timidos-o-con-miedo/) tiene recursos que también sirven aquí.
 
-![Mesa de cocina con tarjetas impresas en fila que muestran una casa, un inflable de túneles, un plato de comida, un pastel y una piñata, junto a un plumón y una hoja con horario, luz natural de ventana, sin personas](/img/blog/fiesta-infantil-inclusiva-ninos-con-autismo/escena-1.avif "Una agenda visual con fotos reales del lugar y del inflable ayuda a anticipar cada momento de la fiesta")
-![Rincón de un jardín con una carpa de tela clara, cojines, una manta en el piso, unos audífonos de protección auditiva y libros, separado de un inflable de túneles que se ve al fondo, luz suave de tarde, sin personas en primer plano](/img/blog/fiesta-infantil-inclusiva-ninos-con-autismo/escena-2.avif "Una zona tranquila lejos del motor y la música es una opción para cualquier niño que necesite descansar")
+![Mesa de cocina con tarjetas impresas en fila que muestran una casa, un inflable de túneles, un plato de comida, un pastel y una piñata, junto a un plumón y una hoja con horario, luz natural de ventana, sin personas](/img/blog/fiesta-infantil-inclusiva-ninos-con-autismo/horario-visual-con-pictogramas-para-fiesta-infantil.avif "Una agenda visual con fotos reales del lugar y del inflable ayuda a anticipar cada momento de la fiesta")
+![Rincón de un jardín con una carpa de tela clara, cojines, una manta en el piso, unos audífonos de protección auditiva y libros, separado de un inflable de túneles que se ve al fondo, luz suave de tarde, sin personas en primer plano](/img/blog/fiesta-infantil-inclusiva-ninos-con-autismo/rincon-tranquilo-con-tipi-audifonos-y-libros.avif "Una zona tranquila lejos del motor y la música es una opción para cualquier niño que necesite descansar")
 
 ## ¿Cómo armar una zona tranquila?
 

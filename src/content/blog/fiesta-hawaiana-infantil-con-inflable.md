@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-hawaiana-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-hawaiana-infantil-con-inflable/mesa-hawaiana-con-collares-florales-e-inflable-tropical.avif"
 heroImageAlt: "Fiesta hawaiana infantil en un jardín de Coyoacán: guirnaldas de hojas de palma, flores de papel de colores, collares de flores sobre una mesa con mantel verde y un inflable verde con palmeras al fondo, luz de mediodía bajo un toldo blanco"
 intro:
   - "La fiesta hawaiana es de las temáticas más fáciles de armar: colores vivos, flores, palmas y juegos que no piden material caro. Funciona igual para un cumpleaños de 4 años que para uno de 10, y se presta para hacerla en jardín, patio o terraza."
@@ -96,8 +96,8 @@ Aquí la decoración va despacio. El inflable ya es el elemento más colorido de
 | Faldón de rafia o papel | 1 por mesa larga | Mesa principal y de comida | Fíjalo con cinta doble cara |
 | Manteles de colores | 1 por mesa | Mesas de invitados | Verde, turquesa o estampado de hojas |
 
-![Mesa principal de una fiesta hawaiana infantil en una terraza de la Ciudad de México: mantel verde, faldón de rafia, piñas naturales como centro, flores de papel rosas y amarillas en un panel blanco y una canasta con collares de flores, sin personas, luz suave de mediodía](/img/blog/fiesta-hawaiana-infantil-con-inflable/escena-1.avif "Piñas naturales, flores de papel y una canasta de collares: la mesa hawaiana se arma con poco y se reconoce de lejos")
-![Jardín de una casa en Tlalpan con un toldo blanco sobre mesas infantiles con manteles verdes, vitroleros con aguas de sandía y piña, gorras de paja sobre las sillas y un inflable verde con palmeras al fondo, niños fuera de foco, luz de tarde](/img/blog/fiesta-hawaiana-infantil-con-inflable/escena-2.avif "Toldo, aguas frescas y el inflable al fondo: la fiesta hawaiana se organiza alrededor de la sombra y de la isla")
+![Mesa principal de una fiesta hawaiana infantil en una terraza de la Ciudad de México: mantel verde, faldón de rafia, piñas naturales como centro, flores de papel rosas y amarillas en un panel blanco y una canasta con collares de flores, sin personas, luz suave de mediodía](/img/blog/fiesta-hawaiana-infantil-con-inflable/mesa-hawaiana-con-frutas-flores-y-faldon-tropical.avif "Piñas naturales, flores de papel y una canasta de collares: la mesa hawaiana se arma con poco y se reconoce de lejos")
+![Jardín de una casa en Tlalpan con un toldo blanco sobre mesas infantiles con manteles verdes, vitroleros con aguas de sandía y piña, gorras de paja sobre las sillas y un inflable verde con palmeras al fondo, niños fuera de foco, luz de tarde](/img/blog/fiesta-hawaiana-infantil-con-inflable/fiesta-hawaiana-con-aguas-frescas-y-sombreros.avif "Toldo, aguas frescas y el inflable al fondo: la fiesta hawaiana se organiza alrededor de la sombra y de la isla")
 
 ## ¿Qué juegos hacer en una fiesta hawaiana infantil?
 

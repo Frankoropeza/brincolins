@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/brincolin-vs-otras-alternativas-fiesta-infantil/portada.avif"
+heroImage: "/img/blog/brincolin-vs-otras-alternativas-fiesta-infantil/patio-para-fiesta-infantil-con-pinata-de-estrella.avif"
 heroImageAlt: "Patio de una casa preparado para fiesta infantil con mesas, sillas y espacio libre para el entretenimiento"
 intro:
   - "Cuando organizas una fiesta infantil en CDMX, el entretenimiento es la decisión que define el evento y buena parte del presupuesto. Las opciones típicas son rentar un **brincolín o inflable**, contratar un **payaso o show infantil**, rentar **camas elásticas o trampolines**, o llevar la fiesta a un **salón de juegos**. Cada una tiene ventajas reales y costos muy distintos."
@@ -98,7 +98,7 @@ Ejemplo de cuenta: un Gusanitos ($1,600) más la mesa infantil ($550) suman $2,1
 
 Si el presupuesto es el límite principal, revisa la guía de [fiesta infantil con poco presupuesto](/blog/fiesta-infantil-con-poco-presupuesto-cdmx/), donde repartimos el gasto por prioridades, o el desglose de [cuánto cuesta una fiesta infantil en CDMX](/blog/cuanto-cuesta-una-fiesta-infantil-cdmx-presupuesto/).
 
-![Mesa con libreta, calculadora y lista de invitados junto a la ventana de una casa, con un patio preparado al fondo](/img/blog/brincolin-vs-otras-alternativas-fiesta-infantil/escena-1.avif "Antes de cotizar, suma horas cubiertas, traslado y número de niños")
+![Mesa con libreta, calculadora y lista de invitados junto a la ventana de una casa, con un patio preparado al fondo](/img/blog/brincolin-vs-otras-alternativas-fiesta-infantil/libreta-y-calculadora-en-mesa-junto-al-patio.avif "Antes de cotizar, suma horas cubiertas, traslado y número de niños")
 ![Inflable Dragones Rojos instalado en el área verde común de una privada](/img/inflables/dragones-rojos/dragones-rojos-privada-condominio.avif "Dragones Rojos en el área común de una privada")
 
 ## ¿Qué preguntas te ayudan a decidir en diez minutos?

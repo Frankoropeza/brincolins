@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Castillo Baby"
 author: "Equipo BRINCOLINS"
 readTime: "17 min"
-heroImage: "/img/blog/inflable-para-departamento-altura-techo-cdmx/portada.avif"
+heroImage: "/img/blog/inflable-para-departamento-altura-techo-cdmx/sala-despejada-con-sillones-y-cinta-metrica.avif"
 heroImageAlt: "Sala de un departamento en la Ciudad de México con los sillones recorridos y una cinta métrica apoyada en la pared"
 galleryImages:
   - "/img/inflables/mini-castillo/mini-castillo-interior-fiesta.avif"
@@ -147,8 +147,8 @@ Si tienes un candil colgante, te baja la altura justo donde más estorba: en el 
 
 Aunque esté apagado, las aspas ocupan espacio. Mide hasta la punta más baja, déjalo apagado y desconectado durante todo el evento y, si la medida no da, cambia el lugar.
 
-![Persona de espaldas midiendo con flexómetro la altura bajo una trabe en la sala de un departamento](/img/blog/inflable-para-departamento-altura-techo-cdmx/escena-1.avif "La medida útil es la del punto más bajo: trabes, candiles y aspas del ventilador.")
-![Elevador de servicio abierto en el vestíbulo de un edificio de departamentos, con pasillo despejado hacia la salida](/img/blog/inflable-para-departamento-altura-techo-cdmx/escena-2.avif "Piso, elevador y escaleras: los datos que definen la maniobra de subida.")
+![Persona de espaldas midiendo con flexómetro la altura bajo una trabe en la sala de un departamento](/img/blog/inflable-para-departamento-altura-techo-cdmx/medicion-de-altura-bajo-trabe-con-flexometro.avif "La medida útil es la del punto más bajo: trabes, candiles y aspas del ventilador.")
+![Elevador de servicio abierto en el vestíbulo de un edificio de departamentos, con pasillo despejado hacia la salida](/img/blog/inflable-para-departamento-altura-techo-cdmx/elevador-abierto-en-pasillo-de-edificio.avif "Piso, elevador y escaleras: los datos que definen la maniobra de subida.")
 
 ### Paso 3: manda el dato con foto
 

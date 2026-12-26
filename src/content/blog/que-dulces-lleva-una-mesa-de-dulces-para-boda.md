@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "boda"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/que-dulces-lleva-una-mesa-de-dulces-para-boda/portada.avif"
+heroImage: "/img/blog/que-dulces-lleva-una-mesa-de-dulces-para-boda/mesa-de-dulces-para-boda-con-flores-blancas.avif"
 heroImageAlt: "Mesa de dulces para boda en un salón de Polanco con los dulces que lleva: bomboneras de cristal con almendras confitadas, peladillas, gomitas blancas y malvaviscos, cake stands con macarons y mini pasteles, backdrop floral blanco y champagne, luz cálida de noche, encuadre frontal a media altura"
 intro:
   - "Al planear una mesa de dulces para boda, la primera pregunta casi siempre es la misma: qué dulces van y cuántos. La segunda llega después, cuando ya está todo contratado: a qué hora se abre, qué pasa con lo que sobra y cómo evitar que los niños la vacíen antes del brindis."
@@ -80,8 +80,8 @@ En una boda, la mesa de dulces casi siempre lleva algo de repostería, porque lo
 
 El nivel Premium de la mesa de boda incluye macarons, mini pasteles y repostería fina. El Luxury suma chocolates importados y una mesa de postres gourmet complementaria. Si tu idea es una barra de repostería completa, separada de los dulces, la guía de [mesa de postres para boda](/blog/mesa-de-postres-para-boda/) explica qué postres poner y en qué momento.
 
-![Detalle de los dulces de una mesa de boda: bomboneras de cristal tallado con peladillas doradas y almendras confitadas blancas, macarons color champagne en un cake stand, trufas de chocolate envueltas en papel dorado, galletas con monograma, ramitas de eucalipto, luz cálida de salón en CDMX, encuadre cercano en diagonal](/img/blog/que-dulces-lleva-una-mesa-de-dulces-para-boda/escena-1.avif "Confitados, macarons y trufas en la paleta de la boda")
-![Mesa de dulces de boda en blanco y champagne bajo carpa en un jardín del Estado de México, con cajitas para llevar a un costado, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de tarde, encuadre abierto](/img/blog/que-dulces-lleva-una-mesa-de-dulces-para-boda/escena-2.avif "Mesa con cajitas y, lejos, la zona infantil")
+![Detalle de los dulces de una mesa de boda: bomboneras de cristal tallado con peladillas doradas y almendras confitadas blancas, macarons color champagne en un cake stand, trufas de chocolate envueltas en papel dorado, galletas con monograma, ramitas de eucalipto, luz cálida de salón en CDMX, encuadre cercano en diagonal](/img/blog/que-dulces-lleva-una-mesa-de-dulces-para-boda/dulces-de-boda-con-chocolates-dorados-y-macarons.avif "Confitados, macarons y trufas en la paleta de la boda")
+![Mesa de dulces de boda en blanco y champagne bajo carpa en un jardín del Estado de México, con cajitas para llevar a un costado, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de tarde, encuadre abierto](/img/blog/que-dulces-lleva-una-mesa-de-dulces-para-boda/mesa-de-dulces-para-boda-con-inflable-blanco.avif "Mesa con cajitas y, lejos, la zona infantil")
 
 ## ¿Cuántos dulces para una mesa de dulces de boda de 100 personas?
 

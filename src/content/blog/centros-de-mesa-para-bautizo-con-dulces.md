@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "bautizo"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/centros-de-mesa-para-bautizo-con-dulces/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-para-bautizo-con-dulces/centro-de-mesa-para-bautizo-con-peladillas.avif"
 heroImageAlt: "Centro de mesa para bautizo con dulces sobre una mesa redonda con mantel blanco en un salón con luz natural: copa baja de cristal con peladillas blancas, ramita de olivo y diez frasquitos con moño rodeándola, platos y copas puestos alrededor, encuadre en diagonal desde arriba"
 intro:
   - "Los centros de mesa son lo que cada invitado tiene enfrente durante toda la comida del bautizo. Si son muy altos, nadie se ve las caras; si son flores que se marchitan, terminan en la basura. Con dulces se resuelven las dos cosas: decoran la mesa y, al final, cada quien se lleva algo a casa."
@@ -108,8 +108,8 @@ Para los **centros de mesa para bautizo de niña con dulces**: cajitas transpare
 | Charola con velas LED | 10 a 15 cm | Sí | Depende del dulce |
 | Macarons en caja | 8 a 10 cm por caja | Sí | Mejor en interior |
 
-![Detalle de centro de mesa para bautizo con dulces sobre mantel blanco: cajitas transparentes con macarons rosa palo y peladillas blancas, acomodadas en círculo alrededor de un florero bajo con flores blancas, servilleta de lino y copa al lado, luz natural de ventana, encuadre cerrado sin personas](/img/blog/centros-de-mesa-para-bautizo-con-dulces/escena-1.avif "Cajitas individuales alrededor de un florero bajo: decoran la mesa y cada invitado se lleva una")
-![Salón de eventos con luz cálida y mesas redondas vestidas de blanco con centros bajos de dulces; al fondo, en una esquina despejada, el inflable Castillo Baby, pequeño y de colores, con rampa de entrada, instalado bajo techo, niños pequeños de espaldas, encuadre amplio](/img/blog/centros-de-mesa-para-bautizo-con-dulces/escena-2.avif "Centros bajos en las mesas y la zona de los más chicos en una esquina del mismo salón")
+![Detalle de centro de mesa para bautizo con dulces sobre mantel blanco: cajitas transparentes con macarons rosa palo y peladillas blancas, acomodadas en círculo alrededor de un florero bajo con flores blancas, servilleta de lino y copa al lado, luz natural de ventana, encuadre cerrado sin personas](/img/blog/centros-de-mesa-para-bautizo-con-dulces/macarrones-rosas-y-peladillas-con-flores-blancas.avif "Cajitas individuales alrededor de un florero bajo: decoran la mesa y cada invitado se lleva una")
+![Salón de eventos con luz cálida y mesas redondas vestidas de blanco con centros bajos de dulces; al fondo, en una esquina despejada, el inflable Castillo Baby, pequeño y de colores, con rampa de entrada, instalado bajo techo, niños pequeños de espaldas, encuadre amplio](/img/blog/centros-de-mesa-para-bautizo-con-dulces/mesa-de-dulces-con-castillo-inflable-bajo-techo.avif "Centros bajos en las mesas y la zona de los más chicos en una esquina del mismo salón")
 
 ## ¿Cuántos centros de mesa con dulces se necesitan?
 

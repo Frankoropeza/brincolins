@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-donas-y-cupcakes"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/cupcakes-de-cumpleanos/portada.avif"
+heroImage: "/img/blog/cupcakes-de-cumpleanos/cupcakes-rojos-y-blancos-en-base-escalonada.avif"
 heroImageAlt: "Cupcakes de cumpleaños decorados en una base escalonada de tres pisos sobre mesa con mantel blanco, con buttercream rojo y blanco y estrellas de azúcar doradas, en el jardín de una casa en Tlalpan a la sombra de un árbol, luz de tarde, encuadre a la altura de la mesa"
 intro:
   - "Los cupcakes de cumpleaños resuelven varias cosas a la vez: se reparten sin cuchillo, cada niño tiene el suyo y se decoran con los colores de la fiesta. Pero también tienen sus trampas: el buttercream se derrite al sol, el fondant suda con la humedad y una caja mal acomodada llega al salón con la mitad aplastados."
@@ -77,8 +77,8 @@ Algunas ideas para que la mesa se vea pensada:
 - **Liga con el inflable.** Si rentas los Dragones Rojos, un betún rojo con llamas amarillas amarra la mesa con el inflable en las fotos. Con el Castillo de Princesas, rosa y un toque de turquesa.
 - **Personajes con licencia, como paleta.** Mucha gente pide cupcakes de algún personaje conocido. Se pueden resolver los colores y las formas que lo evocan; los productos con licencia oficial no se prometen.
 
-![Detalle de cupcakes decorados sobre charola de madera clara en un salón con luz de ventana: buttercream rojo en remolino con llamas de fondant amarillo, otros con betún chocolate y escudos dorados, y mini cupcakes con chispas rojas, fondo crema desenfocado, encuadre cerrado a 45 grados](/img/blog/cupcakes-de-cumpleanos/escena-1.avif "Dos colores de betún y un solo elemento decorativo repetido: así se ve ordenada la mesa")
-![Jardín de una casa en la Ciudad de México con una mesa de cupcakes y donas bajo una carpa blanca y, a varios metros al fondo, el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla integrada y mallas laterales, sobre pasto, sin personas, luz de tarde](/img/blog/cupcakes-de-cumpleanos/escena-2.avif "La mesa bajo la carpa y el inflable a varios metros, cada uno con su espacio")
+![Detalle de cupcakes decorados sobre charola de madera clara en un salón con luz de ventana: buttercream rojo en remolino con llamas de fondant amarillo, otros con betún chocolate y escudos dorados, y mini cupcakes con chispas rojas, fondo crema desenfocado, encuadre cerrado a 45 grados](/img/blog/cupcakes-de-cumpleanos/cupcakes-con-betun-rojo-y-llamas-de-fondant.avif "Dos colores de betún y un solo elemento decorativo repetido: así se ve ordenada la mesa")
+![Jardín de una casa en la Ciudad de México con una mesa de cupcakes y donas bajo una carpa blanca y, a varios metros al fondo, el inflable Dragones Rojos con sus dos dragones rojos, resbaladilla integrada y mallas laterales, sobre pasto, sin personas, luz de tarde](/img/blog/cupcakes-de-cumpleanos/mesa-con-cupcakes-donas-y-brincolin-en-jardin.avif "La mesa bajo la carpa y el inflable a varios metros, cada uno con su espacio")
 
 ## ¿Buttercream o fondant para cupcakes decorados?
 

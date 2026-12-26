@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/pijamada-infantil-con-inflable-ideas/portada.avif"
+heroImage: "/img/blog/pijamada-infantil-con-inflable-ideas/pijamada-con-bolsas-de-dormir-y-tienda-iluminada.avif"
 heroImageAlt: "Pijamada infantil en una casa de la Ciudad de México: sala con bolsas de dormir en fila, cojines, una tienda de tela y luces cálidas, por la ventana se ve un inflable en el jardín al atardecer, niños de espaldas"
 intro:
   - "La pijamada es de los planes que más emocionan entre los 6 y los 12 años: dormir fuera de casa, con amigos, y desvelarse un poco. También es de los que más preguntas generan entre las familias invitadas, porque implica cena, noche y desayuno con niños ajenos."
@@ -170,8 +170,8 @@ Cuando el inflable se recoge, la fiesta baja de ritmo. Estas ideas para pijamada
 
 Si quieres que la noche tenga temática, la [fiesta neón infantil con pulseras luminosas](/blog/fiesta-neon-infantil-con-inflable/) combina bien con una pijamada de 9 a 12 años: brillo después de que se recoge el inflable, nunca dentro de él. Para una festejada a la que le gustan los esmaltes y las mascarillas, la [fiesta spa para niñas con inflable](/blog/fiesta-spa-para-ninas-con-inflable/) explica cómo ordenar las estaciones spa con un bloque de brinco.
 
-![Sala de una casa en Coyoacán de noche: fuerte de cobijas hecho con sábanas blancas y pinzas sobre sillas, linternas encendidas, cojines y una pantalla de televisión fuera de foco, niños en pijama de espaldas](/img/blog/pijamada-infantil-con-inflable-ideas/escena-1.avif "Un fuerte de cobijas es actividad y cama a la vez: la mejor transición entre la tarde de inflable y la hora de dormir")
-![Jardín de una casa en el Estado de México al atardecer con un inflable de colores, una mesa con jarras de agua y vasos, mochilas de colores sobre una banca y luz dorada, niños fuera de foco al fondo](/img/blog/pijamada-infantil-con-inflable-ideas/escena-2.avif "La tarde de inflable va primero: con la energía gastada, la noche de pijamada es más tranquila")
+![Sala de una casa en Coyoacán de noche: fuerte de cobijas hecho con sábanas blancas y pinzas sobre sillas, linternas encendidas, cojines y una pantalla de televisión fuera de foco, niños en pijama de espaldas](/img/blog/pijamada-infantil-con-inflable-ideas/pijamada-infantil-en-casita-de-sabanas.avif "Un fuerte de cobijas es actividad y cama a la vez: la mejor transición entre la tarde de inflable y la hora de dormir")
+![Jardín de una casa en el Estado de México al atardecer con un inflable de colores, una mesa con jarras de agua y vasos, mochilas de colores sobre una banca y luz dorada, niños fuera de foco al fondo](/img/blog/pijamada-infantil-con-inflable-ideas/tunel-inflable-arcoiris-y-mochilas-en-jardin.avif "La tarde de inflable va primero: con la energía gastada, la noche de pijamada es más tranquila")
 
 ## ¿Qué dar de cenar y de desayunar en una pijamada?
 

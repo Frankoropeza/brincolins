@@ -135,7 +135,7 @@ Con esas respuestas, la cotización sale lista para el trámite interno y el dí
 
 Los eventos de empresa casi siempre se hacen en estacionamiento, explanada o cancha, no en jardín. Eso cambia el anclaje: sobre concreto o asfalto se usan contrapesos en lugar de estacas, y el piso debe estar libre de topes, rejillas y aceite. La guía para [instalar un inflable en explanada, cancha o estacionamiento](/blog/instalar-inflable-en-explanada-cancha-estacionamiento/) explica qué revisar en cada superficie y cuánto espacio dejar para la fila.
 
-![Explanada de concreto de un corporativo preparada para un family day, con conos, mesas plegables y una carpa de sombra](/img/blog/inflables-para-adultos-eventos-corporativos/escena-1.avif "Explanada despejada, contactos ubicados y fila delimitada antes de que lleguen las familias.")
+![Explanada de concreto de un corporativo preparada para un family day, con conos, mesas plegables y una carpa de sombra](/img/blog/inflables-para-adultos-eventos-corporativos/carpa-con-mesas-y-conos-en-explanada-corporativa.avif "Explanada despejada, contactos ubicados y fila delimitada antes de que lleguen las familias.")
 ![Inflable Extremo instalado en el patio de una escuela para la kermés](/img/inflables/extremo/extremo-kermes-escolar.avif "Extremo en una kermés escolar")
 
 ## ¿Cómo se arma una competencia en el circuito Extremo?

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-quesos"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/tabla-de-quesos-y-carnes-frias/portada.avif"
+heroImage: "/img/blog/tabla-de-quesos-y-carnes-frias/tabla-de-quesos-y-carnes-frias-bajo-jacaranda.avif"
 heroImageAlt: "Tabla de quesos y carnes frías sobre una mesa larga de madera en un jardín de Coyoacán: cuñas de manchego, brie entero, rodajas de salami y jamón serrano doblado, baguette en rebanadas, uvas e higos, luz suave de tarde bajo una jacaranda, encuadre a tres cuartos"
 intro:
   - "En una fiesta con niños e inflable, los adultos pasan horas de pie platicando junto al jardín. Si no hay nada que picar hasta la comida, la espera se hace larga; si la botana es pesada, nadie llega con hambre al plato fuerte. La tabla de quesos y carnes frías resuelve ese hueco, siempre que esté bien calculada y bien montada."
@@ -109,8 +109,8 @@ Cómo ajustar el cálculo:
 
 En una mesa profesional este cálculo no lo haces tú. La guía de la página del servicio lo dice así: el volumen depende de si la mesa es la botana o si hay cena después, y se ajusta al cotizar. Los niveles van de 30 a 50, de 50 a 100 y de más de 100 personas.
 
-![Detalle de una tabla de carnes frías y quesos sobre mármol blanco en una terraza de la Ciudad de México: jamón serrano doblado en abanico, rodajas de chorizo y salami, cubos de chihuahua, cuña de manchego, nueces y uvas, luz de mediodía filtrada, encuadre cenital](/img/blog/tabla-de-quesos-y-carnes-frias/escena-1.avif "Carnes frías dobladas y quesos en piezas de un bocado: la tabla se sirve sola y no se reseca")
-![Jardín amplio en el Estado de México con una mesa de quesos y carnes frías bajo carpa blanca, tablas de madera a distintas alturas y, al fondo a varios metros, el inflable Extremo con pista de obstáculos y tobogán doble, niños de espaldas desenfocados, luz de tarde](/img/blog/tabla-de-quesos-y-carnes-frias/escena-2.avif "La mesa a la sombra y el inflable a varios metros: los adultos pican y los niños brincan sin cruzarse")
+![Detalle de una tabla de carnes frías y quesos sobre mármol blanco en una terraza de la Ciudad de México: jamón serrano doblado en abanico, rodajas de chorizo y salami, cubos de chihuahua, cuña de manchego, nueces y uvas, luz de mediodía filtrada, encuadre cenital](/img/blog/tabla-de-quesos-y-carnes-frias/tabla-de-carnes-frias-con-quesos-y-uvas.avif "Carnes frías dobladas y quesos en piezas de un bocado: la tabla se sirve sola y no se reseca")
+![Jardín amplio en el Estado de México con una mesa de quesos y carnes frías bajo carpa blanca, tablas de madera a distintas alturas y, al fondo a varios metros, el inflable Extremo con pista de obstáculos y tobogán doble, niños de espaldas desenfocados, luz de tarde](/img/blog/tabla-de-quesos-y-carnes-frias/mesa-de-carnes-frias-con-inflable-al-fondo.avif "La mesa a la sombra y el inflable a varios metros: los adultos pican y los niños brincan sin cruzarse")
 
 ## ¿Cómo montar una tabla de quesos y carnes frías paso a paso?
 

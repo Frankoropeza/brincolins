@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-dulces-mexicanos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/centros-de-mesa-mexicanos-con-dulces/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-mexicanos-con-dulces/centro-de-mesa-mexicano-con-dulces-y-flores.avif"
 heroImageAlt: "Centros de mesa mexicanos con dulces en un jardín de Metepec: mesas redondas con mantel blanco, cada una con una cazuela de barro llena de cocadas, jamoncillos y tamarindos envueltos, rodeada de flores de papel y una tira de papel picado, luz suave de tarde, encuadre amplio a la altura de las sillas"
 intro:
   - "Ya decidiste que la fiesta lleva temática mexicana y quieres que cada mesa de invitados tenga su centro con dulces. Pero no sabes si usar cazuelas o canastas, de qué tamaño, cuántos poner en una mesa larga ni si es seguro poner el dulce directo en el barro."
@@ -98,8 +98,8 @@ Una mesa con cazuelas de barro con dulces puede ser el centro de mesa de cada in
 5. **Decora el contorno** con flores de papel o una tira de papel picado debajo. Sin velas junto al papel.
 6. **Para la mesa principal**, juega con alturas: cazuelas grandes atrás sobre huacales volteados, medianas al centro y chicas adelante.
 
-![Detalle de una cazuela de barro forrada con hoja de maíz en una terraza de la Ciudad de México, llena de cocadas en capacillo, glorias en celofán rojo, jamoncillo de pepita verde y tamarindos envueltos, con flores de papel rosa mexicano alrededor, luz natural de sombra, toma cenital cercana, sin personas](/img/blog/centros-de-mesa-mexicanos-con-dulces/escena-1.avif "Forrar con hoja de maíz protege el dulce y le da el toque de mercado")
-![Patio grande de una casa en el Estado de México con mesas redondas y centros de cazuela de barro con dulces, papel picado colgado, y a varios metros al fondo el inflable Jungla verde con dinosaurios y palmeras sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/centros-de-mesa-mexicanos-con-dulces/escena-2.avif "Los centros en las mesas de invitados y el inflable Jungla al fondo, lejos del paso")
+![Detalle de una cazuela de barro forrada con hoja de maíz en una terraza de la Ciudad de México, llena de cocadas en capacillo, glorias en celofán rojo, jamoncillo de pepita verde y tamarindos envueltos, con flores de papel rosa mexicano alrededor, luz natural de sombra, toma cenital cercana, sin personas](/img/blog/centros-de-mesa-mexicanos-con-dulces/cazuela-de-dulces-mexicanos-con-cocadas.avif "Forrar con hoja de maíz protege el dulce y le da el toque de mercado")
+![Patio grande de una casa en el Estado de México con mesas redondas y centros de cazuela de barro con dulces, papel picado colgado, y a varios metros al fondo el inflable Jungla verde con dinosaurios y palmeras sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/centros-de-mesa-mexicanos-con-dulces/dulces-mexicanos-en-cazuelas-con-inflable-selvatico.avif "Los centros en las mesas de invitados y el inflable Jungla al fondo, lejos del paso")
 
 Si tu fiesta es en el Valle de Toluca, Metepec es conocido por su alfarería y es buen lugar para conseguir cazuelas y figuras de barro; revisa la [renta de inflables en Metepec](/cobertura/metepec/) para coordinar el inflable el mismo día.
 

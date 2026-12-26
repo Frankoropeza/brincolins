@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/dia-de-reyes-fiesta-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/dia-de-reyes-fiesta-infantil-con-inflable/mesa-con-rosca-de-reyes-chocolate-e-inflable.avif"
 heroImageAlt: "Mesa familiar con rosca de Reyes, tazas de chocolate y coronas de papel en el patio de una casa, con un inflable al fondo"
 intro:
   - "El 6 de enero en México tiene su propio ritmo: juguetes en la mañana, rosca en la tarde y una familia que se junta después de las vacaciones. Es una buena excusa para reunir a primos y amigos con un inflable."
@@ -102,7 +102,7 @@ La rosca es el momento central de la tarde, y conviene que tenga su propio espac
 
 Y la tradición manda: a quien le salga el muñeco le toca invitar los tamales el 2 de febrero, Día de la Candelaria. Es una buena excusa para cerrar la fiesta con risas y para que los adultos ya tengan su siguiente reunión.
 
-![Mesa con rosca de Reyes partida, tazas de chocolate caliente y coronas de papel, colocada lejos de la zona de juego en un patio](/img/blog/dia-de-reyes-fiesta-infantil-con-inflable/escena-1.avif "La rosca tiene su propia mesa, lejos del inflable, durante la pausa del juego")
+![Mesa con rosca de Reyes partida, tazas de chocolate caliente y coronas de papel, colocada lejos de la zona de juego en un patio](/img/blog/dia-de-reyes-fiesta-infantil-con-inflable/rosca-de-reyes-partida-con-tazas-y-coronas.avif "La rosca tiene su propia mesa, lejos del inflable, durante la pausa del juego")
 ![Inflable Dragones Rojos instalado en el jardín de una casa en CDMX](/img/inflables/dragones-rojos/dragones-rojos-jardin-casa.avif "Dragones Rojos en el jardín de una casa")
 
 ## ¿Qué actividades de Reyes funcionan junto al inflable?

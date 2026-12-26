@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "cumpleanos-infantil"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-dulces-para-cumpleanos-adultos/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-cumpleanos-adultos/mesa-de-chocolates-y-obleas-en-terraza.avif"
 heroImageAlt: "Mesa de dulces para cumpleaños de adultos en una terraza de Polanco al atardecer: mantel negro, chocolates oscuros en cajas abiertas, trufas en cake stand dorado, cocadas, jamoncillos y obleas en charolas de barro, velas encendidas y flores blancas, luz cálida, encuadre a tres cuartos"
 intro:
   - "En muchos cumpleaños de adultos hay niños: los hijos de los amigos, los sobrinos, los nietos. Y casi siempre pasa lo mismo: los adultos no terminan una conversación porque alguien tiene que ir a ver qué hacen los niños, y la mesa de dulces, pensada para los grandes, termina saqueada por los chicos en la primera hora."
@@ -79,8 +79,8 @@ Si además quieres una mesa salada de quesos y carnes frías junto a la de dulce
 
 La paleta y el motivo cambian según el festejado. Las ideas de abajo son puntos de partida; lo que manda es su gusto.
 
-![Detalle de una mesa de dulces para adultos sobre mantel negro en un salón de Miguel Hidalgo: trufas oscuras en cake stand dorado, cocadas y jamoncillos en charola de barro, tamarindos enchilados en frasco de cristal y pretzels cubiertos de chocolate en vasitos, luz cálida lateral, plano cerrado](/img/blog/mesa-de-dulces-para-cumpleanos-adultos/escena-1.avif "Chocolates finos y dulces mexicanos: la base de una mesa para grandes")
-![Mesa de dulces para cumpleaños de adultos en negro y dorado a la sombra de una pérgola en un jardín de Cuajimalpa, y al fondo, separado por varios metros de pasto, el inflable Extremo, un circuito largo de obstáculos con tobogán doble y doble carril, niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-para-cumpleanos-adultos/escena-2.avif "La zona infantil a la vista, pero lejos de la mesa de los adultos")
+![Detalle de una mesa de dulces para adultos sobre mantel negro en un salón de Miguel Hidalgo: trufas oscuras en cake stand dorado, cocadas y jamoncillos en charola de barro, tamarindos enchilados en frasco de cristal y pretzels cubiertos de chocolate en vasitos, luz cálida lateral, plano cerrado](/img/blog/mesa-de-dulces-para-cumpleanos-adultos/trufas-cocadas-y-jamoncillos-sobre-mantel-negro.avif "Chocolates finos y dulces mexicanos: la base de una mesa para grandes")
+![Mesa de dulces para cumpleaños de adultos en negro y dorado a la sombra de una pérgola en un jardín de Cuajimalpa, y al fondo, separado por varios metros de pasto, el inflable Extremo, un circuito largo de obstáculos con tobogán doble y doble carril, niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-para-cumpleanos-adultos/mesa-negra-de-postres-con-circuito-inflable.avif "La zona infantil a la vista, pero lejos de la mesa de los adultos")
 
 ### Mesa de dulces para cumpleaños de hombre
 

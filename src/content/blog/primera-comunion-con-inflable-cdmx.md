@@ -134,8 +134,8 @@ Los vestidos largos, con crinolina o cola, se enredan al brincar. Los sacos dan 
 
 Tienes una salida sencilla. Después de la foto, playera blanca y pantalón cómodo. El vestido se salva entero. Tu hija brinca a gusto. Si la prenda es heredada o delicada, ese cambio te ahorra un disgusto.
 
-![Canasta de mimbre con zapatos de niño y niña de vestir junto a una silla con un saco infantil colgado en el respaldo, sobre pasto](/img/blog/primera-comunion-con-inflable-cdmx/escena-2.avif "Zapatos en la canasta y el saco en la silla: así la ropa de fiesta llega entera a las fotos.")
-![Jardín de una casa en el Estado de México preparado para una recepción de primera comunión, con mesas de manteles blancos, centros de flores blancas y espacio libre de pasto al fondo](/img/blog/primera-comunion-con-inflable-cdmx/escena-1.avif "La mesa de honor en un extremo y el área de juego al otro, a la vista de los papás.")
+![Canasta de mimbre con zapatos de niño y niña de vestir junto a una silla con un saco infantil colgado en el respaldo, sobre pasto](/img/blog/primera-comunion-con-inflable-cdmx/canasta-con-zapatos-de-vestir-y-saco-infantil.avif "Zapatos en la canasta y el saco en la silla: así la ropa de fiesta llega entera a las fotos.")
+![Jardín de una casa en el Estado de México preparado para una recepción de primera comunión, con mesas de manteles blancos, centros de flores blancas y espacio libre de pasto al fondo](/img/blog/primera-comunion-con-inflable-cdmx/mesas-de-comunion-con-flores-blancas-en-jardin.avif "La mesa de honor en un extremo y el área de juego al otro, a la vista de los papás.")
 
 ### Zapatos de los invitados
 

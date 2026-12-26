@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-dulces-mexicanos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/dulces-mexicanos-antiguos/portada.avif"
+heroImage: "/img/blog/dulces-mexicanos-antiguos/mesa-de-dulces-mexicanos-con-merengues-rosas.avif"
 heroImageAlt: "Mesa de dulces mexicanos antiguos en el patio de una casa antigua de Coyoacán: charamuscas torcidas, muéganos, jamoncillos, trompadas de colores, merengues grandes y figuras de alfeñique en charolas de barro y vitroleros de vidrio, mantel de manta y papel picado, luz cálida de tarde"
 intro:
   - "Hay dulces que solo aparecen cuando alguien de la familia dice «esto lo vendían afuera de mi escuela»: la charamusca torcida, el muégano pegajoso, la trompada que se estiraba, el merengue rosa del tamaño de una mano. Cada vez se ven menos, y cuando los buscas para una fiesta no sabes dónde encontrarlos ni si aguantan en una mesa."
@@ -106,8 +106,8 @@ Para una mesa nostalgia importa saberlo, porque cambia cómo se presentan y cuá
 
 Una mesa nostalgia se arma con artesanales al centro y algún industrial clásico solo si hace falta completar. Lo importante es que se vean como se veían: a granel en vitroleros, en canastas de palma o envueltos en papel de china.
 
-![Detalle de dulces mexicanos artesanales sobre una mesa de madera en un patio de Tlalpan: charamuscas torcidas color ámbar, muéganos en bolsitas de celofán, jamoncillo de dos colores con nuez, merengues rosas grandes y pepitorias de colores en una canasta de palma, luz cálida lateral, toma cercana, sin personas](/img/blog/dulces-mexicanos-antiguos/escena-1.avif "Charamuscas, muéganos y jamoncillo: lo pegajoso va en bolsita y lo firme, a granel")
-![Jardín amplio de una casa en Cuajimalpa con una mesa nostalgia de dulces antiguos bajo una carpa blanca, vitroleros y papel picado, y a varios metros al fondo el inflable Castillo Blanco, blanco con torres, instalado sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/dulces-mexicanos-antiguos/escena-2.avif "Los adultos platican frente a la mesa y los niños brincan en el Castillo Blanco, cada quien en su zona")
+![Detalle de dulces mexicanos artesanales sobre una mesa de madera en un patio de Tlalpan: charamuscas torcidas color ámbar, muéganos en bolsitas de celofán, jamoncillo de dos colores con nuez, merengues rosas grandes y pepitorias de colores en una canasta de palma, luz cálida lateral, toma cercana, sin personas](/img/blog/dulces-mexicanos-antiguos/dulces-mexicanos-con-charamuscas-jamoncillos-y-merengues.avif "Charamuscas, muéganos y jamoncillo: lo pegajoso va en bolsita y lo firme, a granel")
+![Jardín amplio de una casa en Cuajimalpa con una mesa nostalgia de dulces antiguos bajo una carpa blanca, vitroleros y papel picado, y a varios metros al fondo el inflable Castillo Blanco, blanco con torres, instalado sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/dulces-mexicanos-antiguos/mesa-de-dulces-antiguos-con-castillo-inflable-blanco.avif "Los adultos platican frente a la mesa y los niños brincan en el Castillo Blanco, cada quien en su zona")
 
 ## ¿Dónde conseguir dulces mexicanos antiguos hoy?
 

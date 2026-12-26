@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "stand-para-pastel"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-pastel-decoracion/portada.avif"
+heroImage: "/img/blog/mesa-de-pastel-decoracion/mesa-de-pastel-con-arco-rosa-y-crema.avif"
 heroImageAlt: "Mesa de pastel decorada en el jardín de una casa en Iztapalapa: mantel blanco hasta el piso, pastel de dos pisos rosa y blanco sobre stand dorado, arco de globos en rosa y crema detrás, flores pequeñas a los lados, sombra de carpa, luz de tarde, encuadre frontal completo"
 intro:
   - "La mesa de pastel es el rincón donde termina la foto más importante de la fiesta. Puedes tener un pastel precioso y perderlo en una mesa plegable con mantel arrugado y la barda del patio de fondo; o tener un pastel sencillo que se ve de revista porque la mesa, la altura, el fondo y la luz están bien resueltos."
@@ -104,8 +104,8 @@ El stand tiene que corresponder a los pisos del pastel. Esta es la referencia qu
 
 Si en lugar de pastel de pisos usas una torre de cupcakes, la lógica de alturas es la misma. La guía de [pastel de cupcakes](/blog/pastel-de-cupcakes/) explica cómo armarlo y presentarlo.
 
-![Detalle de una mesa de pastel sencilla con mantel blanco hasta el piso, pastel de un piso con betún blanco y chispas de colores sobre stand de cristal al centro, y a los lados bases bajas con flores pequeñas y follaje, luz natural de ventana en un salón, encuadre a la altura de la mesa](/img/blog/mesa-de-pastel-decoracion/escena-1.avif "Tres alturas: el pastel arriba al centro, flores a media altura a los lados y follaje al frente")
-![Jardín en el oriente de la Ciudad de México con la mesa de pastel a la sombra de una carpa, arco de globos en rosa y crema, y a varios metros sobre el pasto el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/mesa-de-pastel-decoracion/escena-2.avif "La mesa del pastel lejos de la salida de la resbaladilla: el Castillo de Princesas se ve, pero no estorba")
+![Detalle de una mesa de pastel sencilla con mantel blanco hasta el piso, pastel de un piso con betún blanco y chispas de colores sobre stand de cristal al centro, y a los lados bases bajas con flores pequeñas y follaje, luz natural de ventana en un salón, encuadre a la altura de la mesa](/img/blog/mesa-de-pastel-decoracion/pastel-blanco-con-chispas-entre-arreglos-florales.avif "Tres alturas: el pastel arriba al centro, flores a media altura a los lados y follaje al frente")
+![Jardín en el oriente de la Ciudad de México con la mesa de pastel a la sombra de una carpa, arco de globos en rosa y crema, y a varios metros sobre el pasto el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/mesa-de-pastel-decoracion/mesa-con-globos-rosas-y-castillo-inflable.avif "La mesa del pastel lejos de la salida de la resbaladilla: el Castillo de Princesas se ve, pero no estorba")
 
 ## ¿Qué fondo poner detrás de la mesa de pastel?
 

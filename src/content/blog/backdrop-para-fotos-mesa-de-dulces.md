@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "pared-de-dulces"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/backdrop-para-fotos-mesa-de-dulces/portada.avif"
+heroImage: "/img/blog/backdrop-para-fotos-mesa-de-dulces/mesa-de-dulces-con-panel-redondo-rosa.avif"
 heroImageAlt: "Backdrop para fotos detrás de una mesa de dulces en un jardín de Tlalpan: panel redondo cubierto de tela rosa palo con guirnalda de globos en rosa, blanco y dorado, mesa con frascos de gomitas y malvaviscos al frente, luz suave de tarde, encuadre frontal sin personas ni texto"
 intro:
   - "Casi todas las fotos de la fiesta que se guardan se toman en el mismo lugar: frente a la mesa de dulces. Si detrás hay una barda con manchas, un tinaco o la puerta de la cocina, la foto se pierde aunque la mesa esté perfecta. El backdrop resuelve eso, y además le da a la mesa un marco que la hace ver terminada."
@@ -105,8 +105,8 @@ Si estás eligiendo el mueble, la guía de [carrito candy bar, mesa o pared](/bl
 
 En exterior, la prioridad es que no se caiga. Un backdrop alto en jardín actúa como vela con el viento: base ancha, lastre y, si se puede, sujeto a la pared.
 
-![Detalle de un backdrop de globos y follaje detrás de una mesa de dulces en un salón del Estado de México: guirnalda de globos en rosa, blanco y dorado de distintos tamaños sobre panel de hojas verdes, frascos de gomitas y malvaviscos en primer plano desenfocados, luz cálida lateral, sin texto](/img/blog/backdrop-para-fotos-mesa-de-dulces/escena-1.avif "Globos de varios tamaños sobre follaje: volumen y color detrás de la mesa")
-![Jardín de una casa en la Ciudad de México por la tarde: mesa de dulces rosa y blanco con backdrop de globos a la sombra, en diagonal, y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, niños de espaldas fuera de foco](/img/blog/backdrop-para-fotos-mesa-de-dulces/escena-2.avif "En diagonal, el inflable aparece al fondo de la foto sin estorbar la mesa")
+![Detalle de un backdrop de globos y follaje detrás de una mesa de dulces en un salón del Estado de México: guirnalda de globos en rosa, blanco y dorado de distintos tamaños sobre panel de hojas verdes, frascos de gomitas y malvaviscos en primer plano desenfocados, luz cálida lateral, sin texto](/img/blog/backdrop-para-fotos-mesa-de-dulces/fondo-de-follaje-con-globos-rosa-y-dorados.avif "Globos de varios tamaños sobre follaje: volumen y color detrás de la mesa")
+![Jardín de una casa en la Ciudad de México por la tarde: mesa de dulces rosa y blanco con backdrop de globos a la sombra, en diagonal, y a varios metros al fondo el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, niños de espaldas fuera de foco](/img/blog/backdrop-para-fotos-mesa-de-dulces/mesa-de-dulces-rosa-con-castillo-inflable.avif "En diagonal, el inflable aparece al fondo de la foto sin estorbar la mesa")
 
 ## ¿Cómo hacer un backdrop de globos que aguante la fiesta?
 

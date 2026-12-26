@@ -8,11 +8,11 @@ updatedDate: "2026-11-06"
 category: "Seguridad"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/seguridad-inflables-fiestas-infantiles/portada.avif"
+heroImage: "/img/blog/seguridad-inflables-fiestas-infantiles/revision-del-anclaje-de-brincolin-en-pasto.avif"
 heroImageAlt: "Adulto revisando el anclaje de un brincolín en un jardín antes de una fiesta infantil"
 galleryImages:
-  - "/img/blog/seguridad-inflables-fiestas-infantiles/img1.avif"
-  - "/img/blog/seguridad-inflables-fiestas-infantiles/img4.avif"
+  - "/img/blog/seguridad-inflables-fiestas-infantiles/juegos-inflables-con-banderines-en-jardin.avif"
+  - "/img/blog/seguridad-inflables-fiestas-infantiles/fiesta-en-jardin-con-inflables-y-mesas.avif"
 intro:
   - "La **seguridad en inflables** es lo que separa a un proveedor profesional de uno improvisado. En **BRINCOLINS** cada brincolín sale revisado y limpio. Llevamos más de 20 años operando en la **Ciudad de México y el Estado de México** sin incidentes graves, gracias a protocolos de anclaje, capacidad máxima y revisión después de cada uso."
   - "Esta guía es para papás que quieren estar tranquilos antes de que sus hijos suban al **brincolín**: qué revisar cuando llega el inflable, las 7 reglas de uso, cómo cuidar el motor y la corriente, cuándo desinflar por clima y cómo elegir un proveedor confiable en **CDMX**."
@@ -77,7 +77,7 @@ Comunícalas a los niños antes de empezar. Funcionan mejor si el adulto supervi
 6. **Sin comida ni bebidas adentro.** Hay riesgo de atragantamiento y además se mancha el vinilo.
 7. **Ante cualquier problema, desinflar.** Viento fuerte, lluvia o pérdida de presión: se sacan los niños y se espera.
 
-![Adulto de espaldas en la entrada de un brincolín supervisando a niños que se quitan los zapatos en un jardín](/img/blog/seguridad-inflables-fiestas-infantiles/escena-1.avif "La entrada es el mejor lugar para supervisar: desde ahí se controla quién sube y cuántos hay.")
+![Adulto de espaldas en la entrada de un brincolín supervisando a niños que se quitan los zapatos en un jardín](/img/blog/seguridad-inflables-fiestas-infantiles/adulto-frente-al-brincolin-con-zapatos-afuera.avif "La entrada es el mejor lugar para supervisar: desde ahí se controla quién sube y cuántos hay.")
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")
 
 ## ¿Cómo cambia la seguridad según el piso?

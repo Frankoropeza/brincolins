@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "pared-de-dulces"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/que-lleva-un-candy-bar/portada.avif"
+heroImage: "/img/blog/que-lleva-un-candy-bar/mesa-de-dulces-con-frascos-y-bolsitas.avif"
 heroImageAlt: "Candy bar completo en un jardín de Coyoacán a media tarde: frascos de vidrio con gomitas, malvaviscos y chocolates a distintas alturas sobre bases blancas, un letrero de madera sin texto legible, bolsitas de papel y cucharitas, paleta rosa y menta, luz suave, encuadre frontal a la altura de la mesa"
 intro:
   - "Cuando alguien dice candy bar, cada quien imagina algo distinto: una mesa con frascos, una pared con dispensadores o una charola de dulces junto al pastel. Por eso, al planear la fiesta, cuesta saber qué comprar, cuánto dulce calcular y qué cosas faltan hasta el día del evento, cuando ya no hay tiempo de ir por ellas."
@@ -112,8 +112,8 @@ Los dulces para candy bar se eligen por tres criterios: que se sirvan fácil con
 
 Para elegir por edad, temática y presupuesto, la guía de [golosinas para mesa de dulces en fiesta infantil](/blog/golosinas-para-mesa-de-dulces-fiesta-infantil/) tiene listas por tipo de dulce.
 
-![Detalle de un candy bar en una terraza de la Ciudad de México: frascos de vidrio de boca ancha con gomitas de colores, malvaviscos rosa y chocolates confitados, cucharitas metálicas apoyadas en cada frasco, bolsitas de papel kraft dobladas en una canasta, luz natural lateral, encuadre cerrado sin texto legible](/img/blog/que-lleva-un-candy-bar/escena-1.avif "Frascos de boca ancha y una cucharita por frasco: lo que hace que un candy bar sea de autoservicio")
-![Candy bar en un jardín del Estado de México a la sombra de un árbol, con frascos de dulces en tonos rosa y menta sobre una mesa con mantel blanco; a varios metros, al fondo, el inflable Castillo de Princesas en rosa y azul turquesa con sus torres y resbaladilla, niños desenfocados de espaldas](/img/blog/que-lleva-un-candy-bar/escena-2.avif "El candy bar a la sombra y el inflable a varios metros, cada uno con su espacio")
+![Detalle de un candy bar en una terraza de la Ciudad de México: frascos de vidrio de boca ancha con gomitas de colores, malvaviscos rosa y chocolates confitados, cucharitas metálicas apoyadas en cada frasco, bolsitas de papel kraft dobladas en una canasta, luz natural lateral, encuadre cerrado sin texto legible](/img/blog/que-lleva-un-candy-bar/frascos-con-gomitas-malvaviscos-y-chocolates.avif "Frascos de boca ancha y una cucharita por frasco: lo que hace que un candy bar sea de autoservicio")
+![Candy bar en un jardín del Estado de México a la sombra de un árbol, con frascos de dulces en tonos rosa y menta sobre una mesa con mantel blanco; a varios metros, al fondo, el inflable Castillo de Princesas en rosa y azul turquesa con sus torres y resbaladilla, niños desenfocados de espaldas](/img/blog/que-lleva-un-candy-bar/dulces-rosa-y-menta-con-castillo-inflable.avif "El candy bar a la sombra y el inflable a varios metros, cada uno con su espacio")
 
 ## ¿Qué lleva un candy bar infantil?
 

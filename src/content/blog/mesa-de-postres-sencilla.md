@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-postres"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-postres-sencilla/portada.avif"
+heroImage: "/img/blog/mesa-de-postres-sencilla/mesa-sencilla-con-cupcakes-brownies-y-macarons.avif"
 heroImageAlt: "Mesa de postres sencilla en la terraza de una casa en la Ciudad de México: cinco postres en blanco y rosa palo, cupcakes en cake stand alto, brownies en charola baja, macarons, tartaletas y galletas, mantel blanco liso y un florero con flores naturales, luz suave de tarde, encuadre frontal, sin personas"
 intro:
   - "Una mesa de postres no necesita veinte variedades ni un fondo de escenografía para verse bien. La mayoría de las mesas que se ven caras tienen pocas cosas, bien elegidas, en dos colores y a distintas alturas. Lo que las hace ver improvisadas suele ser lo contrario: demasiados postres, todos al mismo nivel y en todos los colores."
@@ -92,8 +92,8 @@ Si tienes que elegir dónde invertir, pon el dinero en las bases y en las flores
 
 La versión elegante también pide un poco más de cuidado con los postres: acabados lisos, betún bien aplicado, fruta cortada al momento y ninguna pieza rota a la vista. Si un macaron o una tartaleta salió imperfecta, no va a la mesa; va a la charola de reposición o a la cocina.
 
-![Detalle de una mesa de postres sencilla en un patio de Coyoacán: cupcakes blancos con betún rosa palo en un cake stand de tres pisos, brownies en cuadro sobre charola baja, tartaletas de fresa y galletas con inicial en papel encerado, flores blancas sueltas, luz natural lateral, toma cerrada, sin texto](/img/blog/mesa-de-postres-sencilla/escena-1.avif "Cinco postres, dos colores y tres alturas: la fórmula de una mesa sencilla que se ve cuidada")
-![Jardín en Tlalpan con la mesa de postres a la sombra de un árbol a la izquierda y, al fondo y a varios metros, el inflable Castillo de Princesas en rosa y azul turquesa con torres decorativas y resbaladilla, sobre el pasto, luz de tarde, niños de espaldas desenfocados](/img/blog/mesa-de-postres-sencilla/escena-2.avif "La mesa a la sombra y lejos de la resbaladilla: cada zona con su propia fila")
+![Detalle de una mesa de postres sencilla en un patio de Coyoacán: cupcakes blancos con betún rosa palo en un cake stand de tres pisos, brownies en cuadro sobre charola baja, tartaletas de fresa y galletas con inicial en papel encerado, flores blancas sueltas, luz natural lateral, toma cerrada, sin texto](/img/blog/mesa-de-postres-sencilla/torre-de-cupcakes-rosas-con-brownies-y-tartaletas.avif "Cinco postres, dos colores y tres alturas: la fórmula de una mesa sencilla que se ve cuidada")
+![Jardín en Tlalpan con la mesa de postres a la sombra de un árbol a la izquierda y, al fondo y a varios metros, el inflable Castillo de Princesas en rosa y azul turquesa con torres decorativas y resbaladilla, sobre el pasto, luz de tarde, niños de espaldas desenfocados](/img/blog/mesa-de-postres-sencilla/mesa-de-postres-en-jardin-con-inflable-rosa.avif "La mesa a la sombra y lejos de la resbaladilla: cada zona con su propia fila")
 
 ## ¿Cómo montar una mesa de postres sencilla paso a paso?
 

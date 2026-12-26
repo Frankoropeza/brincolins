@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "boda"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-para-boda-economica/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-boda-economica/mesa-de-boda-con-dulces-blancos-y-dorados.avif"
 heroImageAlt: "Mesa de dulces para boda económica en un salón sencillo de Naucalpan: mesa de 1.8 m con mantel blanco hasta el piso, seis bomboneras de cristal llenas de dulces blancos y dorados, un cake stand con galletas al centro, un arreglo de flores blancas, luz cálida de interior, encuadre frontal"
 intro:
   - "En una boda el presupuesto se reparte entre muchas cosas que parecen urgentes, y la mesa de dulces suele quedar al final de la lista. El riesgo es irse a los extremos: o se elimina, o se arma a última hora con bolsas del súper sobre un mantel que no llega al piso."
@@ -122,8 +122,8 @@ Almendras confitadas, gomitas, malvaviscos, merengues y dulces de leche llenan b
 
 Saca solo una parte al inicio y rellena por tandas. La mesa se ve completa toda la recepción y lo que no sale queda empacado.
 
-![Detalle de una mesa de dulces sencilla para boda: bomboneras de cristal llenas de almendras confitadas blancas, malvaviscos y gomitas doradas, cajas forradas con mantel blanco que dan altura, etiquetas pequeñas con iniciales doradas, luz cálida de salón en CDMX, encuadre cercano en diagonal, sin personas](/img/blog/mesa-de-dulces-para-boda-economica/escena-1.avif "Frascos llenos en dos colores: el recorte que no se nota")
-![Mesa de dulces sencilla para boda en blanco y dorado bajo una carpa en un jardín del Estado de México, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de tarde, encuadre abierto](/img/blog/mesa-de-dulces-para-boda-economica/escena-2.avif "La zona infantil, lejos de la mesa de dulces")
+![Detalle de una mesa de dulces sencilla para boda: bomboneras de cristal llenas de almendras confitadas blancas, malvaviscos y gomitas doradas, cajas forradas con mantel blanco que dan altura, etiquetas pequeñas con iniciales doradas, luz cálida de salón en CDMX, encuadre cercano en diagonal, sin personas](/img/blog/mesa-de-dulces-para-boda-economica/bomboneras-de-boda-con-almendras-y-malvaviscos.avif "Frascos llenos en dos colores: el recorte que no se nota")
+![Mesa de dulces sencilla para boda en blanco y dorado bajo una carpa en un jardín del Estado de México, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de tarde, encuadre abierto](/img/blog/mesa-de-dulces-para-boda-economica/mesa-dorada-de-boda-con-brincolin-blanco.avif "La zona infantil, lejos de la mesa de dulces")
 
 ## ¿Conviene combinarla con el pastel o con una mesa de postres?
 

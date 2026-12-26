@@ -209,7 +209,7 @@ Pagar el anticipo antes del permiso, reservar sólo la hora de la fiesta y no co
 - **No avisar a los vecinos del horario.** Un aviso a tiempo evita quejas a media fiesta.
 - **Dejar el inflable sin una persona adulta.** La supervisión desde fuera es obligatoria durante todo el evento.
 
-![Jardín común de una privada con caseta y calle interior al fondo, preparado para una fiesta infantil](/img/blog/fiesta-infantil-en-privada-o-condominio-cdmx/escena-1.avif "Con el permiso por escrito, la toma ubicada y los vecinos avisados, el área común queda lista para la fiesta.")
+![Jardín común de una privada con caseta y calle interior al fondo, preparado para una fiesta infantil](/img/blog/fiesta-infantil-en-privada-o-condominio-cdmx/jardin-comun-con-mesas-y-sillas-plegables.avif "Con el permiso por escrito, la toma ubicada y los vecinos avisados, el área común queda lista para la fiesta.")
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 
 Para los días previos y el clima, la [guía paso a paso de la fiesta en jardín](/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/) complementa esta lista. Si el festejado cumple 5, mira también [el plan de juegos y turnos para niños de 5 años](/blog/fiesta-de-5-anos-ideas-juegos-cdmx/). ¿Quieres resolver mesa y actividad con un solo proveedor? Revisa el [paquete fiesta de $2,800 con mesa y pintacaritas](/servicios/paquetes-de-fiesta/).

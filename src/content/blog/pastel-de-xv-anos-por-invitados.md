@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "stand-para-pastel"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/pastel-de-xv-anos-por-invitados/portada.avif"
+heroImage: "/img/blog/pastel-de-xv-anos-por-invitados/pastel-floral-de-cuatro-pisos-para-xv-anos.avif"
 heroImageAlt: "Pastel de XV años de cuatro pisos con betún blanco, flores de azúcar en rosa y dorado cayendo en cascada, sobre un stand con arco floral e iluminación cálida, en un salón de eventos del Estado de México por la noche, encuadre frontal a la altura del segundo piso"
 intro:
   - "El pastel de XV años es de los más grandes que se encargan para una fiesta familiar, porque la lista de invitados suele pasar de cien personas. Calcularlo mal sale caro en los dos sentidos: si falta, alguien se queda sin rebanada después del brindis; si sobra un piso entero, pagaste de más por algo que nadie comió."
@@ -80,8 +80,8 @@ El estilo debe seguir la paleta del vestido y la decoración. Estos son los que 
 
 Un consejo práctico: el pastel no tiene que repetir todos los elementos del vestido. Si el vestido ya lleva pedrería, flores y capa, el pastel luce más con uno solo de esos elementos.
 
-![Detalle de un pastel de XV años sencillo de tres pisos con betún blanco liso y una cascada de rosas de azúcar en rosa palo por un costado, sobre stand de cristal y dorado, fondo floral desenfocado, luz cálida de salón, encuadre de tres cuartos](/img/blog/pastel-de-xv-anos-por-invitados/escena-1.avif "Un solo elemento protagonista: la cascada de flores hace que un pastel sencillo se vea de gala")
-![Jardín de eventos en Naucalpan al atardecer con la mesa del pastel de XV años bajo una carpa iluminada a la izquierda y, a varios metros sobre el pasto, el inflable Castillo Blanco de 5 por 7 metros, sillas vestidas en blanco, sin personas](/img/blog/pastel-de-xv-anos-por-invitados/escena-2.avif "El Castillo Blanco va con la decoración de la fiesta y queda lejos del stand y de la pista")
+![Detalle de un pastel de XV años sencillo de tres pisos con betún blanco liso y una cascada de rosas de azúcar en rosa palo por un costado, sobre stand de cristal y dorado, fondo floral desenfocado, luz cálida de salón, encuadre de tres cuartos](/img/blog/pastel-de-xv-anos-por-invitados/pastel-blanco-con-cascada-de-rosas-para-xv.avif "Un solo elemento protagonista: la cascada de flores hace que un pastel sencillo se vea de gala")
+![Jardín de eventos en Naucalpan al atardecer con la mesa del pastel de XV años bajo una carpa iluminada a la izquierda y, a varios metros sobre el pasto, el inflable Castillo Blanco de 5 por 7 metros, sillas vestidas en blanco, sin personas](/img/blog/pastel-de-xv-anos-por-invitados/pastel-bajo-carpa-con-castillo-inflable-blanco.avif "El Castillo Blanco va con la decoración de la fiesta y queda lejos del stand y de la pista")
 
 ## ¿Qué influye en el precio de un pastel de XV años para 200 personas?
 

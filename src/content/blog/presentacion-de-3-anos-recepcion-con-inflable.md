@@ -113,8 +113,8 @@ El Castillo Blanco va en la parte más amplia del jardín, a cielo abierto, con 
 
 El Castillo Baby va más cerca de las mesas. Los papás de los bebés quieren tenerlos a la mano. Puede ir en la terraza, en un pórtico o dentro de la casa, siempre que tengas 3.2 m de altura libre. Busca sombra y pide a otro adulto que lo cuide.
 
-![Jardín de la casa de los abuelos con dos zonas de juego separadas: un área de pasto amplia al fondo y una terraza con sombra cerca de las mesas familiares](/img/blog/presentacion-de-3-anos-recepcion-con-inflable/escena-1.avif "Dos zonas separadas: la de los grandes al fondo y la de los bebés cerca de las mesas.")
-![Mesa de dulces en blanco y dorado en un jardín, con globos blancos y dorados, flores blancas y un pastel sencillo de dos pisos](/img/blog/presentacion-de-3-anos-recepcion-con-inflable/escena-2.avif "Blanco y dorado en la mesa de dulces, lejos de la entrada del inflable.")
+![Jardín de la casa de los abuelos con dos zonas de juego separadas: un área de pasto amplia al fondo y una terraza con sombra cerca de las mesas familiares](/img/blog/presentacion-de-3-anos-recepcion-con-inflable/terraza-techada-con-mesas-familiares-frente-al-jardin.avif "Dos zonas separadas: la de los grandes al fondo y la de los bebés cerca de las mesas.")
+![Mesa de dulces en blanco y dorado en un jardín, con globos blancos y dorados, flores blancas y un pastel sencillo de dos pisos](/img/blog/presentacion-de-3-anos-recepcion-con-inflable/mesa-de-dulces-con-globos-blancos-y-dorados.avif "Blanco y dorado en la mesa de dulces, lejos de la entrada del inflable.")
 
 #### Mesa infantil para los más chicos
 

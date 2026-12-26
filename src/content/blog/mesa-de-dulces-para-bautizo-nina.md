@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "bautizo"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-dulces-para-bautizo-nina/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-bautizo-nina/mesa-rosa-de-bautizo-con-cruz-y-macarons.avif"
 heroImageAlt: "Mesa de dulces para bautizo niña en un salón con ventanales: mantel blanco, frascos de vidrio con malvaviscos rosa palo y peladillas blancas, macarons rosas en base de dos niveles, flores blancas y rosas en jarrón bajo y una cruz discreta al centro, luz natural suave"
 intro:
   - "El bautizo de una niña casi siempre arranca con la misma idea: blanco y rosa. Funciona, pero hay muchas formas de hacerlo y no todas se ven igual en fotos. Un rosa chillón con muchos dulces de colores puede quedar más de cumpleaños que de bautizo, y un blanco total puede verse frío si no tiene flores o un acento."
@@ -85,8 +85,8 @@ Desde el nivel Premium se suman **macarons con la inicial de la bebé, hostias d
 
 Para calcular cuánto poner, la referencia es de **250 a 300 g de dulce por adulto y 150 a 200 g por niño**; si vas a repartir bolsitas, de 350 a 400 g por persona. En una mesa contratada, ese cálculo lo hace el equipo.
 
-![Detalle de dulces para bautizo de niña sobre mantel blanco en un salón: macarons rosa palo en base de cristal, galletas glaseadas blancas con forma de paloma y de cruz, peladillas blancas en copa de vidrio y una flor rosa clara apoyada al lado, luz natural lateral, encuadre cerrado y fondo desenfocado](/img/blog/mesa-de-dulces-para-bautizo-nina/escena-1.avif "Macarons, galletas de paloma y peladillas: el rosa solo en una variedad para que la mesa no se vea plana")
-![Salón de eventos en Naucalpan con piso de madera, una mesa de dulces blanca y rosa palo pegada a la pared y, a varios metros a un costado, el inflable Castillo Baby, pequeño y de colores con rampa de entrada, instalado bajo techo, niños pequeños de espaldas, luz cálida de interior](/img/blog/mesa-de-dulces-para-bautizo-nina/escena-2.avif "El Castillo Baby cabe bajo techo y deja la mesa de dulces lejos del paso de los niños")
+![Detalle de dulces para bautizo de niña sobre mantel blanco en un salón: macarons rosa palo en base de cristal, galletas glaseadas blancas con forma de paloma y de cruz, peladillas blancas en copa de vidrio y una flor rosa clara apoyada al lado, luz natural lateral, encuadre cerrado y fondo desenfocado](/img/blog/mesa-de-dulces-para-bautizo-nina/macarons-rosas-con-galletas-de-cruz-y-paloma.avif "Macarons, galletas de paloma y peladillas: el rosa solo en una variedad para que la mesa no se vea plana")
+![Salón de eventos en Naucalpan con piso de madera, una mesa de dulces blanca y rosa palo pegada a la pared y, a varios metros a un costado, el inflable Castillo Baby, pequeño y de colores con rampa de entrada, instalado bajo techo, niños pequeños de espaldas, luz cálida de interior](/img/blog/mesa-de-dulces-para-bautizo-nina/pastel-rosa-de-bautizo-con-castillo-inflable.avif "El Castillo Baby cabe bajo techo y deja la mesa de dulces lejos del paso de los niños")
 
 ## ¿Cómo usar flores en la mesa de dulces de bautizo para niña?
 

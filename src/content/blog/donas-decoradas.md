@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-donas-y-cupcakes"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/donas-decoradas/portada.avif"
+heroImage: "/img/blog/donas-decoradas/muro-de-madera-con-donas-decoradas.avif"
 heroImageAlt: "Donas decoradas para fiesta infantil en una pared de clavijas de madera clara, colgadas en filas con glaseado rosa, lila y blanco perla y chispas de colores, sobre una mesa con mantel blanco en un jardín de Coyoacán, luz suave de tarde, encuadre frontal"
 intro:
   - "Las donas decoradas se volvieron el postre que los niños toman primero y los adultos fotografían antes de probar. El problema llega al planearlas: qué glaseado va con la temática, si conviene la dona espolvoreada o la de chispas, cuántas pedir y dónde ponerlas para que no se derritan ni terminen dentro del inflable."
@@ -84,8 +84,8 @@ Algunas ideas para que la temática se note sin complicarse:
 - **Personajes con licencia, solo como inspiración.** Mucha gente pide donas de Minnie o de algún personaje de moda. Lo que sí se resuelve es la paleta y la forma (orejitas, moños, estrellas); los productos con licencia oficial no se prometen.
 - **Para adultos, tonos más sobrios.** Chocolate oscuro, caramelo y blanco con chorreado funcionan en fiestas mixtas.
 
-![Detalle de donas glaseadas y espolvoreadas sobre una charola blanca de dos niveles en un salón con luz de ventana: glaseado rosa con chispas plateadas, glaseado lila, donas con azúcar glas y una con chorreado de chocolate, fondo desenfocado en tonos crema, encuadre cerrado a 45 grados](/img/blog/donas-decoradas/escena-1.avif "Dos o tres glaseados repetidos y una dona espolvoreada para los más chicos")
-![Jardín de una casa en el Estado de México con una mesa de donas decoradas bajo la sombra de un árbol, pared de clavijas con donas rosas y blancas, y a varios metros, al fondo, el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/donas-decoradas/escena-2.avif "La mesa a la sombra y el inflable a varios metros: las filas no se cruzan")
+![Detalle de donas glaseadas y espolvoreadas sobre una charola blanca de dos niveles en un salón con luz de ventana: glaseado rosa con chispas plateadas, glaseado lila, donas con azúcar glas y una con chorreado de chocolate, fondo desenfocado en tonos crema, encuadre cerrado a 45 grados](/img/blog/donas-decoradas/donas-glaseadas-en-charola-de-dos-niveles.avif "Dos o tres glaseados repetidos y una dona espolvoreada para los más chicos")
+![Jardín de una casa en el Estado de México con una mesa de donas decoradas bajo la sombra de un árbol, pared de clavijas con donas rosas y blancas, y a varios metros, al fondo, el inflable Castillo de Princesas en rosa y azul turquesa con torres y resbaladilla, sin personas, luz de tarde](/img/blog/donas-decoradas/mesa-de-donas-con-castillo-inflable-rosa.avif "La mesa a la sombra y el inflable a varios metros: las filas no se cruzan")
 
 ## ¿Cómo se decoran las donas espolvoreadas y qué toppings funcionan?
 

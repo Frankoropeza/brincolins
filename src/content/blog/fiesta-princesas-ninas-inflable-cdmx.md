@@ -11,10 +11,10 @@ readTime: "10 min"
 heroImage: "/img/blog/fiesta-princesas-ninas-inflable-cdmx/main.avif"
 heroImageAlt: "Fiesta de princesas con castillo inflable rosa para niñas en la Ciudad de México"
 galleryImages:
-  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/img1.avif"
-  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/img2.avif"
-  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/img3.avif"
-  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/img4.avif"
+  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/castillo-inflable-rosa-para-fiesta-de-princesas.avif"
+  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/princesa-con-corona-en-resbaladilla-inflable-multicolor.avif"
+  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/inflable-de-princesas-con-coronas-y-globos.avif"
+  - "/img/blog/fiesta-princesas-ninas-inflable-cdmx/fiesta-de-princesas-con-inflables-rosas-al-atardecer.avif"
 intro:
   - "Las **fiestas de princesas** son de las celebraciones más pedidas para niñas en la **Ciudad de México**. Decoración rosa, coronas, varitas y un **castillo inflable de princesas** como protagonista bastan para que la festejada se sienta la anfitriona de su propio cuento. En **BRINCOLINS** rentamos el castillo rosa y otros modelos con entrega, montaje y recolección incluidos."
   - "En esta guía encontrarás lo necesario para organizar una **fiesta de princesas en CDMX**: qué castillo elegir según la edad, ideas de decoración, actividades para las invitadas, mesa de dulces, horario y un paso a paso para que no se te escape ningún detalle."
@@ -89,7 +89,7 @@ La combinación más usada es **rosa, dorado y blanco**: el rosa combina con el 
 
 > **Idea económica:** globos, tul y flores artificiales de los mercados de Jamaica o Sonora dan buen resultado a una fracción del costo. Cómo combinarlos con el inflable sin que compitan está en la guía de [decoración para fiesta infantil con inflable](/blog/decoracion-completa-fiesta-infantil-cdmx-globos-inflable/).
 
-![Mesa de manualidades con coronas de cartón dorado, brillantina y flores de papel rosa en un jardín](/img/blog/fiesta-princesas-ninas-inflable-cdmx/escena-1.avif "Una estación de coronas da a las invitadas una actividad tranquila entre turnos de brinco.")
+![Mesa de manualidades con coronas de cartón dorado, brillantina y flores de papel rosa en un jardín](/img/blog/fiesta-princesas-ninas-inflable-cdmx/mesa-de-manualidades-con-coronas-doradas-y-flores.avif "Una estación de coronas da a las invitadas una actividad tranquila entre turnos de brinco.")
 ![Inflable Castillo de Princesas instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-princesas/castillo-princesas-patio-cochera.avif "Castillo de Princesas en un patio de cemento, sobre lona")
 
 ## ¿Qué actividades complementan el castillo?

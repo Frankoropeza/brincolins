@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/cuidar-el-pasto-antes-y-despues-de-un-inflable/portada.avif"
+heroImage: "/img/blog/cuidar-el-pasto-antes-y-despues-de-un-inflable/jardin-con-pasto-recortado-y-rastrillo.avif"
 heroImageAlt: "Jardín de casa con pasto recién cortado y parejo, rastrillo apoyado en la barda y área despejada lista para instalar un inflable sobre pasto, luz de mañana"
 intro:
   - "El pasto natural es la superficie más cómoda para un inflable: amortigua, no se calienta y permite anclar con estacas. Aun así, muchas familias dudan antes de rentar porque no quieren que su jardín quede marcado."
@@ -96,8 +96,8 @@ Los aspersores emergentes y las tuberías superficiales son el punto más delica
 - **Marca cada aspersor** con una cubeta, un cono o una maceta pequeña.
 - **Avísalo al cotizar** si hay tuberías de riego cerca de la superficie, para que el instalador acomode el inflable y las estacas lejos de ellas.
 
-![Jardín con pasto cortado a altura media, una cubeta volteada marcando un aspersor, rastrillo y una pequeña pila de piedras recogidas a un lado, luz de mañana](/img/blog/cuidar-el-pasto-antes-y-despues-de-un-inflable/escena-1.avif "Pasto cortado, piedras recogidas y aspersores marcados un día antes: así conviene recibir al equipo")
-![Jardín de casa al día siguiente de una fiesta, con una zona rectangular de pasto ligeramente aplastado y más claro, rastrillo de hojas y manguera enrollada a un lado, luz suave de mañana](/img/blog/cuidar-el-pasto-antes-y-despues-de-un-inflable/escena-2.avif "Al día siguiente, el pasto aplastado se levanta con un rastrillo suave y riego temprano")
+![Jardín con pasto cortado a altura media, una cubeta volteada marcando un aspersor, rastrillo y una pequeña pila de piedras recogidas a un lado, luz de mañana](/img/blog/cuidar-el-pasto-antes-y-despues-de-un-inflable/rastrillo-cubeta-y-piedras-sobre-el-pasto.avif "Pasto cortado, piedras recogidas y aspersores marcados un día antes: así conviene recibir al equipo")
+![Jardín de casa al día siguiente de una fiesta, con una zona rectangular de pasto ligeramente aplastado y más claro, rastrillo de hojas y manguera enrollada a un lado, luz suave de mañana](/img/blog/cuidar-el-pasto-antes-y-despues-de-un-inflable/marca-rectangular-en-pasto-junto-a-manguera.avif "Al día siguiente, el pasto aplastado se levanta con un rastrillo suave y riego temprano")
 
 ### Piedras, raíces y desniveles
 

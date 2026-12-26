@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "baby-shower"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/ideas-mesa-de-dulces-baby-shower-tematicas/portada.avif"
+heroImage: "/img/blog/ideas-mesa-de-dulces-baby-shower-tematicas/mesa-de-baby-shower-con-osito-y-miel.avif"
 heroImageAlt: "Idea de mesa de dulces para baby shower con temática de osito en un salón de la Ciudad de México: mantel crema, frascos con chocolates envueltos en dorado y malvaviscos amarillo suave, galletas con forma de osito y de tarro de miel, osito de peluche beige al centro y globos crema al fondo, luz cálida"
 intro:
   - "Elegir la temática del baby shower parece lo fácil hasta que tienes que bajarla a la mesa de dulces: qué colores usar, qué dulces combinan, qué va al centro y cómo evitar que todo termine pareciendo una fiesta infantil cualquiera. Y si van niños, falta pensar dónde juegan sin acercarse a los frascos."
@@ -70,8 +70,8 @@ Es de las más pedidas porque se ve tierna, cálida y combina para niña, niño 
 
 Un truco: el amarillo intenso se ve chillón en fotos de interior. Un amarillo mantequilla o miel claro, con mucho beige, se ve más cálido.
 
-![Detalle de una mesa de dulces de baby shower con temática de osito y miel en un salón de Metepec: galletas con forma de tarro de miel y de abeja en charola de madera, cupcakes amarillo mantequilla, frasco con chocolates dorados y panal de papel al fondo, luz cálida, encuadre cerrado](/img/blog/ideas-mesa-de-dulces-baby-shower-tematicas/escena-1.avif "Galletas de tarro de miel, cupcakes amarillo mantequilla y chocolates dorados: la temática de osito sin personajes")
-![Jardín en el Estado de México: mesa de dulces de baby shower en blanco y azul cielo con nubes de papel, a la sombra de un árbol, y a varios metros el inflable Gusanitos con túnel verde de entrada, arcos y resbaladilla doble con dos gusanos, sin personas, luz de tarde](/img/blog/ideas-mesa-de-dulces-baby-shower-tematicas/escena-2.avif "Mesa de nubes a la sombra y el Gusanitos aparte, con la resbaladilla apuntando lejos de la mesa")
+![Detalle de una mesa de dulces de baby shower con temática de osito y miel en un salón de Metepec: galletas con forma de tarro de miel y de abeja en charola de madera, cupcakes amarillo mantequilla, frasco con chocolates dorados y panal de papel al fondo, luz cálida, encuadre cerrado](/img/blog/ideas-mesa-de-dulces-baby-shower-tematicas/galletas-de-abejas-y-tarros-de-miel.avif "Galletas de tarro de miel, cupcakes amarillo mantequilla y chocolates dorados: la temática de osito sin personajes")
+![Jardín en el Estado de México: mesa de dulces de baby shower en blanco y azul cielo con nubes de papel, a la sombra de un árbol, y a varios metros el inflable Gusanitos con túnel verde de entrada, arcos y resbaladilla doble con dos gusanos, sin personas, luz de tarde](/img/blog/ideas-mesa-de-dulces-baby-shower-tematicas/mesa-celeste-con-nubes-y-brincolin-de-gusanos.avif "Mesa de nubes a la sombra y el Gusanitos aparte, con la resbaladilla apuntando lejos de la mesa")
 
 ## ¿Cómo hacer una mesa de dulces de nubes o de cielo?
 

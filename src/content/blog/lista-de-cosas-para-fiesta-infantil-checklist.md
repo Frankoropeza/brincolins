@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/lista-de-cosas-para-fiesta-infantil-checklist/portada.avif"
+heroImage: "/img/blog/lista-de-cosas-para-fiesta-infantil-checklist/lista-de-pendientes-con-globos-vasos-y-platos.avif"
 heroImageAlt: "Libreta con una lista de pendientes a mano sobre una mesa con globos, platos y vasos para una fiesta infantil"
 intro:
   - "Casi nunca falla lo grande. Falla la extensión que nadie consiguió, el encendedor de las velitas o las bolsas de basura que se terminaron a las seis de la tarde."
@@ -133,8 +133,8 @@ Para calcular porciones sin que sobre ni falte, la guía de [cuánta comida por 
 - [ ] Cargar celulares y bocina.
 - [ ] Dejar efectivo o transferencias listas para liquidar proveedores.
 
-![Mesa plegable con una caja de plástico con extensión eléctrica, cinta adhesiva, encendedor, servilletas y botiquín, junto a sillas apiladas](/img/blog/lista-de-cosas-para-fiesta-infantil-checklist/escena-1.avif "La caja de imprevistos se arma la noche anterior y se deja a la mano")
-![Patio de casa al final de una fiesta infantil con bolsas de basura cerradas, sillas apiladas y una mesa limpia, luz de atardecer](/img/blog/lista-de-cosas-para-fiesta-infantil-checklist/escena-2.avif "El cierre ordenado también es parte de la lista: basura, devoluciones y pagos")
+![Mesa plegable con una caja de plástico con extensión eléctrica, cinta adhesiva, encendedor, servilletas y botiquín, junto a sillas apiladas](/img/blog/lista-de-cosas-para-fiesta-infantil-checklist/caja-de-materiales-con-extension-y-cinta-adhesiva.avif "La caja de imprevistos se arma la noche anterior y se deja a la mano")
+![Patio de casa al final de una fiesta infantil con bolsas de basura cerradas, sillas apiladas y una mesa limpia, luz de atardecer](/img/blog/lista-de-cosas-para-fiesta-infantil-checklist/patio-despues-de-fiesta-con-sillas-apiladas.avif "El cierre ordenado también es parte de la lista: basura, devoluciones y pagos")
 
 ## ¿Qué revisar el día de la fiesta?
 

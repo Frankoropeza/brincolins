@@ -143,8 +143,8 @@ En concreto se tiende una lona debajo del inflable para proteger la base del roc
 
 La superficie debe ser plana. Muchas canchas y estacionamientos se inclinan un poco hacia las coladeras; si es leve y uniforme, suele bastar con orientar bien el circuito. Si es marcada, te toca buscar otra zona del mismo lugar, porque los dos carriles tienen que quedar parejos.
 
-![Pelota sobre una cancha de concreto de una escuela, junto a una coladera, para revisar la pendiente](/img/blog/instalar-inflable-en-explanada-cancha-estacionamiento/escena-1.avif "La prueba de la pelota: si rueda rápido, el área tiene pendiente.")
-![Cancha escolar con una carpa de sombra a un costado, garrafón de agua y zapatos de niños formados sobre una banca](/img/blog/instalar-inflable-en-explanada-cancha-estacionamiento/escena-2.avif "Fila, zapatos y agua a la sombra, fuera del perímetro del inflable.")
+![Pelota sobre una cancha de concreto de una escuela, junto a una coladera, para revisar la pendiente](/img/blog/instalar-inflable-en-explanada-cancha-estacionamiento/pelota-junto-a-coladera-en-cancha-de-basquetbol.avif "La prueba de la pelota: si rueda rápido, el área tiene pendiente.")
+![Cancha escolar con una carpa de sombra a un costado, garrafón de agua y zapatos de niños formados sobre una banca](/img/blog/instalar-inflable-en-explanada-cancha-estacionamiento/cancha-escolar-con-carpa-garrafon-y-banca.avif "Fila, zapatos y agua a la sombra, fuera del perímetro del inflable.")
 
 ### Dos pruebas caseras
 

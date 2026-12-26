@@ -11,7 +11,7 @@ readTime: "12 min"
 heroImage: "/img/blog/inflables-eventos-formales-cdmx/main.avif"
 heroImageAlt: "Zona infantil con inflable en un evento formal en la Ciudad de México"
 galleryImages:
-  - "/img/blog/inflables-eventos-formales-cdmx/img3.avif"
+  - "/img/blog/inflables-eventos-formales-cdmx/salon-con-globos-y-letrero-de-fiesta.avif"
 intro:
   - "Incluir un **inflable en un evento formal** puede sonar contradictorio, pero cada vez más **bodas, XV años y bautizos en CDMX** suman una zona infantil. La clave está en elegir un modelo que acompañe la decoración, ubicarlo donde no compita con los momentos principales y darle un horario con supervisión."
   - "Esta guía explica cómo seleccionar, ubicar y coordinar un **inflable para eventos formales en la Ciudad de México**: qué modelos funcionan en jardín y cuáles bajo techo, cómo resolver el ruido y la supervisión, y qué preguntar al venue antes de dejar anticipo."
@@ -108,7 +108,7 @@ Una buena ubicación hace que el inflable se sienta parte del evento; una mala l
 - **Altura libre confirmada:** el Castillo Blanco pide 4.7 m sin ramas, cables ni toldos encima. El detalle de cada modelo está en la [comparativa completa de la flota](/inflables/).
 - **Sombra si es posible:** en eventos de día, la sombra parcial de un árbol grande hace la zona más cómoda, siempre que no reduzca la altura libre.
 
-![Jardín de eventos con mesas vestidas de blanco y, a un costado, un área de juego infantil separada por un pasillo de pasto](/img/blog/inflables-eventos-formales-cdmx/escena-1.avif "Visible desde las mesas, pero a un costado: así no compite con la pista ni con las fotos.")
+![Jardín de eventos con mesas vestidas de blanco y, a un costado, un área de juego infantil separada por un pasillo de pasto](/img/blog/inflables-eventos-formales-cdmx/jardin-de-eventos-con-mesas-y-castillo-blanco.avif "Visible desde las mesas, pero a un costado: así no compite con la pista ni con las fotos.")
 ![Inflable Castillo Blanco instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-blanco/castillo-blanco-patio-cochera.avif "Castillo Blanco en un patio de cemento, sobre lona")
 
 ## ¿Cómo se organiza la zona infantil en una boda?

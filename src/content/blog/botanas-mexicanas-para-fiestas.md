@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-botanas"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/botanas-mexicanas-para-fiestas/portada.avif"
+heroImage: "/img/blog/botanas-mexicanas-para-fiestas/botanas-mexicanas-con-cacahuates-chicharrones-y-tostadas.avif"
 heroImageAlt: "Botanas mexicanas para fiestas en un patio de la Ciudad de México: cazuelas de barro con cacahuate japonés y enchilado, chicharrón de harina, vasos de pepino y jícama con chile, tostadas raspadas en canasta de palma, textil de rayas sobre la mesa, limones partidos y luz cálida de tarde"
 intro:
   - "Las botanas mexicanas son lo que más se acaba en una fiesta familiar: el chicharrón con limón, el cacahuate enchilado, el pepino con chile. Pero también son las que más se complican, porque algunas se preparan al momento, otras pican demasiado para los niños y casi todas piden un recipiente distinto."
@@ -104,8 +104,8 @@ La presentación es lo que hace que una mesa de botanas se lea mexicana sin pone
 
 Si la fiesta completa es mexicana, con lotería, papel picado y comida tradicional, la guía de [fiesta mexicana infantil con inflable](/blog/fiesta-mexicana-infantil-con-inflable/) tiene ideas de decoración, juegos y menú.
 
-![Detalle de charolas de botanas mexicanas sobre un textil de rayas de colores: cazuelas de barro con cacahuate japonés, garapiñado y enchilado, canasta de palma con chicharrón de harina, botellas de vidrio con salsa roja sin etiqueta y limones partidos en un jarrito, luz natural suave, encuadre cenital](/img/blog/botanas-mexicanas-para-fiestas/escena-1.avif "Cada botana en su cazuela y el chile aparte: la mesa se ve mexicana sin decoración costosa")
-![Jardín de una casa en la Ciudad de México con una mesa de botanas mexicanas a la sombra de una lona, cazuelas de barro y papel picado colgado, y al fondo sobre el pasto el inflable Jungla de colores selva, con dinosaurios y palmeras, niños de espaldas fuera de foco, luz de tarde](/img/blog/botanas-mexicanas-para-fiestas/escena-2.avif "La mesa bajo la lona y el inflable en la parte plana del jardín, cada uno con su espacio")
+![Detalle de charolas de botanas mexicanas sobre un textil de rayas de colores: cazuelas de barro con cacahuate japonés, garapiñado y enchilado, canasta de palma con chicharrón de harina, botellas de vidrio con salsa roja sin etiqueta y limones partidos en un jarrito, luz natural suave, encuadre cenital](/img/blog/botanas-mexicanas-para-fiestas/cacahuates-y-chicharrones-con-salsa-sobre-sarape.avif "Cada botana en su cazuela y el chile aparte: la mesa se ve mexicana sin decoración costosa")
+![Jardín de una casa en la Ciudad de México con una mesa de botanas mexicanas a la sombra de una lona, cazuelas de barro y papel picado colgado, y al fondo sobre el pasto el inflable Jungla de colores selva, con dinosaurios y palmeras, niños de espaldas fuera de foco, luz de tarde](/img/blog/botanas-mexicanas-para-fiestas/mesa-de-botanas-con-inflable-y-papel-picado.avif "La mesa bajo la lona y el inflable en la parte plana del jardín, cada uno con su espacio")
 
 ## ¿Qué botanas típicas mexicanas se dejan listas y cuáles se preparan al momento?
 

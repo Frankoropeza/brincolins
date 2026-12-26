@@ -147,7 +147,7 @@ Esconde pelotas o tarjetas de colores por tu área de juego y asigna un color a 
 
 Carreras de diez metros, con salida y meta marcadas con cinta. Corren por parejas, no todos a la vez. Todos reciben una calcomanía al llegar, porque un premio sólo para el primero acaba en lágrimas.
 
-![Pasto de un jardín con línea de salida de cinta, conos pequeños, pelotas de colores escondidas y una hoja de calcomanías sobre una silla](/img/blog/fiesta-de-4-anos-ideas-inflable-cdmx/escena-1.avif "Cinta, conos y pelotas de colores: lo necesario para carreras cortas y búsquedas por color")
+![Pasto de un jardín con línea de salida de cinta, conos pequeños, pelotas de colores escondidas y una hoja de calcomanías sobre una silla](/img/blog/fiesta-de-4-anos-ideas-inflable-cdmx/linea-de-salida-con-conos-sobre-pasto.avif "Cinta, conos y pelotas de colores: lo necesario para carreras cortas y búsquedas por color")
 ![Inflable Jungla instalado sobre lona en el patio de cemento de una casa](/img/inflables/mini-jungla/mini-jungla-patio-cochera.avif "Jungla en un patio de cemento, sobre lona")
 
 ### Rincón tranquilo de cuentos

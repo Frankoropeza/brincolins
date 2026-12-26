@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/tematicas-fiesta-infantil-tendencias-2027/portada.avif"
+heroImage: "/img/blog/tematicas-fiesta-infantil-tendencias-2027/mesa-de-fiesta-con-globos-pastel-y-flores.avif"
 heroImageAlt: "Mesa de fiesta infantil con globos en tonos pastel, flores y mantel claro en un jardín con luz de tarde"
 intro:
   - "Elegir la temática es la decisión que ordena todas las demás: colores, pastel, piñata, invitaciones y, si la fiesta lleva inflable, qué modelo conviene."
@@ -116,8 +116,8 @@ Más que una temática, un estilo: toda la fiesta en un solo color con sus tonos
 - **Decoración clave:** globos en degradado, mantelería del tono medio y pastel en el tono más claro.
 - **Actividad:** cabina de fotos con accesorios del color elegido.
 
-![Jardín de casa con mesa principal decorada en lila, verde salvia y crema, guirnalda de flores y series de luces cálidas](/img/blog/tematicas-fiesta-infantil-tendencias-2027/escena-1.avif "Una paleta de tres colores ordena toda la decoración, del mantel al pastel")
-![Patio de casa con un arco de globos en tonos turquesa y coral detrás de una mesa de pastel, piñata colgada a un lado y mesas para invitados](/img/blog/tematicas-fiesta-infantil-tendencias-2027/escena-2.avif "Fondo para fotos, mesa principal y piñata: tres piezas que resuelven la temática")
+![Jardín de casa con mesa principal decorada en lila, verde salvia y crema, guirnalda de flores y series de luces cálidas](/img/blog/tematicas-fiesta-infantil-tendencias-2027/mesa-de-jardin-con-flores-lila-y-luces.avif "Una paleta de tres colores ordena toda la decoración, del mantel al pastel")
+![Patio de casa con un arco de globos en tonos turquesa y coral detrás de una mesa de pastel, piñata colgada a un lado y mesas para invitados](/img/blog/tematicas-fiesta-infantil-tendencias-2027/arco-de-globos-turquesa-y-coral-con-pinata.avif "Fondo para fotos, mesa principal y piñata: tres piezas que resuelven la temática")
 
 ## ¿Qué temáticas clásicas siguen funcionando?
 

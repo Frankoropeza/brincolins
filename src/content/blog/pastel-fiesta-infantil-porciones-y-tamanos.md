@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/pastel-fiesta-infantil-porciones-y-tamanos/portada.avif"
+heroImage: "/img/blog/pastel-fiesta-infantil-porciones-y-tamanos/pastel-infantil-de-dos-pisos-con-chispas.avif"
 heroImageAlt: "Pastel para fiesta infantil de dos pisos con betún blanco y chispas de colores sobre una mesa de madera en un jardín, con platos y cuchillo listos para servir porciones"
 intro:
   - "El pastel es la parte de la fiesta que nadie quiere calcular mal. Si falta, alguien se queda con las manos vacías justo después de las mañanitas; si sobra demasiado, terminas regalando rebanadas durante tres días."
@@ -116,8 +116,8 @@ Tres cosas mueven estas cifras:
 - **De pisos:** luce en la mesa y en las fotos, pero es más delicado de trasladar y de cortar. Si lo eliges, pregunta si lleva soportes internos.
 - **Pastel chico más pastel de apoyo:** un pastel decorado pequeño para la foto y una plancha sencilla en la cocina para repartir. Es una forma común de ahorrar en decoración sin quedarse corto.
 
-![Mesa de cocina con un pastel redondo de dos pisos y una plancha rectangular sencilla al lado, cuchillo, espátula y platitos apilados, luz de ventana](/img/blog/pastel-fiesta-infantil-porciones-y-tamanos/escena-1.avif "Un pastel decorado para la foto y una plancha sencilla para repartir es una forma práctica de que alcance para todos")
-![Mesa de jardín con un pastel redondo al centro y a un lado cupcakes en un platón con pequeñas etiquetas de papel en blanco, servilletas de tela y cucharas, luz de tarde](/img/blog/pastel-fiesta-infantil-porciones-y-tamanos/escena-2.avif "Las porciones especiales se sirven primero y con utensilios limpios, etiquetadas para que nadie se confunda")
+![Mesa de cocina con un pastel redondo de dos pisos y una plancha rectangular sencilla al lado, cuchillo, espátula y platitos apilados, luz de ventana](/img/blog/pastel-fiesta-infantil-porciones-y-tamanos/pastel-redondo-de-dos-pisos-y-plancha-rectangular.avif "Un pastel decorado para la foto y una plancha sencilla para repartir es una forma práctica de que alcance para todos")
+![Mesa de jardín con un pastel redondo al centro y a un lado cupcakes en un platón con pequeñas etiquetas de papel en blanco, servilletas de tela y cucharas, luz de tarde](/img/blog/pastel-fiesta-infantil-porciones-y-tamanos/pastel-con-fresas-y-cupcakes-en-jardin.avif "Las porciones especiales se sirven primero y con utensilios limpios, etiquetadas para que nadie se confunda")
 
 ## ¿Cuándo se parte el pastel en una fiesta con inflable?
 

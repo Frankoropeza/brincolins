@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-quesos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/que-lleva-una-tabla-de-quesos/portada.avif"
+heroImage: "/img/blog/que-lleva-una-tabla-de-quesos/mesa-de-quesos-con-uvas-nueces-y-charcuteria.avif"
 heroImageAlt: "Mesa con lo que lleva una tabla de quesos en un salón con ventanales en la Ciudad de México: brie, manchego, queso de cabra, queso azul y chihuahua sobre tablas de madera y mármol, salami y jamón serrano, baguette, galletas, uvas, higos, nueces y mermeladas en frascos, luz natural lateral"
 intro:
   - "Ver una tabla de quesos bien armada parece sencillo hasta que estás frente al refrigerador del súper sin saber qué llevar. ¿Cuántos quesos? ¿Cuáles? ¿Hace falta carne fría? ¿Qué galletas no tapan el sabor? Sin una lista clara, terminas con cinco quesos parecidos y nada que los acompañe."
@@ -101,8 +101,8 @@ Una tabla con quesos mexicanos tiene identidad propia y se consigue en cualquier
 
 Una combinación sencilla con identidad mexicana: chihuahua, panela con ate, añejo en lascas y un queso de cabra con miel. Si la fiesta tiene un menú mexicano, la guía de [comida para fiesta infantil con ideas de menú](/blog/comida-para-fiesta-infantil-menu-ideas/) ayuda a que la tabla no repita lo que se sirve después.
 
-![Detalle de una tabla de quesos mexicanos sobre madera rústica en el patio de una casa en Coyoacán: cubos de panela con ate de guayaba, montoncito de queso oaxaca deshebrado, lascas de queso añejo, chihuahua en bastones, un queso de cabra con miel, nueces y higos, luz cálida de tarde, encuadre cenital](/img/blog/que-lleva-una-tabla-de-quesos/escena-1.avif "Una tabla con quesos mexicanos: chihuahua, panela con ate, oaxaca, añejo y cabra")
-![Jardín de un salón de eventos en el Estado de México con una mesa de quesos y carnes frías bajo un toldo blanco, tablas de madera y bases de cristal y, al fondo a varios metros, el inflable Castillo Blanco con sus torres blancas, sin personas, luz suave de tarde](/img/blog/que-lleva-una-tabla-de-quesos/escena-2.avif "La mesa de quesos a la sombra y el Castillo Blanco a distancia, en la misma paleta del evento")
+![Detalle de una tabla de quesos mexicanos sobre madera rústica en el patio de una casa en Coyoacán: cubos de panela con ate de guayaba, montoncito de queso oaxaca deshebrado, lascas de queso añejo, chihuahua en bastones, un queso de cabra con miel, nueces y higos, luz cálida de tarde, encuadre cenital](/img/blog/que-lleva-una-tabla-de-quesos/tabla-de-quesos-mexicanos-con-ate-e-higos.avif "Una tabla con quesos mexicanos: chihuahua, panela con ate, oaxaca, añejo y cabra")
+![Jardín de un salón de eventos en el Estado de México con una mesa de quesos y carnes frías bajo un toldo blanco, tablas de madera y bases de cristal y, al fondo a varios metros, el inflable Castillo Blanco con sus torres blancas, sin personas, luz suave de tarde](/img/blog/que-lleva-una-tabla-de-quesos/quesos-y-carnes-frias-frente-al-inflable-blanco.avif "La mesa de quesos a la sombra y el Castillo Blanco a distancia, en la misma paleta del evento")
 
 ## ¿Qué carnes frías para tabla de quesos poner?
 

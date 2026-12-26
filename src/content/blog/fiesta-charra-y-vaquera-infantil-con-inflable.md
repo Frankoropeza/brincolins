@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/fiesta-charra-y-vaquera-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-charra-y-vaquera-infantil-con-inflable/fiesta-charra-con-sombreros-caballitos-e-inflable.avif"
 heroImageAlt: "Fiesta charra infantil en el jardín de una casa en Texcoco: sombreros de charro pequeños sobre una mesa con sarape de colores, caballitos de palo recargados en una cerca de madera y un inflable rojo al fondo, luz cálida de tarde"
 intro:
   - "La fiesta charra y la fiesta vaquera se parecen a primera vista: sombreros, botas y caballos. Pero son dos temáticas distintas. La charra viene de una tradición mexicana con siglos de historia; la vaquera toma la imagen del oeste, con paja, paliacates y rodeo."
@@ -79,8 +79,8 @@ La fiesta charra se decora con textiles y colores mexicanos, la mayoría fácile
 
 La guía de [fiesta mexicana infantil con inflable](/blog/fiesta-mexicana-infantil-con-inflable/) tiene la lista de decoración con papel picado y lo que hay que cuidar con barro y vidrio cerca del inflable; aplica igual para la variante charra.
 
-![Mesa principal de fiesta charra infantil en un patio de Naucalpan: sarape de colores como mantel, sombrero de charro pequeño al centro, jarritos de barro con flores de papel rosa mexicano y amarillo, caballitos de palo recargados en una cerca de madera, sin personas, luz cálida de tarde](/img/blog/fiesta-charra-y-vaquera-infantil-con-inflable/escena-1.avif "Sarape, sombrero de charro y jarritos con flores: la mesa charra se arma con textiles de mercado")
-![Jardín amplio en el Estado de México con una cerca de cartón pintada como madera, pacas de tela forradas como asientos, conos naranjas en zigzag, caballitos de palo en el pasto y un inflable de obstáculos con doble carril al fondo, niños de espaldas fuera de foco, luz de tarde](/img/blog/fiesta-charra-y-vaquera-infantil-con-inflable/escena-2.avif "Conos, caballitos de palo y el circuito al fondo: el rodeo se juega afuera y la final se corre en el inflable")
+![Mesa principal de fiesta charra infantil en un patio de Naucalpan: sarape de colores como mantel, sombrero de charro pequeño al centro, jarritos de barro con flores de papel rosa mexicano y amarillo, caballitos de palo recargados en una cerca de madera, sin personas, luz cálida de tarde](/img/blog/fiesta-charra-y-vaquera-infantil-con-inflable/mesa-charra-con-sarape-sombrero-y-jarritos.avif "Sarape, sombrero de charro y jarritos con flores: la mesa charra se arma con textiles de mercado")
+![Jardín amplio en el Estado de México con una cerca de cartón pintada como madera, pacas de tela forradas como asientos, conos naranjas en zigzag, caballitos de palo en el pasto y un inflable de obstáculos con doble carril al fondo, niños de espaldas fuera de foco, luz de tarde](/img/blog/fiesta-charra-y-vaquera-infantil-con-inflable/circuito-vaquero-con-caballitos-de-palo-y-conos.avif "Conos, caballitos de palo y el circuito al fondo: el rodeo se juega afuera y la final se corre en el inflable")
 
 ## ¿Cómo hacer la decoración de una fiesta vaquera infantil?
 

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "stand-para-pastel"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/pastel-para-bautizo/portada.avif"
+heroImage: "/img/blog/pastel-para-bautizo/pastel-de-bautizo-con-cruz-dorada-y-flores.avif"
 heroImageAlt: "Pastel para bautizo de tres pisos con betún blanco liso, flores de azúcar en rosa palo y una pequeña cruz dorada en la cima, sobre un stand dorado con arco de flores blancas, en el salón de una casa en Coyoacán, luz natural de ventana, encuadre frontal a la altura del pastel"
 intro:
   - "El pastel es el momento que todos fotografían en un bautizo, y también el que más dudas genera: cuántos pisos pedir, qué diseño elegir si es niña o niño, dónde ponerlo para que luzca y cómo evitar que el calor o un niño corriendo lo arruinen antes del corte."
@@ -96,8 +96,8 @@ Para niño, la base también es blanca y el acento va en azul cielo, gris perla,
 
 Cruz, paloma, ángeles, rosario, concha bautismal, zapatitos y el nombre del bebé con la fecha. Elige uno o dos. Si la mesa de dulces ya lleva varios de estos símbolos, el pastel puede quedarse con el más sencillo.
 
-![Detalle de un pastel de bautizo para niño de dos pisos con betún blanco, nubes en relieve azul cielo y una paloma de azúcar en la cima, sobre un stand de cristal con base dorada, flores blancas pequeñas alrededor, luz suave de ventana en un salón, encuadre cerrado de tres cuartos](/img/blog/pastel-para-bautizo/escena-1.avif "Un solo color de acento y un símbolo en la cima: el pastel se ve sobrio y sale bien en todas las fotos")
-![Terraza techada de una casa en el sur de la Ciudad de México con una mesa de pastel a la sombra, pastel de tres pisos en blanco y rosa palo sobre stand floral y, a varios metros, el inflable Castillo Baby, compacto, de 2.5 metros de largo, luz suave de tarde, sin personas](/img/blog/pastel-para-bautizo/escena-2.avif "El pastel a la sombra y el Castillo Baby a varios metros: cada zona tiene su espacio y su momento")
+![Detalle de un pastel de bautizo para niño de dos pisos con betún blanco, nubes en relieve azul cielo y una paloma de azúcar en la cima, sobre un stand de cristal con base dorada, flores blancas pequeñas alrededor, luz suave de ventana en un salón, encuadre cerrado de tres cuartos](/img/blog/pastel-para-bautizo/pastel-de-bautizo-con-nubes-azules-y-paloma.avif "Un solo color de acento y un símbolo en la cima: el pastel se ve sobrio y sale bien en todas las fotos")
+![Terraza techada de una casa en el sur de la Ciudad de México con una mesa de pastel a la sombra, pastel de tres pisos en blanco y rosa palo sobre stand floral y, a varios metros, el inflable Castillo Baby, compacto, de 2.5 metros de largo, luz suave de tarde, sin personas](/img/blog/pastel-para-bautizo/pastel-rosa-de-bautizo-con-castillo-inflable-2.avif "El pastel a la sombra y el Castillo Baby a varios metros: cada zona tiene su espacio y su momento")
 
 ## ¿Cómo se monta la mesa de pastel para bautizo?
 

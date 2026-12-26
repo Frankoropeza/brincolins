@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
-heroImage: "/img/blog/planear-cumpleanos-infantil-completo-cdmx/portada.avif"
+heroImage: "/img/blog/planear-cumpleanos-infantil-completo-cdmx/mama-revisando-lista-para-fiesta-infantil.avif"
 heroImageAlt: "Mamá de espaldas revisando una lista de pendientes en una mesa de jardín preparada para un cumpleaños infantil"
 intro:
   - "Un cumpleaños infantil puede ser uno de los días más bonitos del año o uno de los más estresantes. La diferencia casi siempre está en la planeación: quien llega al día de la fiesta con todo confirmado la disfruta junto con sus hijos; quien improvisa pasa la tarde apagando fuegos."
@@ -94,8 +94,8 @@ Manda un mensaje corto a cada proveedor: "Confirmamos el sábado [fecha] a las [
 
 Para decidir cuánto tiempo tener el inflable, revisa [cuántas horas dura la renta de un inflable](/blog/horario-fiesta-infantil-cuantas-horas-inflable/); el precio cubre un evento de 4 a 6 horas.
 
-![Mesa de jardín con una libreta de pendientes, invitaciones impresas, cinta métrica y un teléfono, en una casa de la Ciudad de México semanas antes de un cumpleaños infantil](/img/blog/planear-cumpleanos-infantil-completo-cdmx/escena-1.avif "La planeación se gana semanas antes: lista, medidas y proveedores confirmados.")
-![Mesa de dulces armada contra una pared en el patio de una casa mexicana, con frascos de dulces, pastel y globos, y un área de pasto libre al fondo](/img/blog/planear-cumpleanos-infantil-completo-cdmx/escena-2.avif "Mesa de dulces con fondo propio y el área de juego separada, sin que se estorben.")
+![Mesa de jardín con una libreta de pendientes, invitaciones impresas, cinta métrica y un teléfono, en una casa de la Ciudad de México semanas antes de un cumpleaños infantil](/img/blog/planear-cumpleanos-infantil-completo-cdmx/lista-de-pendientes-e-invitaciones-para-fiesta-infantil.avif "La planeación se gana semanas antes: lista, medidas y proveedores confirmados.")
+![Mesa de dulces armada contra una pared en el patio de una casa mexicana, con frascos de dulces, pastel y globos, y un área de pasto libre al fondo](/img/blog/planear-cumpleanos-infantil-completo-cdmx/mesa-de-dulces-con-pastel-y-globos-pastelados.avif "Mesa de dulces con fondo propio y el área de juego separada, sin que se estorben.")
 
 ## ¿Cuánto cuesta un cumpleaños infantil?
 

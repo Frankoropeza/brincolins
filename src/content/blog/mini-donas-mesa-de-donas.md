@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-donas-y-cupcakes"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mini-donas-mesa-de-donas/portada.avif"
+heroImage: "/img/blog/mini-donas-mesa-de-donas/mini-donas-glaseadas-en-exhibidor-escalonado.avif"
 heroImageAlt: "Mini donas para fiesta infantil en una mesa de donas escalonada sobre mantel blanco, en tres niveles de madera clara con mini donas glaseadas en amarillo, verde menta y blanco con chispas de colores, en la terraza techada de una casa en Naucalpan, luz natural de mediodía"
 intro:
   - "Las mini donas resuelven un problema que tiene cualquier mesa de postres en una fiesta infantil: los niños toman una dona grande, le dan dos mordidas y la dejan en el pasto. Una mini dona se come en tres bocados, cabe en la mano de un niño de tres años y deja espacio para el pastel."
@@ -84,8 +84,8 @@ Las dos se arman con las mismas donas; cambia la manera de exhibirlas y, con eso
 
 La mesa de MEDEDUL se arma en tres formatos: pared de donas, buffet escalonado con vitrinas de cristal o centro de mesa. El formato se elige según el espacio disponible. Muchas fiestas combinan los dos primeros: la pared detrás y una mesa baja al frente con cupcakes y mini donas de reposición.
 
-![Detalle de mini donas en una charola blanca sobre mantel de lino: glaseadas en amarillo, verde menta y rosa, algunas espolvoreadas con azúcar glas y otras con chispas de colores, junto a pinzas de madera y servilletas de papel, en un salón con luz de ventana, encuadre cenital](/img/blog/mini-donas-mesa-de-donas/escena-1.avif "Mini donas en tres glaseados y espolvoreadas: un bocado por pieza")
-![Jardín de una casa en el Estado de México con una pared de mini donas de madera a la sombra de un muro y, a varios metros al fondo, el inflable Gusanitos con su túnel verde de entrada, arcos para brincar y resbaladilla doble con dos gusanos, sin personas, luz de tarde](/img/blog/mini-donas-mesa-de-donas/escena-2.avif "La pared de donas a la sombra y el Gusanitos a varios metros, con pasillo libre entre los dos")
+![Detalle de mini donas en una charola blanca sobre mantel de lino: glaseadas en amarillo, verde menta y rosa, algunas espolvoreadas con azúcar glas y otras con chispas de colores, junto a pinzas de madera y servilletas de papel, en un salón con luz de ventana, encuadre cenital](/img/blog/mini-donas-mesa-de-donas/mini-donas-glaseadas-en-charola-blanca.avif "Mini donas en tres glaseados y espolvoreadas: un bocado por pieza")
+![Jardín de una casa en el Estado de México con una pared de mini donas de madera a la sombra de un muro y, a varios metros al fondo, el inflable Gusanitos con su túnel verde de entrada, arcos para brincar y resbaladilla doble con dos gusanos, sin personas, luz de tarde](/img/blog/mini-donas-mesa-de-donas/pared-de-donas-con-inflable-en-jardin.avif "La pared de donas a la sombra y el Gusanitos a varios metros, con pasillo libre entre los dos")
 
 ## ¿Cómo se monta una pared de donas paso a paso?
 

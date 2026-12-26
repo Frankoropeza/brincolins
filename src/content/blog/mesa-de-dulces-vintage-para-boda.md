@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "boda"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-vintage-para-boda/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-vintage-para-boda/mesa-de-dulces-vintage-con-encaje-y-cristal.avif"
 heroImageAlt: "Mesa de dulces vintage para boda en un jardín de eventos del Estado de México: mesa de madera rústica con camino de encaje, frascos de cristal tallado con merengues y peladillas, cake stands de vidrio antiguo, flores silvestres en jarras, sombra de árbol y luz dorada de tarde, encuadre frontal"
 intro:
   - "El estilo vintage es de los más pedidos para bodas en jardín, y también de los que más fallan en exterior. La madera y el encaje se ven perfectos en el render; luego el sol de las cuatro de la tarde ablanda los chocolates, el viento tumba los letreros y las abejas encuentran los merengues antes que los invitados."
@@ -83,8 +83,8 @@ Pizarra con gis, madera grabada o papel kraft, con los nombres de los novios. En
 
 Si quieres una mesa vintage pero con un presupuesto más corto, en la guía de [mesa de dulces para boda económica](/blog/mesa-de-dulces-para-boda-economica/) está cómo recortar sin perder el estilo.
 
-![Detalle de una mesa de dulces vintage para boda: frascos de boticario con merengues blancos y peladillas rosa empolvado, cake stand de vidrio prensado con galletas de mantequilla, camino de encaje sobre madera envejecida, ramitas de olivo, luz suave filtrada por un árbol en un jardín de CDMX, encuadre cercano lateral](/img/blog/mesa-de-dulces-vintage-para-boda/escena-1.avif "Cristal distinto pero impecable: la clave del estilo vintage")
-![Mesa de dulces vintage de madera con encaje y flores silvestres a la sombra de un árbol en una quinta del Estado de México, y al fondo, a buena distancia sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz cálida de tarde, encuadre abierto](/img/blog/mesa-de-dulces-vintage-para-boda/escena-2.avif "La mesa en la sombra y el Castillo Blanco al fondo del jardín")
+![Detalle de una mesa de dulces vintage para boda: frascos de boticario con merengues blancos y peladillas rosa empolvado, cake stand de vidrio prensado con galletas de mantequilla, camino de encaje sobre madera envejecida, ramitas de olivo, luz suave filtrada por un árbol en un jardín de CDMX, encuadre cercano lateral](/img/blog/mesa-de-dulces-vintage-para-boda/frascos-vintage-con-merengues-y-peladillas-rosas.avif "Cristal distinto pero impecable: la clave del estilo vintage")
+![Mesa de dulces vintage de madera con encaje y flores silvestres a la sombra de un árbol en una quinta del Estado de México, y al fondo, a buena distancia sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz cálida de tarde, encuadre abierto](/img/blog/mesa-de-dulces-vintage-para-boda/mesa-vintage-con-pastel-y-castillo-inflable-blanco.avif "La mesa en la sombra y el Castillo Blanco al fondo del jardín")
 
 ## ¿Qué dulces van con un estilo vintage?
 

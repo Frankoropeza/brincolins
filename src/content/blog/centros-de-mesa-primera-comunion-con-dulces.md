@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "primera-comunion"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/centros-de-mesa-primera-comunion-con-dulces/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-primera-comunion-con-dulces/centro-de-comunion-con-peladillas-vela-y-paloma.avif"
 heroImageAlt: "Dulces centros de mesa para primera comunión sobre una mesa redonda con mantel blanco en un jardín de Coyoacán: copa de cristal con peladillas blancas, dos espigas de trigo, una vela y una paloma de papel, luz suave de mediodía, encuadre a la altura de la mesa"
 intro:
   - "En la recepción de una primera comunión los invitados pasan más tiempo sentados que de pie. Lo que tienen enfrente durante la comida es el centro de mesa, y casi siempre se resuelve a última hora con flores sueltas o con un arreglo tan alto que nadie ve a quien tiene enfrente."
@@ -127,8 +127,8 @@ La cantidad de dulce de cada centro depende de si es decorativo o de recuerdo. S
 
 No confundas los centros con la mesa de dulces. La referencia de MEDEDUL para la mesa principal es de 250 a 300 g de dulce por adulto y de 150 a 200 g por niño, y de 350 a 400 g por persona si además se reparten bolsitas. Los centros de mesa no se suman a esa cuenta como si fueran otra mesa: son decoración con un poco de dulce. Si quieres saber qué cabe en una mesa principal según el número de invitados, la guía de [mesa de dulces elegante para primera comunión](/blog/mesa-de-dulces-elegante-primera-comunion/) explica cómo elegir variedades y alturas.
 
-![Detalle de dulces centros de mesa para primera comunión: copa de cristal de tallo bajo con peladillas blancas, tres espigas de trigo atadas con listón dorado, una cruz pequeña de madera clara y cajitas blancas de recuerdo alrededor, sobre mantel de lino blanco en un salón con luz natural lateral, encuadre cerrado](/img/blog/centros-de-mesa-primera-comunion-con-dulces/escena-1.avif "Copa baja, trigo y cajitas de recuerdo: el centro no tapa la vista")
-![Mesa de dulces para primera comunión en blanco y dorado a la sombra de un árbol en un jardín del Estado de México, con copas de peladillas y espigas de trigo, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta, luz de tarde](/img/blog/centros-de-mesa-primera-comunion-con-dulces/escena-2.avif "La mesa a la sombra y el Castillo Blanco aparte, en el jardín")
+![Detalle de dulces centros de mesa para primera comunión: copa de cristal de tallo bajo con peladillas blancas, tres espigas de trigo atadas con listón dorado, una cruz pequeña de madera clara y cajitas blancas de recuerdo alrededor, sobre mantel de lino blanco en un salón con luz natural lateral, encuadre cerrado](/img/blog/centros-de-mesa-primera-comunion-con-dulces/copa-con-peladillas-espigas-y-cruz-de-comunion.avif "Copa baja, trigo y cajitas de recuerdo: el centro no tapa la vista")
+![Mesa de dulces para primera comunión en blanco y dorado a la sombra de un árbol en un jardín del Estado de México, con copas de peladillas y espigas de trigo, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Castillo Blanco de torres de punta, luz de tarde](/img/blog/centros-de-mesa-primera-comunion-con-dulces/mesa-de-primera-comunion-con-castillo-blanco.avif "La mesa a la sombra y el Castillo Blanco aparte, en el jardín")
 
 ## ¿Cómo hacer centros de mesa sencillos para primera comunión con dulces?
 

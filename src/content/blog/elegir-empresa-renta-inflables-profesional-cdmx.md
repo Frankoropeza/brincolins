@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "15 min"
-heroImage: "/img/blog/elegir-empresa-renta-inflables-profesional-cdmx/portada.avif"
+heroImage: "/img/blog/elegir-empresa-renta-inflables-profesional-cdmx/cotizacion-por-celular-con-libreta-y-cafe.avif"
 heroImageAlt: "Manos sosteniendo un celular con una conversación de cotización junto a una libreta con preguntas para el proveedor de inflables"
 intro:
   - "Rentar un inflable parece sencillo hasta que el proveedor llega tarde, el motor falla o, en el peor escenario, un niño se lastima y descubres que la empresa no revisaba nada. En la **[renta de inflables en CDMX](/)** conviven empresas con años de trayectoria y proveedores informales sin ningún estándar. Distinguirlos antes de pagar evita la mayoría de los problemas."
@@ -209,7 +209,7 @@ Muchos malentendidos del día de la fiesta nacen de una cotización que solo dec
 | Requisitos del lugar | Contacto eléctrico cercano, superficie y altura libre que pide el modelo |
 | Política de lluvia y cancelación | Qué pasa con el anticipo si se reprograma |
 
-![Manos con un celular mostrando una cotización por mensaje, junto a una libreta con la lista de datos a confirmar](/img/blog/elegir-empresa-renta-inflables-profesional-cdmx/escena-1.avif "Modelo, horario, envío y política de lluvia, por escrito antes de transferir")
+![Manos con un celular mostrando una cotización por mensaje, junto a una libreta con la lista de datos a confirmar](/img/blog/elegir-empresa-renta-inflables-profesional-cdmx/celular-con-mensajes-libreta-y-cinta-metrica.avif "Modelo, horario, envío y política de lluvia, por escrito antes de transferir")
 ![Inflable Dragones Rojos instalado en el jardín de una casa en CDMX](/img/inflables/dragones-rojos/dragones-rojos-jardin-casa.avif "Dragones Rojos en el jardín de una casa")
 
 Dos detalles que conviene preguntar aunque parezcan menores. Primero, la altura libre: cada modelo pide un mínimo (el Castillo Baby necesita 3.2 m; el Barco Pirata, 5.2 m), así que un proveedor serio te pregunta si hay cables, ramas o techo antes de confirmar. Segundo, la corriente: el soplador funciona toda la renta y necesita un contacto cercano; en la guía sobre [consumo eléctrico, contacto y extensión](/blog/cuanta-luz-consume-un-inflable-contacto-extension/) explicamos qué revisar en casa.

@@ -87,7 +87,7 @@ Para Jungla, revisa una base de 5 × 3 m y, sobre todo, el despeje alrededor que
 
 Una vez que ubiques dos opciones, toma fotos desde cada esquina y otra mirando hacia arriba. Envíalas junto con la fecha y las edades de los invitados para confirmar si el sitio es viable.
 
-![Claro de pasto nivelado en un parque con mesas a la sombra de los árboles a un costado](/img/blog/fiesta-infantil-en-parque-con-inflable/escena-1.avif "Un claro plano, lejos de andadores y con las mesas a la sombra, es el punto ideal para el montaje.")
+![Claro de pasto nivelado en un parque con mesas a la sombra de los árboles a un costado](/img/blog/fiesta-infantil-en-parque-con-inflable/parque-con-explanada-de-pasto-y-mesas.avif "Un claro plano, lejos de andadores y con las mesas a la sombra, es el punto ideal para el montaje.")
 ![Inflable Jungla instalado en el patio de una escuela para la kermés](/img/inflables/mini-jungla/mini-jungla-kermes-escolar.avif "Jungla en una kermés escolar")
 
 ## ¿De dónde sale la corriente para el motor del inflable?

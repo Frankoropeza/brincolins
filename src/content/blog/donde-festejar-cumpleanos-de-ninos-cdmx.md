@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/donde-festejar-cumpleanos-de-ninos-cdmx/portada.avif"
+heroImage: "/img/blog/donde-festejar-cumpleanos-de-ninos-cdmx/jardin-para-fiesta-infantil-con-mesas-y-brincolin.avif"
 heroImageAlt: "Dónde festejar cumpleaños de niños en CDMX: jardín de una casa en el sur de la ciudad con un inflable de colores, mesas con mantel y sillas plegables, árboles al fondo, luz de media mañana, sin personas"
 intro:
   - "Antes de la temática, el pastel o la lista de invitados, hay una pregunta que define todo lo demás: dónde se hace la fiesta. En la Ciudad de México y el Estado de México las opciones van del patio de la casa a un jardín de eventos, pasando por la azotea, el área común del condominio, un parque o una ludoteca."
@@ -146,8 +146,8 @@ Lleva esta lista en el celular cuando visites o llames. Sirve para salón, quint
 
 Para salones, la guía de [qué preguntarle al salón de fiestas antes de llevar un inflable](/blog/inflable-en-salon-de-fiestas-que-preguntar/) profundiza en altura, horario y tablero eléctrico.
 
-![Área común de una privada en el Estado de México con pasto recortado, bancas de concreto, un salón de usos múltiples con puertas abiertas al fondo y un contacto eléctrico en la pared exterior, sin personas, luz de media tarde](/img/blog/donde-festejar-cumpleanos-de-ninos-cdmx/escena-1.avif "Un área común con pasto plano, contacto cercano y salón techado resuelve espacio y plan de lluvia")
-![Jardín de eventos en las afueras de la Ciudad de México con pasto amplio, árboles grandes, un toldo blanco con mesas y un inflable grande de colores a un costado, cerros al fondo, luz de mediodía, sin personas](/img/blog/donde-festejar-cumpleanos-de-ninos-cdmx/escena-2.avif "En una quinta o jardín de eventos cabe un inflable grande, pero conviene tener toldo como plan de lluvia")
+![Área común de una privada en el Estado de México con pasto recortado, bancas de concreto, un salón de usos múltiples con puertas abiertas al fondo y un contacto eléctrico en la pared exterior, sin personas, luz de media tarde](/img/blog/donde-festejar-cumpleanos-de-ninos-cdmx/jardin-comun-con-bancas-y-salon.avif "Un área común con pasto plano, contacto cercano y salón techado resuelve espacio y plan de lluvia")
+![Jardín de eventos en las afueras de la Ciudad de México con pasto amplio, árboles grandes, un toldo blanco con mesas y un inflable grande de colores a un costado, cerros al fondo, luz de mediodía, sin personas](/img/blog/donde-festejar-cumpleanos-de-ninos-cdmx/jardin-con-carpa-blanca-e-inflable.avif "En una quinta o jardín de eventos cabe un inflable grande, pero conviene tener toldo como plan de lluvia")
 
 ## ¿Qué permisos se necesitan según el lugar?
 

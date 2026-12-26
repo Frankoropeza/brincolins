@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-infantil-sustentable-sin-plasticos/portada.avif"
+heroImage: "/img/blog/fiesta-infantil-sustentable-sin-plasticos/mesa-sustentable-con-vajilla-reutilizable-y-despachador.avif"
 heroImageAlt: "Mesa de fiesta infantil sustentable en un jardín con platos de peltre, vasos de vidrio, servilletas de tela, banderines de tela y un garrafón de agua con despachador"
 intro:
   - "Una fiesta infantil de 30 invitados puede dejar varias bolsas de basura: platos, vasos, cubiertos, globos reventados, envolturas, bolsitas de recuerdo y adornos que ya no sirven al día siguiente."
@@ -86,8 +86,8 @@ La mejor vajilla es la que ya existe: la tuya, la de la familia o una rentada. L
 
 Para el pastel sirven platitos pequeños de la casa o de peltre y cucharas de metal. Si usas compostables, que sean solo para este momento y sepáralos aparte.
 
-![Mesa de jardín con platos de peltre de colores apilados, vasos de vidrio con pinzas de madera marcadas con nombres, servilletas de tela dobladas y cubiertos de metal en un frasco](/img/blog/fiesta-infantil-sustentable-sin-plasticos/escena-1.avif "Un vaso marcado por niño y vajilla que se lava recortan la mayor parte de la basura de la fiesta")
-![Estación de residuos en el patio de una casa con tres botes de colores rotulados con dibujos sencillos, junto a una mesa de comida, con el jardín al fondo y luz de tarde](/img/blog/fiesta-infantil-sustentable-sin-plasticos/escena-2.avif "Botes rotulados con dibujos junto a la mesa de comida: la separación se hace en el momento, no al día siguiente")
+![Mesa de jardín con platos de peltre de colores apilados, vasos de vidrio con pinzas de madera marcadas con nombres, servilletas de tela dobladas y cubiertos de metal en un frasco](/img/blog/fiesta-infantil-sustentable-sin-plasticos/platos-de-peltre-con-vasos-y-servilletas-reutilizables.avif "Un vaso marcado por niño y vajilla que se lava recortan la mayor parte de la basura de la fiesta")
+![Estación de residuos en el patio de una casa con tres botes de colores rotulados con dibujos sencillos, junto a una mesa de comida, con el jardín al fondo y luz de tarde](/img/blog/fiesta-infantil-sustentable-sin-plasticos/botes-de-colores-para-separar-residuos-en-fiestas.avif "Botes rotulados con dibujos junto a la mesa de comida: la separación se hace en el momento, no al día siguiente")
 
 ## ¿Cómo servir bebidas sin botellitas?
 

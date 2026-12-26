@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Ideas"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/blog/fiesta-de-futbol-infantil-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-de-futbol-infantil-con-inflable/cancha-infantil-de-futbol-con-castillo-inflable.avif"
 heroImageAlt: "Fiesta de futbol infantil en un jardín del Estado de México: mini cancha marcada con cinta blanca, porterías pequeñas, balones y un inflable de colores al fondo, luz de tarde"
 intro:
   - "A muchos niños les basta un balón para ser felices, pero una fiesta de futbol infantil necesita más que eso: equipos parejos, partidos cortos, algo que hacer mientras otros juegan y una pausa para que nadie termine agotado o peleado."
@@ -93,8 +93,8 @@ No necesitas una cancha de verdad. Con cinta, conos y dos porterías pequeñas t
 
 En el extremo opuesto o en un área distinta, nunca detrás de una portería. Un balón fuerte que golpee a un niño mientras brinca es un riesgo evitable. Si el espacio es limitado, prioriza el inflable y reduce la cancha. Para revisar qué piso necesita cada zona, la guía de [cómo instalar un inflable en explanada, cancha o estacionamiento](/blog/instalar-inflable-en-explanada-cancha-estacionamiento/) explica anclaje, superficie y conexión.
 
-![Patio amplio de una casa en el Estado de México con líneas de cinta blanca en el piso, dos porterías plegables pequeñas, conos naranjas y balones, sin personas, luz de mañana](/img/blog/fiesta-de-futbol-infantil-con-inflable/escena-1.avif "Cinta, conos y dos porterías plegables bastan para una mini cancha en patio o jardín")
-![Mesa en un jardín con medallas de listón tricolor, una copa de cartón dorado, pañoletas de colores dobladas y una cartulina con tabla de resultados, sin personas, luz de atardecer](/img/blog/fiesta-de-futbol-infantil-con-inflable/escena-2.avif "Medallas para todos y una tabla de resultados visible mantienen el torneo emocionante hasta el final")
+![Patio amplio de una casa en el Estado de México con líneas de cinta blanca en el piso, dos porterías plegables pequeñas, conos naranjas y balones, sin personas, luz de mañana](/img/blog/fiesta-de-futbol-infantil-con-inflable/cancha-de-futbol-en-patio-con-dos-porterias.avif "Cinta, conos y dos porterías plegables bastan para una mini cancha en patio o jardín")
+![Mesa en un jardín con medallas de listón tricolor, una copa de cartón dorado, pañoletas de colores dobladas y una cartulina con tabla de resultados, sin personas, luz de atardecer](/img/blog/fiesta-de-futbol-infantil-con-inflable/medallas-tricolores-y-copa-para-torneo-infantil.avif "Medallas para todos y una tabla de resultados visible mantienen el torneo emocionante hasta el final")
 
 ## ¿Qué papel tiene el inflable en una fiesta de futbol?
 

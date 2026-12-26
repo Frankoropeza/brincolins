@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/cuanta-comida-por-nino-fiesta-infantil/portada.avif"
+heroImage: "/img/blog/cuanta-comida-por-nino-fiesta-infantil/mesa-de-fiesta-infantil-con-pizzas-y-pastel.avif"
 heroImageAlt: "Mesa de fiesta infantil en un jardín con pizzas, charolas de botana, vasos y pastel, lista antes de que lleguen los invitados"
 tags:
   - "cuánta comida por niño fiesta infantil"
@@ -114,8 +114,8 @@ Los niños que brincan sudan y toman más agua de lo que esperas. Calcula de med
 
 Para bolsitas o bolos, de 100 a 200 g por niño. Si además hay mesa de dulces, cuenta de 6 a 10 piezas por niño entre ambas cosas. La guía para montar una [mesa de dulces con inflable en tu cumpleaños](/blog/mesa-dulces-inflable-cumpleanos-cdmx/) te da ideas de presentación y cantidades.
 
-![Mesa de comida para fiesta infantil en un patio con pizzas, vasos con nombre y jarras de agua de sabor](/img/blog/cuanta-comida-por-nino-fiesta-infantil/escena-1.avif "La mesa lista antes de la pausa de comida")
-![Niños de espaldas sentados en una mesa de jardín comiendo pastel mientras un inflable genérico espera al fondo](/img/blog/cuanta-comida-por-nino-fiesta-infantil/escena-2.avif "La comida se sirve en una pausa, lejos de la entrada del inflable")
+![Mesa de comida para fiesta infantil en un patio con pizzas, vasos con nombre y jarras de agua de sabor](/img/blog/cuanta-comida-por-nino-fiesta-infantil/mesa-con-rebanadas-de-pizza-y-aguas-frescas.avif "La mesa lista antes de la pausa de comida")
+![Niños de espaldas sentados en una mesa de jardín comiendo pastel mientras un inflable genérico espera al fondo](/img/blog/cuanta-comida-por-nino-fiesta-infantil/invitados-infantiles-comiendo-pastel-frente-al-brincolin.avif "La comida se sirve en una pausa, lejos de la entrada del inflable")
 
 ## Tabla para 10, 20, 30 y 50 niños
 

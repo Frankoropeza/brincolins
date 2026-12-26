@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "14 min"
-heroImage: "/img/blog/coordinacion-proveedores-fiesta-infantil-cdmx/portada.avif"
+heroImage: "/img/blog/coordinacion-proveedores-fiesta-infantil-cdmx/montaje-de-mesas-para-fiesta-en-jardin.avif"
 heroImageAlt: "Jardín en preparación para una fiesta infantil, con mesas a medio montar y cajas de proveedores en la entrada"
 intro:
   - "Organizar una fiesta infantil en CDMX no es solo elegir el pastel y mandar las invitaciones. Es coordinar una pequeña logística de proveedores: el inflable, los snacks, la decoración, la comida, el animador y a veces el fotógrafo. Cuando cada uno hace su parte en el momento correcto, la fiesta fluye sola; cuando algo se descoordina, el desorden se nota."
@@ -116,7 +116,7 @@ En más de 20 años hemos visto casi todos los errores posibles. No los comparti
 6. **Olvidar las instrucciones de acceso.** En condominios, fraccionamientos o edificios, sobre todo en zonas como Satélite, Santa Fe o Del Valle, el acceso para proveedores puede tener protocolos específicos. Comunica con anticipación el nombre del portero, el código de acceso y dónde pueden estacionarse.
 7. **No tener un coordinador designado.** El anfitrión no puede coordinar proveedores y atender invitados al mismo tiempo. Nombra a un familiar de confianza y dale la información de todos los proveedores.
 
-![Mesa de jardín con una lista de horarios escrita a mano, un celular y un rollo de cinta adhesiva, con proveedores de espaldas descargando cajas al fondo](/img/blog/coordinacion-proveedores-fiesta-infantil-cdmx/escena-1.avif "Una lista de horarios y una persona que reciba a cada proveedor evitan casi todos los tropiezos")
+![Mesa de jardín con una lista de horarios escrita a mano, un celular y un rollo de cinta adhesiva, con proveedores de espaldas descargando cajas al fondo](/img/blog/coordinacion-proveedores-fiesta-infantil-cdmx/lista-manuscrita-y-celular-junto-a-cajas.avif "Una lista de horarios y una persona que reciba a cada proveedor evitan casi todos los tropiezos")
 ![Inflable Gusanitos instalado en el jardín de una casa en CDMX](/img/inflables/gusanitos/gusanitos-jardin-casa.avif "Gusanitos en el jardín de una casa")
 
 ## ¿Cómo es un cronograma de fiesta infantil de 4 horas?

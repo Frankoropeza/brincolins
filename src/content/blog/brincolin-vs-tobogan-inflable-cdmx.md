@@ -94,7 +94,7 @@ Precios netos por evento, con instalación y recolección; con factura se suma 1
 
 Fíjate en la columna de altura libre. El Barco Pirata pide 5.2 m: una rama, un cable de luz o un toldo por debajo de esa altura lo descartan aunque el piso sobre. El Extremo pide menos altura (4.5 m), pero 8 m de largo. Los modelos con tobogán son de exterior; si la fiesta es bajo techo, la decisión se reduce a brincolín.
 
-![Jardín amplio y plano con pasto parejo, árboles al fondo y una cinta métrica extendida sobre el piso](/img/blog/brincolin-vs-tobogan-inflable-cdmx/escena-1.avif "Un tobogán inflable necesita largo, altura libre y piso plano en toda el área")
+![Jardín amplio y plano con pasto parejo, árboles al fondo y una cinta métrica extendida sobre el piso](/img/blog/brincolin-vs-tobogan-inflable-cdmx/jardin-plano-con-cinta-metrica-sobre-pasto.avif "Un tobogán inflable necesita largo, altura libre y piso plano en toda el área")
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 
 ## ¿Qué tipos de resbaladilla hay en el catálogo?

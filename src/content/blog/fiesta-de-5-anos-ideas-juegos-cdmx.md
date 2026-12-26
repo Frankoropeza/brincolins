@@ -169,7 +169,7 @@ Estos seis no piden material especial y los entiende cualquier niño de 5 años 
 - **Dibujo gigante.** Un rollo de papel kraft en el piso y crayones, ideal para quien no quiere brincar.
 - **Piñata por turnos de edad.** Primero los chicos, después los grandes, con un adulto cuidando la distancia.
 
-![Niños de unos 5 años jugando a las estatuas en un jardín mientras esperan su turno](/img/blog/fiesta-de-5-anos-ideas-juegos-cdmx/escena-1.avif "Un juego de una sola regla mantiene ocupados a los que esperan turno.")
+![Niños de unos 5 años jugando a las estatuas en un jardín mientras esperan su turno](/img/blog/fiesta-de-5-anos-ideas-juegos-cdmx/juego-infantil-al-aire-libre-en-jardin.avif "Un juego de una sola regla mantiene ocupados a los que esperan turno.")
 ![Inflable Dragones Rojos instalado en el área verde común de una privada](/img/inflables/dragones-rojos/dragones-rojos-privada-condominio.avif "Dragones Rojos en el área común de una privada")
 
 ¿Vas a sentar a los niños para dibujar o comer? Considera sumar [mesas y sillitas infantiles](/servicios/mobiliario-para-fiestas/). Y si prefieres una actividad lista, el [paquete con mesa, sillitas y una hora de pintacaritas](/servicios/paquetes-de-fiesta/) funciona como segunda estación sin que tú la organices.

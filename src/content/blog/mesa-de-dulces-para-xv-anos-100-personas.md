@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "xv-anos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-para-xv-anos-100-personas/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-xv-anos-100-personas/mesa-larga-de-xv-anos-con-arreglos-florales.avif"
 heroImageAlt: "Mesa de dulces para XV años de 100 personas en un salón con jardín del Estado de México: mesa larga con frascos de vidrio llenos de malvaviscos, gomitas y chocolates envueltos en rosa palo y blanco, soportes dorados de varias alturas, backdrop floral sin letras legibles, luz cálida, encuadre amplio frontal"
 intro:
   - "Cien invitados es el número más común en unos XV, y también el punto donde más se duda con la mesa de dulces: si se calcula de menos, a las once de la noche los frascos están vacíos; si se calcula de más, sobran bolsas enteras. A eso se suma qué variedades poner, qué tamaño de mesa pedir al salón y qué nivel de servicio contratar."
@@ -93,8 +93,8 @@ Más allá del dulce, una mesa de XV completa tiene estas piezas. Lo que cambia 
 - **Montaje y operación.** Montaje 2 horas antes y operación durante la recepción; operador dedicado desde Premium y operación extendida hasta el cierre en Luxury.
 - **Extras de Luxury.** Chocolates importados, fuente de chocolate o de chamoy, mesa de postres gourmet complementaria y fotografía profesional de la mesa.
 
-![Detalle de una mesa de dulces de XV años en un salón de la Ciudad de México: frascos de vidrio grandes llenos de malvaviscos blancos y gomitas rosa, chocolates envueltos en dorado, macarons pastel en un soporte de dos pisos y etiquetas iguales sin texto legible, luz cálida, encuadre cerrado de tres cuartos](/img/blog/mesa-de-dulces-para-xv-anos-100-personas/escena-1.avif "Frascos grandes y llenos: así se ve una mesa calculada para 100 invitados")
-![Jardín de eventos en el Estado de México al atardecer con una mesa de dulces larga en rosa palo y dorado bajo carpa en primer plano y, a varios metros al fondo sobre el pasto, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, con niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-para-xv-anos-100-personas/escena-2.avif "La mesa bajo carpa y el Castillo Blanco al fondo, separados por un pasillo")
+![Detalle de una mesa de dulces de XV años en un salón de la Ciudad de México: frascos de vidrio grandes llenos de malvaviscos blancos y gomitas rosa, chocolates envueltos en dorado, macarons pastel en un soporte de dos pisos y etiquetas iguales sin texto legible, luz cálida, encuadre cerrado de tres cuartos](/img/blog/mesa-de-dulces-para-xv-anos-100-personas/chocolates-dorados-y-macarons-para-xv-anos.avif "Frascos grandes y llenos: así se ve una mesa calculada para 100 invitados")
+![Jardín de eventos en el Estado de México al atardecer con una mesa de dulces larga en rosa palo y dorado bajo carpa en primer plano y, a varios metros al fondo sobre el pasto, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, con niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-para-xv-anos-100-personas/postres-rosas-con-castillo-blanco-al-atardecer.avif "La mesa bajo carpa y el Castillo Blanco al fondo, separados por un pasillo")
 
 ## ¿Qué dulces para mesa de dulces de XV años elegir y cuántas variedades?
 

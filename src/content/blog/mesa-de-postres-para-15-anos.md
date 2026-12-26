@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-postres"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-postres-para-15-anos/portada.avif"
+heroImage: "/img/blog/mesa-de-postres-para-15-anos/mesa-de-postres-rosas-para-xv-anos.avif"
 heroImageAlt: "Mesa de postres para 15 años en un salón de eventos de la Ciudad de México: macarons rosa palo, mini pasteles con detalles dorados, cheesecakes individuales y petit fours en cake stands dorados de varias alturas, flores naturales y luz cálida, encuadre frontal, sin personas ni texto"
 intro:
   - "En unos XV años la mesa de postres tiene dos trabajos: verse increíble en las fotos de la quinceañera y alimentar a una fiesta que dura hasta la madrugada. Si se elige solo por lo bonito, a medianoche quedan charolas vacías o postres derretidos; si se elige solo por lo práctico, no combina con el vestido ni con la decoración."
@@ -77,8 +77,8 @@ Si los XV tienen un estilo juvenil marcado, la guía de [mesa de dulces juvenil 
 
 Los adolescentes comen distinto que los adultos: van a la mesa varias veces, de pasada, entre canciones. Para ellos funcionan los postres que se comen de un bocado y sin cubiertos, como cake pops, brownies, galletas decoradas y donas pequeñas. Ponlos en la parte de la mesa más cercana a la pista, en charolas bajas, y deja la repostería fina en las bases altas, donde la buscan los adultos.
 
-![Detalle de postres para XV años en un salón de Naucalpan: macarons rosa palo y dorado apilados en un cake stand de cristal, mini pasteles individuales con hoja dorada, cake pops en base acrílica y tartaletas de frutos rojos, flores blancas, luz cálida y fondo desenfocado, toma cerrada, sin texto](/img/blog/mesa-de-postres-para-15-anos/escena-1.avif "Macarons y mini pasteles en la paleta del vestido: lo que más sale en las fotos de los XV")
-![Jardín de eventos en el Estado de México de noche, con la mesa de postres de XV iluminada con luz cálida bajo una carpa a la izquierda y, al fondo y separado por el pasto, el inflable Castillo Blanco, blanco puro, montado en exterior, guirnaldas de luces, niños de espaldas fuera de foco](/img/blog/mesa-de-postres-para-15-anos/escena-2.avif "Los primos chicos en el Castillo Blanco, lejos de la pista y de la mesa de postres")
+![Detalle de postres para XV años en un salón de Naucalpan: macarons rosa palo y dorado apilados en un cake stand de cristal, mini pasteles individuales con hoja dorada, cake pops en base acrílica y tartaletas de frutos rojos, flores blancas, luz cálida y fondo desenfocado, toma cerrada, sin texto](/img/blog/mesa-de-postres-para-15-anos/macarons-rosas-con-minipasteles-y-tartaletas.avif "Macarons y mini pasteles en la paleta del vestido: lo que más sale en las fotos de los XV")
+![Jardín de eventos en el Estado de México de noche, con la mesa de postres de XV iluminada con luz cálida bajo una carpa a la izquierda y, al fondo y separado por el pasto, el inflable Castillo Blanco, blanco puro, montado en exterior, guirnaldas de luces, niños de espaldas fuera de foco](/img/blog/mesa-de-postres-para-15-anos/mesa-de-postres-iluminada-con-castillo-inflable-blanco.avif "Los primos chicos en el Castillo Blanco, lejos de la pista y de la mesa de postres")
 
 ## ¿Cuántos postres calcular para unos XV años?
 

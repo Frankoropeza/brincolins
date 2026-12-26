@@ -7,7 +7,7 @@ publishDate: "2026-12-09"
 category: "Organización de fiestas"
 author: "Equipo BRINCOLINS"
 readTime: "8 min"
-heroImage: "/img/blog/zonas-de-una-fiesta-infantil-inflable-dulces-y-comida/portada.avif"
+heroImage: "/img/blog/zonas-de-una-fiesta-infantil-inflable-dulces-y-comida/brincolin-de-colores-con-rampa-sobre-pasto.avif"
 heroImageAlt: "Jardín de fiesta infantil con un inflable de colores montado al fondo y mesas de invitados en primer plano"
 intro:
   - "En una fiesta infantil casi todo el espacio se decide por una pieza: el inflable. Ocupa más metros que ninguna otra cosa, necesita una zona de seguridad alrededor, hace ruido por el motor y exige que un adulto lo vigile. Lo demás se acomoda a su alrededor."

@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/medidas-de-inflables-para-fiestas-tabla/portada.avif"
+heroImage: "/img/blog/medidas-de-inflables-para-fiestas-tabla/cinta-metrica-y-croquis-del-patio-en-libreta.avif"
 heroImageAlt: "Cinta métrica extendida sobre el piso de un patio con libreta de notas, antes de instalar un inflable"
 intro:
   - "Antes de elegir modelo por color o temática, hay una pregunta que decide todo: ¿cabe? Un inflable que no entra en tu patio, que choca con un tendedero o que no pasa por el zaguán no se instala, por bonito que sea."
@@ -115,8 +115,8 @@ Necesitas una cinta métrica de al menos 5 metros (mejor de 8), una libreta o el
 
 Con esas seis medidas y dos fotos (una general del área y otra del acceso) podemos decirte qué modelos entran. Si te falta alguna, mándanos lo que tengas y lo completamos juntos.
 
-![Patio de una casa con el área de instalación marcada en el piso, cinta métrica y gis](/img/blog/medidas-de-inflables-para-fiestas-tabla/escena-1.avif "Medir el área despejada y anotar la medida más corta evita sorpresas el día de la fiesta")
-![Jardín de una casa con mesas plegables a un lado y un área de pasto despejada al centro, luz de tarde](/img/blog/medidas-de-inflables-para-fiestas-tabla/escena-2.avif "El acomodo de mesas y sillas se decide después de reservar el área del inflable")
+![Patio de una casa con el área de instalación marcada en el piso, cinta métrica y gis](/img/blog/medidas-de-inflables-para-fiestas-tabla/patio-marcado-para-inflable-con-cinta-metrica.avif "Medir el área despejada y anotar la medida más corta evita sorpresas el día de la fiesta")
+![Jardín de una casa con mesas plegables a un lado y un área de pasto despejada al centro, luz de tarde](/img/blog/medidas-de-inflables-para-fiestas-tabla/jardin-despejado-con-mesas-plegables-a-un-lado.avif "El acomodo de mesas y sillas se decide después de reservar el área del inflable")
 
 ### ¿Qué hacer si el espacio es irregular?
 

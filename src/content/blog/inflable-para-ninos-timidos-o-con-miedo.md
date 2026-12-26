@@ -115,7 +115,7 @@ Si a tu hijo le gusta entrar por el túnel y volver a verte al pie de la resbala
 | Hermanos de distinta edad | Separar turnos por edades cercanas | Pedir al mayor que “lo cuide” mientras juega con fuerza |
 | Mucho ruido en el salón | Bajar la bocina durante el primer bloque de juego | Añadir consignas gritadas o música junto a la entrada |
 
-![Niño pequeño de espaldas tomado de la mano de un adulto, observando a distancia una zona de juego en un patio con globos](/img/blog/inflable-para-ninos-timidos-o-con-miedo/escena-1.avif "Mirar primero, de la mano de alguien conocido, también es participar.")
+![Niño pequeño de espaldas tomado de la mano de un adulto, observando a distancia una zona de juego en un patio con globos](/img/blog/inflable-para-ninos-timidos-o-con-miedo/madre-e-hija-de-la-mano-frente-al-brincolin.avif "Mirar primero, de la mano de alguien conocido, también es participar.")
 ![Inflable Gusanitos instalado en el patio de una escuela para la kermés](/img/inflables/gusanitos/gusanitos-kermes-escolar.avif "Gusanitos en una kermés escolar")
 
 ## ¿Qué reglas hacen más fácil que un niño se anime cuando quiera?

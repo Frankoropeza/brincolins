@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-postres"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mini-postres-para-mesa-de-dulces/portada.avif"
+heroImage: "/img/blog/mini-postres-para-mesa-de-dulces/mini-postres-en-bases-doradas-escalonadas.avif"
 heroImageAlt: "Mini postres para mesa de dulce en un salón de eventos de la Ciudad de México: tartaletas de fruta, macarons en tonos rosa y crema, mini cheesecakes y brownies en cuadro sobre cake stands dorados de tres alturas, mantel blanco, luz cálida lateral, encuadre frontal a la altura de la mesa, sin personas"
 intro:
   - "Los mini postres son lo que hace que una mesa de dulces se vea completa: le dan altura, textura y algo que comer que no sea gomita. El problema es que no todos sirven. Algunos se derriten a la hora, otros piden cuchara y plato, y otros se ven increíbles en la foto pero nadie sabe cómo agarrarlos."
@@ -99,8 +99,8 @@ Trufas, cake pops y fresas con chocolate son los primeros que desaparecen. Si la
 
 Cocadas, mini conchas, polvorones, jericallas y flan en vasito le dan a la mesa un toque de casa que a los adultos les encanta. En la mesa de postres de MEDEDUL los postres mexicanos se suman desde el nivel Favorito. Si buscas algo más de panadería, la guía de [mini donas y mesa de donas](/blog/mini-donas-mesa-de-donas/) cuenta cómo montarlas en pared o en charola.
 
-![Detalle de mini postres sobre una charola dorada en una terraza de Coyoacán: mini cheesecakes con frutos rojos, tartaletas de fruta, macarons en rosa palo y crema, brownies en cuadro y trufas de chocolate, fondo de mantel blanco, luz natural suave de mediodía, toma cenital cerrada, sin personas ni texto](/img/blog/mini-postres-para-mesa-de-dulces/escena-1.avif "Cinco familias de mini postres en una sola charola: se comen con la mano y combinan con cualquier paleta")
-![Mesa de mini postres a la sombra de un árbol en un jardín del Estado de México, con cake stands blancos y dorados, y al fondo, a varios metros, el inflable Castillo de Princesas en rosa y azul turquesa con torres decorativas y resbaladilla, luz de tarde, niños de espaldas desenfocados](/img/blog/mini-postres-para-mesa-de-dulces/escena-2.avif "La mesa a la sombra y lejos de la salida del inflable: los postres se comen afuera y se brinca con las manos limpias")
+![Detalle de mini postres sobre una charola dorada en una terraza de Coyoacán: mini cheesecakes con frutos rojos, tartaletas de fruta, macarons en rosa palo y crema, brownies en cuadro y trufas de chocolate, fondo de mantel blanco, luz natural suave de mediodía, toma cenital cerrada, sin personas ni texto](/img/blog/mini-postres-para-mesa-de-dulces/mini-postres-surtidos-en-charola-dorada.avif "Cinco familias de mini postres en una sola charola: se comen con la mano y combinan con cualquier paleta")
+![Mesa de mini postres a la sombra de un árbol en un jardín del Estado de México, con cake stands blancos y dorados, y al fondo, a varios metros, el inflable Castillo de Princesas en rosa y azul turquesa con torres decorativas y resbaladilla, luz de tarde, niños de espaldas desenfocados](/img/blog/mini-postres-para-mesa-de-dulces/mini-postres-en-jardin-con-castillo-inflable.avif "La mesa a la sombra y lejos de la salida del inflable: los postres se comen afuera y se brinca con las manos limpias")
 
 ## ¿Qué postres para mesa de dulces aguantan el calor?
 

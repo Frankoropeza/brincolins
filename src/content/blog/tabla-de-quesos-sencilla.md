@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-quesos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/tabla-de-quesos-sencilla/portada.avif"
+heroImage: "/img/blog/tabla-de-quesos-sencilla/tabla-redonda-de-quesos-con-uvas-y-galletas.avif"
 heroImageAlt: "Tabla de quesos sencilla y pequeña sobre una tabla redonda de madera en la mesa de un patio en Tlalpan: una cuña de manchego, un brie entero con una rebanada abierta y cubos de queso chihuahua, galletas saladas, uvas y nueces, luz de tarde lateral, encuadre cenital cerrado"
 intro:
   - "No siempre hace falta una mesa enorme. Para una comida de domingo, una visita de los tíos o una reunión de 8 a 15 adultos, una tabla de quesos sencilla con tres quesos resuelve la botana, se arma en veinte minutos y se ve cuidada sin gastar de más. El problema es que muchas tablas caseras se ven pobres o se resecan antes de que lleguen los invitados."
@@ -108,8 +108,8 @@ El truco de las tablas que se ven abundantes no es poner más queso, sino no dej
 5. **Llena los huecos** con uvas en racimos pequeños, fresas partidas y nueces.
 6. **Si quieres una carne fría**, salami en rodajas formando una línea entre dos quesos. Con una basta.
 
-![Detalle de una tabla de quesos pequeña sobre madera clara en la cocina abierta de una casa en el Estado de México: triángulos de manchego en abanico, cubos de panela, un queso de cabra en medallones con miel, galletas saladas, fresas partidas y nueces, luz natural de ventana, encuadre cenital](/img/blog/tabla-de-quesos-sencilla/escena-1.avif "Tres quesos, cada uno con su corte: triángulos, cubos y medallones")
-![Terraza techada de una casa en la Ciudad de México con una tabla de quesos sencilla en una mesa baja y, a varios metros, el inflable Gusanitos con túnel verde de entrada, arcos y resbaladilla doble con dos gusanos, niños de espaldas desenfocados, luz suave de tarde](/img/blog/tabla-de-quesos-sencilla/escena-2.avif "La tabla en la mesa de los adultos y el Gusanitos a varios metros, a la vista")
+![Detalle de una tabla de quesos pequeña sobre madera clara en la cocina abierta de una casa en el Estado de México: triángulos de manchego en abanico, cubos de panela, un queso de cabra en medallones con miel, galletas saladas, fresas partidas y nueces, luz natural de ventana, encuadre cenital](/img/blog/tabla-de-quesos-sencilla/tabla-de-quesos-con-fresas-nueces-y-galletas.avif "Tres quesos, cada uno con su corte: triángulos, cubos y medallones")
+![Terraza techada de una casa en la Ciudad de México con una tabla de quesos sencilla en una mesa baja y, a varios metros, el inflable Gusanitos con túnel verde de entrada, arcos y resbaladilla doble con dos gusanos, niños de espaldas desenfocados, luz suave de tarde](/img/blog/tabla-de-quesos-sencilla/tabla-de-quesos-frente-a-inflable-gusanitos.avif "La tabla en la mesa de los adultos y el Gusanitos a varios metros, a la vista")
 
 ### Ideas para hacer tabla de quesos con lo que tienes en casa
 

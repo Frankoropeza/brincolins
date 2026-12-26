@@ -61,7 +61,7 @@ Repartiendo el protagonismo con decisiones que se vean: dos pasteles, dos mañan
 
 Dos pasteles chicos funcionan mejor que uno grande con dos nombres. Cada uno apaga sus velas, cada uno tiene su canción y su foto. ¿Tu presupuesto aprieta? Un pastel con dos mitades distintas también sirve. Lo que no funciona: un solo nombre. El pastel, la comida y la decoración los cotizas aparte con tus proveedores.
 
-![Mesa de jardín con dos pasteles pequeños de colores distintos, cada uno con sus velas, listos para dos mañanitas](/img/blog/fiesta-de-gemelos-o-hermanos-con-inflable/escena-1.avif "Dos pasteles chicos: cada festejado apaga sus velas y tiene su propia foto.")
+![Mesa de jardín con dos pasteles pequeños de colores distintos, cada uno con sus velas, listos para dos mañanitas](/img/blog/fiesta-de-gemelos-o-hermanos-con-inflable/dos-pasteles-con-velas-en-verde-y-azul.avif "Dos pasteles chicos: cada festejado apaga sus velas y tiene su propia foto.")
 ![Inflable Extremo instalado en el jardín de una casa en CDMX](/img/inflables/extremo/extremo-jardin-casa.avif "Extremo en el jardín de una casa")
 
 ### Dos momentos de protagonismo

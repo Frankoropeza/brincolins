@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "boda"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-dulces-para-boda-civil/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-boda-civil/mesa-marfil-para-boda-civil-con-bomboneras.avif"
 heroImageAlt: "Mesa de dulces para boda civil en la terraza de una casa en Coyoacán, mesa de 1.8 m con mantel marfil hasta el piso, bomboneras de cristal con almendras blancas y gomitas verde salvia, flores blancas al centro, luz natural de mediodía, encuadre frontal a la altura de la mesa"
 intro:
   - "Una boda civil casi nunca se parece a una boda de salón. El juez llega a la casa de los papás, al jardín de una tía o a un restaurante reservado, la ceremonia es de día y la lista de invitados es corta. La mesa de dulces tiene que caber en ese espacio, aguantar el sol de la tarde y verse bien en las fotos sin robarle sitio a la mesa del juez ni al pastel."
@@ -78,8 +78,8 @@ Algo alto al centro (un arreglo de flores o un cake stand de dos pisos) y frasco
 
 Las etiquetas con los nombres de los novios van incluidas en la mesa de boda. Es el toque que hace que la mesa se sienta de la boda y no de cualquier fiesta. Si quieres llevar la idea más lejos con madera, encaje y flores de campo, revisa las ideas de [mesa de dulces vintage para boda](/blog/mesa-de-dulces-vintage-para-boda/), que funcionan muy bien en jardín.
 
-![Detalle de una mesa de dulces para boda civil en jardín de Tlalpan: bomboneras de cristal con almendras confitadas blancas, merengues y gomitas verde salvia, galletas decoradas con iniciales doradas sobre cake stand blanco, ramitas de eucalipto, luz suave de tarde bajo sombra, encuadre cercano en diagonal, sin personas](/img/blog/mesa-de-dulces-para-boda-civil/escena-1.avif "Dos colores y piezas a distintas alturas bastan para una mesa civil")
-![Mesa de dulces para boda civil en blanco y verde salvia bajo una carpa en el jardín de una casa en el Estado de México, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de media tarde, encuadre abierto](/img/blog/mesa-de-dulces-para-boda-civil/escena-2.avif "La mesa a la sombra y el inflable en su propia zona del jardín")
+![Detalle de una mesa de dulces para boda civil en jardín de Tlalpan: bomboneras de cristal con almendras confitadas blancas, merengues y gomitas verde salvia, galletas decoradas con iniciales doradas sobre cake stand blanco, ramitas de eucalipto, luz suave de tarde bajo sombra, encuadre cercano en diagonal, sin personas](/img/blog/mesa-de-dulces-para-boda-civil/galletas-de-boda-con-almendras-confitadas-y-merengues.avif "Dos colores y piezas a distintas alturas bastan para una mesa civil")
+![Mesa de dulces para boda civil en blanco y verde salvia bajo una carpa en el jardín de una casa en el Estado de México, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de media tarde, encuadre abierto](/img/blog/mesa-de-dulces-para-boda-civil/postres-de-boda-entre-follaje-y-castillo-blanco.avif "La mesa a la sombra y el inflable en su propia zona del jardín")
 
 ## ¿Qué tamaño de mesa cabe en casa, jardín o restaurante?
 

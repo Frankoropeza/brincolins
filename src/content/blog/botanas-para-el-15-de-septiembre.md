@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-botanas"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/botanas-para-el-15-de-septiembre/portada.avif"
+heroImage: "/img/blog/botanas-para-el-15-de-septiembre/mesa-de-botanas-patrias-con-papel-picado.avif"
 heroImageAlt: "Mesa de botanas mexicanas para el 15 de septiembre en un patio de la Ciudad de México al anochecer: papel picado verde, blanco y rojo colgado, cazuelas de barro con cacahuates y habas, vasos de esquites, tostadas en canasta de palma, jícama y pepino con chile, foquitos cálidos encendidos"
 intro:
   - "La noche del 15 de septiembre y las posadas tienen algo en común: son fiestas largas, de noche, con mucha familia y casi siempre sin una cena formal a una hora fija. La botana termina siendo la comida, y si no se planea, a las nueve ya no queda nada o sobra todo lo que nadie quería."
@@ -109,8 +109,8 @@ Con pocos elementos la mesa se lee mexicana. No hace falta disfrazar a nadie.
 
 Si quieres que la [mesa de botanas](/servicios/mesas-de-dulces/mesa-de-botanas/) llegue montada, el nivel Favorito de MEDEDUL incluye decoración temática y sabores mexicanos con chamoy; los antojitos calientes se quedan en tu cocina.
 
-![Detalle de una mesa de botanas para fiestas patrias al anochecer: cazuelas de barro con cacahuate enchilado y habas tostadas, vasos de esquites con queso y chile, tostadas de frijol en canasta de palma, limones partidos en jarrito, papel picado verde blanco y rojo desenfocado arriba, luz cálida de foquitos](/img/blog/botanas-para-el-15-de-septiembre/escena-1.avif "Botana seca en barro y antojitos por tandas: la mesa aguanta toda la noche")
-![Jardín de una casa en el Estado de México en la tarde de una fiesta patria, mesa de botanas con papel picado tricolor a la sombra de una lona, y al fondo sobre el pasto el inflable Jungla de colores selva con dinosaurios y palmeras, niños de espaldas fuera de foco, luz de atardecer](/img/blog/botanas-para-el-15-de-septiembre/escena-2.avif "El inflable funciona en la primera parte de la fiesta, con luz, y la mesa sigue de noche")
+![Detalle de una mesa de botanas para fiestas patrias al anochecer: cazuelas de barro con cacahuate enchilado y habas tostadas, vasos de esquites con queso y chile, tostadas de frijol en canasta de palma, limones partidos en jarrito, papel picado verde blanco y rojo desenfocado arriba, luz cálida de foquitos](/img/blog/botanas-para-el-15-de-septiembre/esquites-y-tostadas-para-fiestas-patrias.avif "Botana seca en barro y antojitos por tandas: la mesa aguanta toda la noche")
+![Jardín de una casa en el Estado de México en la tarde de una fiesta patria, mesa de botanas con papel picado tricolor a la sombra de una lona, y al fondo sobre el pasto el inflable Jungla de colores selva con dinosaurios y palmeras, niños de espaldas fuera de foco, luz de atardecer](/img/blog/botanas-para-el-15-de-septiembre/mesa-tricolor-con-botanas-e-inflable-selvatico.avif "El inflable funciona en la primera parte de la fiesta, con luz, y la mesa sigue de noche")
 
 ## ¿Qué menú armar para una noche mexicana o una posada?
 

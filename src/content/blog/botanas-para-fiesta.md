@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-botanas"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/botanas-para-fiesta/portada.avif"
+heroImage: "/img/blog/botanas-para-fiesta/conos-de-palomitas-y-botanas-en-jardin.avif"
 heroImageAlt: "Botanas para fiesta en una mesa larga de jardín en la Ciudad de México: cazuelas de barro con cacahuate japonés y garapiñado, conos de palomitas, cubos de queso con palillo y vasos de pepino y jícama, mantel blanco, sombra de árbol y luz cálida de media tarde, encuadre en diagonal"
 intro:
   - "Las botanas son lo primero que los invitados buscan al llegar y lo último que se acaba cuando la fiesta se alarga. El problema es que casi siempre se compran a ojo: sobra fritura, falta algo fresco, los niños pequeños se quedan sin opciones que puedan comer y la mesa termina pegada a la entrada del inflable."
@@ -105,8 +105,8 @@ Las botanas para fiesta infantil se eligen primero por seguridad y después por 
 
 Pon la charola de los pequeños a su altura y cerca de donde se sientan los papás. Marca con una etiqueta lo que lleva cacahuate, nuez, leche o trigo, y pregunta por alergias al confirmar asistencia. Para una mesa completa de snacks y postres pensada solo para niños, revisa la guía de [mesa de snacks y postres para fiesta infantil](/blog/mesa-de-snacks-y-postres-fiesta-infantil/).
 
-![Detalle de botanas para fiesta sobre una mesa de madera clara en una terraza de la Ciudad de México: cazuelas pequeñas de barro con cacahuate japonés, garapiñado y enchilado, un tazón de palomitas, cubos de queso con palillos y vasos con bastones de pepino y jícama, limones partidos, luz natural lateral, encuadre cerrado desde arriba](/img/blog/botanas-para-fiesta/escena-1.avif "Una botana de cada grupo: salada, dulce, picante y fresca, cada una en su recipiente")
-![Jardín de una casa en el Estado de México con una mesa de botanas a la sombra de un árbol, y al fondo, a varios metros sobre el pasto, el inflable Dragones Rojos con dos dragones rojos, resbaladilla y mallas laterales, niños de espaldas fuera de foco, luz de tarde](/img/blog/botanas-para-fiesta/escena-2.avif "La mesa a la sombra y separada del inflable: la fila para brincar no se cruza con la de la botana")
+![Detalle de botanas para fiesta sobre una mesa de madera clara en una terraza de la Ciudad de México: cazuelas pequeñas de barro con cacahuate japonés, garapiñado y enchilado, un tazón de palomitas, cubos de queso con palillos y vasos con bastones de pepino y jícama, limones partidos, luz natural lateral, encuadre cerrado desde arriba](/img/blog/botanas-para-fiesta/botanas-con-palomitas-cacahuates-y-queso-en-cubos.avif "Una botana de cada grupo: salada, dulce, picante y fresca, cada una en su recipiente")
+![Jardín de una casa en el Estado de México con una mesa de botanas a la sombra de un árbol, y al fondo, a varios metros sobre el pasto, el inflable Dragones Rojos con dos dragones rojos, resbaladilla y mallas laterales, niños de espaldas fuera de foco, luz de tarde](/img/blog/botanas-para-fiesta/mesa-de-botanas-con-inflable-y-resbaladilla.avif "La mesa a la sombra y separada del inflable: la fila para brincar no se cruza con la de la botana")
 
 ## ¿Qué botanas para fiesta de adultos y de noche servir?
 

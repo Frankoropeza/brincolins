@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-dulces-mexicanos"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/dulces-tipicos-mexicanos/portada.avif"
+heroImage: "/img/blog/dulces-tipicos-mexicanos/mesa-de-dulces-tipicos-bajo-papel-picado.avif"
 heroImageAlt: "Mesa de dulces típicos mexicanos en el jardín de una casa en Coyoacán: cocadas, jamoncillos, glorias en celofán rojo, ates en cubos, alegrías y palanquetas en charolas de barro y canastas de palma, papel picado de colores encima, luz suave de media tarde, encuadre frontal a la altura de la mesa"
 intro:
   - "Quieres una mesa con dulces de los de antes, de esos que reconoce la abuela y que los niños prueban por curiosidad, pero al buscar te encuentras cien nombres sin orden: no sabes de dónde viene cada uno, cuál se derrite con el sol ni cuál se desmorona antes de que llegue el pastel."
@@ -102,8 +102,8 @@ Una mesa se monta antes de que lleguen los invitados y se queda varias horas. No
 
 La regla práctica: lo seco y envuelto va desde el inicio; lo que se ablanda va a la sombra y se repone; lo que lleva almíbar no va en la mesa principal, sino en vasitos que se sirven en un momento concreto.
 
-![Detalle de una charola de barro en un patio de Tlalpan con dulces típicos mexicanos ordenados por color: cocadas blancas y tostadas, jamoncillos rosas y blancos, glorias envueltas en celofán rojo, cubos de ate de guayaba sobre papel encerado y alegrías en bolsitas transparentes, luz natural de sombra, toma cenital cercana, sin personas](/img/blog/dulces-tipicos-mexicanos/escena-1.avif "Ordenar por color y servir envuelto hace que la charola se vea abundante y aguante toda la tarde")
-![Jardín de una casa en el Estado de México con una mesa de dulces típicos mexicanos bajo una carpa blanca, canastas de palma y papel picado, y a varios metros al fondo el inflable Jungla verde con dinosaurios y palmeras instalado sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/dulces-tipicos-mexicanos/escena-2.avif "La mesa a la sombra y el inflable Jungla a varios metros: las filas no se cruzan")
+![Detalle de una charola de barro en un patio de Tlalpan con dulces típicos mexicanos ordenados por color: cocadas blancas y tostadas, jamoncillos rosas y blancos, glorias envueltas en celofán rojo, cubos de ate de guayaba sobre papel encerado y alegrías en bolsitas transparentes, luz natural de sombra, toma cenital cercana, sin personas](/img/blog/dulces-tipicos-mexicanos/charola-de-dulces-tipicos-con-cocadas-y-alegrias.avif "Ordenar por color y servir envuelto hace que la charola se vea abundante y aguante toda la tarde")
+![Jardín de una casa en el Estado de México con una mesa de dulces típicos mexicanos bajo una carpa blanca, canastas de palma y papel picado, y a varios metros al fondo el inflable Jungla verde con dinosaurios y palmeras instalado sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/dulces-tipicos-mexicanos/dulces-tipicos-en-canastas-con-inflable-tropical.avif "La mesa a la sombra y el inflable Jungla a varios metros: las filas no se cruzan")
 
 ## ¿Cómo montar una mesa de dulces típicos mexicanos?
 

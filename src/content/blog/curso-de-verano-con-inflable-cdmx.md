@@ -128,7 +128,7 @@ Un día antes, revisa el pronóstico de tu alcaldía. ¿Anuncian lluvia para la 
 
 Aunque el inflable sea exterior, tu programa no tiene por qué detenerse. Prepara un salón con actividades de interior para mover a todos los grupos en minutos. Con eso, la lluvia te cambia el plan, pero no te arruina el día.
 
-![Salón de usos múltiples de una escuela preparado con mesas de manualidades y colchonetas como plan para días de lluvia](/img/blog/curso-de-verano-con-inflable-cdmx/escena-1.avif "Un salón techado listo con actividades permite mover a los grupos en minutos si llueve")
+![Salón de usos múltiples de una escuela preparado con mesas de manualidades y colchonetas como plan para días de lluvia](/img/blog/curso-de-verano-con-inflable-cdmx/salon-escolar-con-mesas-de-manualidades-y-colchonetas.avif "Un salón techado listo con actividades permite mover a los grupos en minutos si llueve")
 ![Inflable Jungla instalado en el patio de una escuela para la kermés](/img/inflables/mini-jungla/mini-jungla-kermes-escolar.avif "Jungla en una kermés escolar")
 
 ## ¿Cuál es tu plan B bajo techo si llueve toda la semana?

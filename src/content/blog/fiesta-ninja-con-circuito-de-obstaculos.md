@@ -172,7 +172,7 @@ Necesita poca, porque el circuito ya ocupa el centro visual. Con negro y rojo co
 
 ¿Lo que no te conviene? Arcos de globos de varios metros alrededor del circuito o adornos colgados cerca del inflable. Estorban el paso y compiten con la atracción principal. La decoración, la comida y el pastel los cotizas aparte con tus proveedores.
 
-![Mesa de pastel con mantel negro, faroles de papel rojos y estrellas de papel dobladas en un jardín](/img/blog/fiesta-ninja-con-circuito-de-obstaculos/escena-1.avif "Negro, rojo y estrellas de papel hechas en casa bastan para convertir el jardín en dojo.")
+![Mesa de pastel con mantel negro, faroles de papel rojos y estrellas de papel dobladas en un jardín](/img/blog/fiesta-ninja-con-circuito-de-obstaculos/mesa-ninja-con-pastel-y-faroles-rojos.avif "Negro, rojo y estrellas de papel hechas en casa bastan para convertir el jardín en dojo.")
 ![Inflable Extremo instalado en el patio de una escuela para la kermés](/img/inflables/extremo/extremo-kermes-escolar.avif "Extremo en una kermés escolar")
 
 ## ¿Cómo usar el cronómetro sin frustrar a los más chicos?

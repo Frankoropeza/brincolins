@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "pared-de-dulces"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/candy-bar-facil-y-economico/portada.avif"
+heroImage: "/img/blog/candy-bar-facil-y-economico/mesa-de-dulces-con-frascos-y-banderines-blancos.avif"
 heroImageAlt: "Candy bar fácil y económico en el patio de una casa de Iztapalapa: frascos de vidrio reutilizados sin etiqueta con gomitas y malvaviscos en amarillo y verde, cajas forradas de papel como bases, mantel liso blanco, banderín de papel sin texto, luz de mañana, encuadre frontal"
 intro:
   - "Un candy bar no tiene que costar lo mismo que la renta del salón. Muchas de las mesas que se ven en fotos parecen caras por la decoración y no por los dulces, y casi todo lo que les da ese aspecto se consigue con cosas que ya tienes en casa: frascos de mermelada, cajas de zapatos, un mantel liso y una buena elección de colores."
@@ -94,8 +94,8 @@ Si ya tienes un carrito de cocina, una repisa o un mueble con niveles, úsalo. L
 
 El inflable ya trae color. Si la decoración repite esos tonos, la fiesta se ve pensada sin comprar más. Con la Jungla, dulces verdes, amarillos y naranjas; con Gusanitos, verdes y un color fuerte de contraste.
 
-![Detalle de dulces para un candy bar sencillo en una cocina con luz de ventana en el Estado de México: frascos de vidrio reutilizados de distintos tamaños con gomitas verdes, malvaviscos amarillos y palomitas de colores, tapas atadas con listón verde, cucharitas de madera, encuadre cerrado sin etiquetas ni texto](/img/blog/candy-bar-facil-y-economico/escena-1.avif "Frascos reutilizados, dos colores y una cucharita por frasco")
-![Candy bar sencillo en verde y amarillo sobre una mesa con mantel blanco en un jardín de la Ciudad de México, a la sombra de una lona; a varios metros, al fondo, el inflable Jungla con dinosaurios, palmeras y colores de selva instalado sobre pasto, niños de espaldas y fuera de foco](/img/blog/candy-bar-facil-y-economico/escena-2.avif "La paleta del candy bar repite los colores del inflable Jungla")
+![Detalle de dulces para un candy bar sencillo en una cocina con luz de ventana en el Estado de México: frascos de vidrio reutilizados de distintos tamaños con gomitas verdes, malvaviscos amarillos y palomitas de colores, tapas atadas con listón verde, cucharitas de madera, encuadre cerrado sin etiquetas ni texto](/img/blog/candy-bar-facil-y-economico/frascos-con-gomitas-verdes-y-malvaviscos-amarillos.avif "Frascos reutilizados, dos colores y una cucharita por frasco")
+![Candy bar sencillo en verde y amarillo sobre una mesa con mantel blanco en un jardín de la Ciudad de México, a la sombra de una lona; a varios metros, al fondo, el inflable Jungla con dinosaurios, palmeras y colores de selva instalado sobre pasto, niños de espaldas y fuera de foco](/img/blog/candy-bar-facil-y-economico/mesa-verde-y-amarilla-con-inflable-selvatico.avif "La paleta del candy bar repite los colores del inflable Jungla")
 
 ## ¿Qué dulces conviene comprar si el presupuesto es corto?
 

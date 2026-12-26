@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-frutas"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-frutas-sencilla/portada.avif"
+heroImage: "/img/blog/mesa-de-frutas-sencilla/mesa-de-frutas-con-pina-entera-al-centro.avif"
 heroImageAlt: "Mesa de frutas sencilla en el jardín de una casa en la Ciudad de México: mantel blanco liso, piña entera con corona al centro, triángulos de sandía, cubos de melón y mango en charolas de madera, vasitos de fruta al frente, hojas verdes, luz suave de tarde bajo la sombra de un árbol"
 intro:
   - "Quieres poner fruta en la fiesta, pero te imaginas una charola con sandía aguada a media tarde y moscas encima. Pasa cuando se elige fruta que no aguanta, se corta todo de golpe y se saca al sol. Una mesa de frutas sencilla no necesita más presupuesto: necesita pocas decisiones bien tomadas."
@@ -105,8 +105,8 @@ Una mesa plana se ve como buffet de hotel. Con tres alturas se ve armada, y no n
 
 Las pasteleras de cristal, las tablas de madera y los frascos de vidrio que ya tienes en la cocina sirven. Lo importante es que todo lo que toca la fruta esté limpio y que las bases improvisadas queden firmes: una caja que se dobla con el peso de una charola mojada termina en el piso.
 
-![Detalle de una mesa de frutas sencilla en una terraza de la Ciudad de México: vasitos transparentes con cubos de sandía, melón y piña, brochetas de fresa, kiwi y uva paradas sobre media sandía boca abajo, chamoy y limones en tazones pequeños, luz lateral, encuadre cerrado](/img/blog/mesa-de-frutas-sencilla/escena-1.avif "Vasitos y brochetas: se toman con una mano y nadie mete los dedos en la charola")
-![Jardín de una casa en el Estado de México con una mesa de frutas sencilla bajo un árbol, charolas de madera con sandía y piña, y a varios metros al fondo el inflable Jungla con palmeras y dinosaurios en colores de selva sobre pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-frutas-sencilla/escena-2.avif "La mesa a la sombra y a varios metros del inflable: las filas no se cruzan")
+![Detalle de una mesa de frutas sencilla en una terraza de la Ciudad de México: vasitos transparentes con cubos de sandía, melón y piña, brochetas de fresa, kiwi y uva paradas sobre media sandía boca abajo, chamoy y limones en tazones pequeños, luz lateral, encuadre cerrado](/img/blog/mesa-de-frutas-sencilla/brochetas-de-fruta-sobre-media-sandia.avif "Vasitos y brochetas: se toman con una mano y nadie mete los dedos en la charola")
+![Jardín de una casa en el Estado de México con una mesa de frutas sencilla bajo un árbol, charolas de madera con sandía y piña, y a varios metros al fondo el inflable Jungla con palmeras y dinosaurios en colores de selva sobre pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-frutas-sencilla/charolas-con-sandia-y-pina-frente-al-inflable.avif "La mesa a la sombra y a varios metros del inflable: las filas no se cruzan")
 
 ## ¿Cómo decorar una mesa de frutas sencilla?
 

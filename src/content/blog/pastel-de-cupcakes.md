@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-donas-y-cupcakes"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/pastel-de-cupcakes/portada.avif"
+heroImage: "/img/blog/pastel-de-cupcakes/pastel-de-cupcakes-rosas-en-forma-del-tres.avif"
 heroImageAlt: "Pastel de cupcakes en forma de número 3 sobre una base de madera blanca, cupcakes juntos cubiertos con una sola capa de buttercream rosa y lila con chispas plateadas y una vela al centro, en la mesa de una terraza techada en Benito Juárez, luz natural suave, encuadre cenital"
 intro:
   - "El momento del pastel en una fiesta infantil suele tener el mismo problema: veinte niños esperando, un adulto con un cuchillo y una pila de platos que no alcanza. El pastel de cupcakes cambia esa escena: se canta, se soplan las velas y cada niño toma su cupcake sin que nadie tenga que partir nada."
@@ -95,8 +95,8 @@ Depende de la edad de los invitados, del tamaño de la fiesta y de qué tan impo
 
 **La combinación que más se ve:** un pastel tradicional pequeño para las mañanitas y la foto, y cupcakes para repartir. Así el pastel no tiene que alcanzar para todos. Para calcular ese pastel chico, la guía de [porciones y tamaños del pastel para fiesta infantil](/blog/pastel-fiesta-infantil-porciones-y-tamanos/) trae una tabla orientativa. Y si te interesa cómo vestir la mesa donde va el pastel, revisa las ideas de [decoración de la mesa de pastel](/blog/mesa-de-pastel-decoracion/).
 
-![Detalle de un pastel de cupcakes en forma de número 1 visto de cerca, cupcakes unidos por una capa continua de buttercream blanco con chispas de colores pastel y una vela delgada en el cupcake central, sobre base de madera clara, en un salón con luz de ventana, fondo crema desenfocado](/img/blog/pastel-de-cupcakes/escena-1.avif "Una capa continua de betún une los cupcakes; cada niño jala el suyo")
-![Salón de fiestas con piso de duela en la Ciudad de México con una mesa de cupcakes y donas pegada a la pared y, a varios metros, el inflable Castillo Baby, pequeño y de colores, de 2.5 por 2 metros, sobre tapete, sin personas, luz cálida interior](/img/blog/pastel-de-cupcakes/escena-2.avif "El Castillo Baby cabe bajo techo y deja espacio para la mesa del pastel")
+![Detalle de un pastel de cupcakes en forma de número 1 visto de cerca, cupcakes unidos por una capa continua de buttercream blanco con chispas de colores pastel y una vela delgada en el cupcake central, sobre base de madera clara, en un salón con luz de ventana, fondo crema desenfocado](/img/blog/pastel-de-cupcakes/pastel-de-cupcakes-en-forma-del-numero-uno.avif "Una capa continua de betún une los cupcakes; cada niño jala el suyo")
+![Salón de fiestas con piso de duela en la Ciudad de México con una mesa de cupcakes y donas pegada a la pared y, a varios metros, el inflable Castillo Baby, pequeño y de colores, de 2.5 por 2 metros, sobre tapete, sin personas, luz cálida interior](/img/blog/pastel-de-cupcakes/mesa-de-postres-con-inflable-en-salon.avif "El Castillo Baby cabe bajo techo y deja espacio para la mesa del pastel")
 
 ## ¿Cómo se arma un pastel de cupcakes paso a paso?
 

@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Dragones Rojos"
 author: "Equipo BRINCOLINS"
 readTime: "16 min"
-heroImage: "/img/blog/fiesta-de-dragones-y-caballeros-ideas/portada.avif"
+heroImage: "/img/blog/fiesta-de-dragones-y-caballeros-ideas/escudos-y-espadas-para-fiesta-de-caballeros.avif"
 heroImageAlt: "Jardín decorado para una fiesta de caballeros con banderines rojos y dorados, escudos de cartón y espadas de foam"
 galleryImages:
   - "/img/inflables/dragones-rojos/castillo-dragones-lateral-cdmx.avif"
@@ -95,7 +95,7 @@ Para que sea fácil de atender, separa tres áreas:
 - **Dulces o recuerdos:** ponlos a un costado, en recipientes bajos que no tapen la vista.
 - **Servilletas y platos:** sitúalos en el extremo opuesto para que quien se sirva no alcance las velas ni el pastel.
 
-![Mesa de pastel con mantel verde oscuro, platos dorados y escudos de cartón rojos contra una barda de jardín](/img/blog/fiesta-de-dragones-y-caballeros-ideas/escena-1.avif "Una base, una altura y un detalle personal: la mesa cuenta el tema sin sobrecargarse.")
+![Mesa de pastel con mantel verde oscuro, platos dorados y escudos de cartón rojos contra una barda de jardín](/img/blog/fiesta-de-dragones-y-caballeros-ideas/mesa-medieval-con-pastel-y-escudos-rojos.avif "Una base, una altura y un detalle personal: la mesa cuenta el tema sin sobrecargarse.")
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 
 Si hay comida caliente, bebidas o una mesa de adultos, no las mezcles con la estación de fotos. La foto principal se toma más tranquila cuando no hay filas frente al festejado. Para una celebración de seis años, puedes combinar esta mesa con los tiempos y juegos de la [fiesta de 6 años con brincolín de dragón](/blog/fiesta-de-6-anos-ideas-inflable/), sin pedirle a la decoración que también entretenga a todo el grupo. Si aún dudas entre modelos del mismo precio, la [comparativa de Dragones Rojos, Jungla y Gusanitos](/blog/inflables-de-1600-comparativa-dragones-jungla-gusanitos/) pone lado a lado edad, altura y uso en interior.

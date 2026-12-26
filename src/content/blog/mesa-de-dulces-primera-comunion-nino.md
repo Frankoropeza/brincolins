@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "primera-comunion"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/mesa-de-dulces-primera-comunion-nino/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-primera-comunion-nino/mesa-de-comunion-con-caliz-espigas-y-chocolates.avif"
 heroImageAlt: "Mesa de dulces para primera comunión de niño en blanco y azul en un jardín de Tlalpan: cáliz plateado al centro, espigas de trigo en jarrones, bomboneras de cristal con chocolates envueltos en azul y plata y galletas tipo hostia, luz de mediodía bajo un árbol, encuadre frontal"
 intro:
   - "En la primera comunión de un niño la mesa de dulces suele quedar en dos extremos: o tan sobria que parece de un evento de adultos, o tan llena de colores que se pierde el motivo religioso. Y el festejado, con 8 a 10 años, lo que más quiere es que sus amigos la pasen bien después de la misa."
@@ -105,8 +105,8 @@ A esta edad los piden mucho. El problema es la ropa blanca y la mantelería. Si 
 
 La mesa y el pastel se fotografían juntos. Un pastel blanco con espigas o con detalles en azul es el que mejor combina con estas paletas. La guía de [pastel para primera comunión](/blog/pastel-para-primera-comunion/) explica diseños para niño, tamaño por invitados y cómo montar la mesa del pastel.
 
-![Detalle de la mesa de dulces para primera comunión de niño: galletas redondas tipo hostia, chocolates envueltos en papel azul y plata dentro de una bombonera de cristal, tres espigas de trigo atadas con listón azul y un cáliz plateado pequeño, sobre mantel blanco y base de madera clara, luz natural lateral](/img/blog/mesa-de-dulces-primera-comunion-nino/escena-1.avif "Galletas hostia, chocolates en azul y plata y espigas de trigo")
-![Mesa de dulces de primera comunión en blanco y azul a la sombra de un árbol en un jardín de casa en la Ciudad de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Barco Pirata con su mástil, velas y tobogán, niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-primera-comunion-nino/escena-2.avif "La mesa a la sombra y el Barco Pirata aparte, para los amigos del festejado")
+![Detalle de la mesa de dulces para primera comunión de niño: galletas redondas tipo hostia, chocolates envueltos en papel azul y plata dentro de una bombonera de cristal, tres espigas de trigo atadas con listón azul y un cáliz plateado pequeño, sobre mantel blanco y base de madera clara, luz natural lateral](/img/blog/mesa-de-dulces-primera-comunion-nino/galletas-tipo-hostia-con-espigas-y-liston-azul.avif "Galletas hostia, chocolates en azul y plata y espigas de trigo")
+![Mesa de dulces de primera comunión en blanco y azul a la sombra de un árbol en un jardín de casa en la Ciudad de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Barco Pirata con su mástil, velas y tobogán, niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-primera-comunion-nino/mesa-azul-de-comunion-con-barco-pirata-inflable.avif "La mesa a la sombra y el Barco Pirata aparte, para los amigos del festejado")
 
 ## ¿Cuánto dulce y qué nivel de mesa necesitas?
 

@@ -8,7 +8,7 @@ updatedDate: "2026-11-06"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/invitaciones-fiesta-infantil-cuando-enviar/portada.avif"
+heroImage: "/img/blog/invitaciones-fiesta-infantil-cuando-enviar/tarjetas-en-blanco-con-sobres-de-colores.avif"
 heroImageAlt: "Invitaciones para fiesta infantil impresas sobre una mesa de madera junto a sobres de colores, un celular y una pluma, con luz natural de ventana"
 intro:
   - "La invitación es el primer contacto de tus invitados con la fiesta. Si llega tarde, la agenda de las familias ya está ocupada; si le faltan datos, tu teléfono se llena de preguntas la semana del evento."
@@ -114,8 +114,8 @@ Tres líneas resuelven casi todo:
 
 La tercera línea tranquiliza a las familias que no conocen el lugar. Si te preguntan qué más deben traer, la guía de [qué ropa llevar a una fiesta infantil con inflable](/blog/que-ropa-llevar-a-una-fiesta-infantil-con-inflable/) explica qué accesorios dejar en casa y qué outfit funciona para los adultos. Y es real: el inflable necesita supervisión adulta durante todo el evento. Si la fiesta es en una privada o un condominio, revisa también la guía para [fiestas infantiles en privada o condominio](/blog/fiesta-infantil-en-privada-o-condominio-cdmx/), que incluye qué avisar a la administración y a los invitados sobre el acceso.
 
-![Mano de un adulto escribiendo nombres en sobres de colores sobre una mesa de comedor, con una lista de invitados impresa al lado y luz de tarde](/img/blog/invitaciones-fiesta-infantil-cuando-enviar/escena-1.avif "Tener la lista de invitados a la mano mientras escribes los sobres evita repetir u olvidar a alguien")
-![Mesa de jardín con un celular mostrando una lista de confirmaciones, una libreta con nombres palomeados y una taza de café, en una casa de la Ciudad de México](/img/blog/invitaciones-fiesta-infantil-cuando-enviar/escena-2.avif "Una lista sencilla con niños, adultos y alergias por familia es todo lo que necesitas para cerrar confirmaciones")
+![Mano de un adulto escribiendo nombres en sobres de colores sobre una mesa de comedor, con una lista de invitados impresa al lado y luz de tarde](/img/blog/invitaciones-fiesta-infantil-cuando-enviar/sobres-de-colores-para-invitaciones-de-fiesta.avif "Tener la lista de invitados a la mano mientras escribes los sobres evita repetir u olvidar a alguien")
+![Mesa de jardín con un celular mostrando una lista de confirmaciones, una libreta con nombres palomeados y una taza de café, en una casa de la Ciudad de México](/img/blog/invitaciones-fiesta-infantil-cuando-enviar/confirmaciones-de-invitados-en-celular-y-libreta.avif "Una lista sencilla con niños, adultos y alergias por familia es todo lo que necesitas para cerrar confirmaciones")
 
 ## ¿Invitaciones digitales por WhatsApp o impresas?
 

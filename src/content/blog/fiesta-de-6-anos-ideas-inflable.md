@@ -121,7 +121,7 @@ Un menú práctico no requiere nombres temáticos ni porciones gigantes. Conside
 - Pastel después de la comida, cuando todos ya estén fuera del brincolín.
 - Un espacio aparte para que las familias adultas conversen sin atravesar la fila de los niños.
 
-![Mesa infantil con fruta, sándwiches y vasos de agua en un patio, lista para la pausa de la comida](/img/blog/fiesta-de-6-anos-ideas-inflable/escena-1.avif "La comida se sirve con el inflable cerrado y lejos de la zona de juego.")
+![Mesa infantil con fruta, sándwiches y vasos de agua en un patio, lista para la pausa de la comida](/img/blog/fiesta-de-6-anos-ideas-inflable/mesa-infantil-con-fruta-sandwiches-y-agua.avif "La comida se sirve con el inflable cerrado y lejos de la zona de juego.")
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")
 
 Pregunta con anticipación si algún invitado tiene una restricción alimentaria; no hace falta anunciarla durante el festejo, basta con reservar una opción identificada. El segundo bloque de juego empieza hasta que el grupo haya tenido un descanso razonable, no al terminar la última mordida.

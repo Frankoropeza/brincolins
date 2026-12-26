@@ -166,7 +166,7 @@ En una fiesta con inflable los niños comen poco. Brincan, toman agua y vuelven 
 
 El recuerdito más barato es el que hacen los propios niños en la fiesta, como una corona decorada, una varita o unas alas, porque el material cuesta poco y el rato que pasan haciéndolo resuelve parte del entretenimiento. Luego sirve de disfraz y de regalo de salida. Y la invitación digital por WhatsApp cumple la misma función que la impresa, sin imprenta ni entrega.
 
-![Mesa sencilla de fiesta de princesas en un jardín, con mantel rosa, globos y coronas de papel para decorar](/img/blog/cuanto-cuesta-fiesta-de-princesas-en-casa/escena-1.avif "Globos, mantel y coronas hechas en la fiesta: decoración suficiente sin gastar de más")
+![Mesa sencilla de fiesta de princesas en un jardín, con mantel rosa, globos y coronas de papel para decorar](/img/blog/cuanto-cuesta-fiesta-de-princesas-en-casa/mesa-rosa-de-princesas-con-coronas-y-globos.avif "Globos, mantel y coronas hechas en la fiesta: decoración suficiente sin gastar de más")
 ![Inflable Castillo de Princesas instalado en un jardín de eventos junto a las mesas de la fiesta](/img/inflables/castillo-princesas/castillo-princesas-jardin-eventos.avif "Castillo de Princesas en un jardín de eventos")
 
 Si quieres la versión completa de ambientación, menú y actividades, tienes la guía de [ambientación y mesa para una fiesta de princesas](/blog/fiesta-princesas-ninas-inflable-cdmx/) con cada parte en detalle.

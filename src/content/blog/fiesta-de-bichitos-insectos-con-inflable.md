@@ -141,7 +141,7 @@ Pon manualidades que se terminen en pocos minutos y que el niño pueda usar o ll
 - **Mariposas de pinza:** una pinza de ropa como cuerpo y papel de china como alas. Los de 2 años sólo pegan; los grandes recortan.
 - **Frasco de bichos:** un frasco de plástico con bichos de papel que cada niño colorea y recorta. Es la actividad más tranquila de la mesa.
 
-![Mesa de manualidades al aire libre con antenas de limpiapipas, piedras pintadas como catarinas y mariposas de pinza](/img/blog/fiesta-de-bichitos-insectos-con-inflable/escena-1.avif "Todo cortado desde la mañana: los niños solo pegan, pintan y se llevan su trabajo.")
+![Mesa de manualidades al aire libre con antenas de limpiapipas, piedras pintadas como catarinas y mariposas de pinza](/img/blog/fiesta-de-bichitos-insectos-con-inflable/manualidades-de-insectos-con-antenas-catarinas-y-mariposas.avif "Todo cortado desde la mañana: los niños solo pegan, pintan y se llevan su trabajo.")
 ![Inflable Gusanitos instalado en el patio de una escuela para la kermés](/img/inflables/gusanitos/gusanitos-kermes-escolar.avif "Gusanitos en una kermés escolar")
 
 Para que trabajen sentados, la [mesa infantil con sillitas](/servicios/mobiliario-para-fiestas/) mide 1.8 × 0.5 m, es para niños de 1 a 6 años y cuesta $550 si la rentas junto con un inflable.

@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Castillo de Princesas"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/fiesta-de-9-anos-nina-con-inflable/portada.avif"
+heroImage: "/img/blog/fiesta-de-9-anos-nina-con-inflable/amigas-en-jardin-con-banderines-e-inflable-rosa.avif"
 heroImageAlt: "Grupo de amigas de 9 años, de espaldas, en un jardín decorado con banderines en tonos pastel"
 galleryImages:
   - "/img/inflables/castillo-princesas-vista-frontal-cdmx.avif"
@@ -106,7 +106,7 @@ Prueba una combinación como esta:
 
 No hace falta ofrecer premios costosos. Un sello, una pulsera de color o escoger el orden de la foto puede ser suficiente. La fiesta no debería depender de que alguien “gane” el brinco. Si tu prioridad son las fotos, tómalas afuera del castillo y entre turnos, para no estorbar el juego.
 
-![Dos equipos de niñas de unos 9 años, de espaldas, leyendo tarjetas de pistas en un jardín](/img/blog/fiesta-de-9-anos-nina-con-inflable/escena-1.avif "Las pistas se resuelven afuera; el turno en el castillo es el premio.")
+![Dos equipos de niñas de unos 9 años, de espaldas, leyendo tarjetas de pistas en un jardín](/img/blog/fiesta-de-9-anos-nina-con-inflable/busqueda-de-pistas-por-equipos-en-jardin.avif "Las pistas se resuelven afuera; el turno en el castillo es el premio.")
 ![Inflable Castillo de Princesas instalado en el patio de una escuela para la kermés](/img/inflables/castillo-princesas/castillo-princesas-kermes-escolar.avif "Castillo de Princesas en una kermés escolar")
 
 ## ¿Cómo mantienes seguros los turnos cuando llegan niñas de otras edades?

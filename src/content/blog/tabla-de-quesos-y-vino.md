@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-quesos"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/tabla-de-quesos-y-vino/portada.avif"
+heroImage: "/img/blog/tabla-de-quesos-y-vino/tabla-de-quesos-con-vino-en-terraza.avif"
 heroImageAlt: "Tabla de quesos y vino en la terraza de una casa en Huixquilucan al atardecer: brie, manchego y queso de cabra sobre madera, uvas, higos y fresas, dos botellas de vino sin etiqueta visible, copas de tinto y de blanco, luz cálida dorada, encuadre a tres cuartos"
 intro:
   - "Servir vino con la tabla de quesos parece un tema de sommelier, pero para una reunión basta una regla corta y dos o tres botellas bien elegidas. Lo que sí complica las cosas es servirlo en una fiesta donde también hay niños, un inflable y adultos que no toman."
@@ -81,8 +81,8 @@ Es el comodín de la tabla: la burbuja y la acidez limpian la grasa del queso y 
 
 Solo si pones queso azul. Una copa pequeña alcanza, y no hace falta si el azul no está en la tabla.
 
-![Detalle de una tabla de quesos y frutas sobre mármol en un salón con ventanales de la Ciudad de México: brie abierto con fresas, manchego con uvas rojas, queso de cabra con higos y miel, pera en rebanadas, copa de blanco desenfocada, luz natural suave](/img/blog/tabla-de-quesos-y-vino/escena-1.avif "Cada queso con su fruta: fresas con brie, uvas con manchego, higos con cabra")
-![Jardín de una casa en el Estado de México listo para una pedida de mano: mesa de quesos y vino a la sombra de un árbol, copas y tablas de madera y, al fondo a varios metros, el inflable Castillo Blanco con torres blancas, niños de espaldas desenfocados, luz de tarde](/img/blog/tabla-de-quesos-y-vino/escena-2.avif "La mesa con copas a la sombra y el Castillo Blanco a distancia, cada zona con su espacio")
+![Detalle de una tabla de quesos y frutas sobre mármol en un salón con ventanales de la Ciudad de México: brie abierto con fresas, manchego con uvas rojas, queso de cabra con higos y miel, pera en rebanadas, copa de blanco desenfocada, luz natural suave](/img/blog/tabla-de-quesos-y-vino/tabla-de-marmol-con-quesos-higos-y-pera.avif "Cada queso con su fruta: fresas con brie, uvas con manchego, higos con cabra")
+![Jardín de una casa en el Estado de México listo para una pedida de mano: mesa de quesos y vino a la sombra de un árbol, copas y tablas de madera y, al fondo a varios metros, el inflable Castillo Blanco con torres blancas, niños de espaldas desenfocados, luz de tarde](/img/blog/tabla-de-quesos-y-vino/mesa-con-quesos-vino-y-castillo-inflable-blanco.avif "La mesa con copas a la sombra y el Castillo Blanco a distancia, cada zona con su espacio")
 
 ### ¿A qué temperatura servir cada vino?
 

@@ -8,7 +8,7 @@ updatedDate: "2026-11-05"
 category: "Guías"
 author: "Equipo BRINCOLINS"
 readTime: "12 min"
-heroImage: "/img/blog/pinata-fiesta-infantil-tamano-y-reglas/portada.avif"
+heroImage: "/img/blog/pinata-fiesta-infantil-tamano-y-reglas/pinata-de-estrella-con-picos-multicolores.avif"
 heroImageAlt: "Piñata para fiesta infantil de estrella con picos de colores colgada de una cuerda en el patio de una casa de la Ciudad de México, con cielo despejado"
 intro:
   - "La piñata es uno de los momentos que los niños esperan toda la fiesta. También es el momento con más energía, un palo en movimiento y dulces en el piso, así que vale la pena organizarlo bien."
@@ -113,8 +113,8 @@ Hay familias que prefieren pastel primero y piñata después; las dos funcionan.
 
 Si tienes varios proveedores, comparte este horario con todos para que nadie llegue a mitad de la piñata: la guía de [coordinación de proveedores para fiesta infantil](/blog/coordinacion-proveedores-fiesta-infantil-cdmx/) explica cómo armar el cronograma.
 
-![Patio de una casa con una piñata de colores colgada de una cuerda, niños de espaldas formados en semicírculo detrás de una línea de gis y un adulto sosteniendo la cuerda, luz de tarde](/img/blog/pinata-fiesta-infantil-tamano-y-reglas/escena-1.avif "Una línea marcada en el piso y un adulto en la cuerda mantienen a los niños fuera del alcance del palo")
-![Piñata de cartón en forma de caja decorada con papel de colores y varios listones colgando, sostenida por un adulto en una terraza, con niños pequeños fuera de foco al fondo](/img/blog/pinata-fiesta-infantil-tamano-y-reglas/escena-2.avif "La piñata de listones permite que los más chiquitos participen sin palo ni golpes")
+![Patio de una casa con una piñata de colores colgada de una cuerda, niños de espaldas formados en semicírculo detrás de una línea de gis y un adulto sosteniendo la cuerda, luz de tarde](/img/blog/pinata-fiesta-infantil-tamano-y-reglas/pinata-colgada-frente-a-grupo-infantil-en-patio.avif "Una línea marcada en el piso y un adulto en la cuerda mantienen a los niños fuera del alcance del palo")
+![Piñata de cartón en forma de caja decorada con papel de colores y varios listones colgando, sostenida por un adulto en una terraza, con niños pequeños fuera de foco al fondo](/img/blog/pinata-fiesta-infantil-tamano-y-reglas/pinata-de-caja-con-listones-multicolores.avif "La piñata de listones permite que los más chiquitos participen sin palo ni golpes")
 
 ## ¿En qué orden pasan los niños a la piñata?
 

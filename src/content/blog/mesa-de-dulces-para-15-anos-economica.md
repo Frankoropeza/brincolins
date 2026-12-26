@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "xv-anos"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/mesa-de-dulces-para-15-anos-economica/portada.avif"
+heroImage: "/img/blog/mesa-de-dulces-para-15-anos-economica/bomboneras-rosas-y-macarons-para-xv-anos.avif"
 heroImageAlt: "Mesa de dulces para 15 años económica en un salón con jardín del Estado de México: mantel blanco, frascos de vidrio con dulces rosa palo y blancos, soportes dorados de dos niveles, un arco sencillo de flores al fondo, luz cálida de tarde, encuadre frontal a la altura de la mesa"
 intro:
   - "En unos XV casi todo el presupuesto se va al salón, la comida, el vestido y el vals. La mesa de dulces queda al final de la lista, y aun así es de lo que más sale en las fotos. El miedo es que, si se recorta, se note: frascos a medio llenar, colores que no combinan y una mesa que parece armada a última hora."
@@ -87,8 +87,8 @@ Las etiquetas con el nombre de la quinceañera unifican frascos distintos. En el
 
 El fondo es lo que más sale en las fotos. Un arco de flores, una cortina de tela en tu color, una pared de globos o el muro del salón bien iluminado bastan. Lo que no funciona es una pared con un extintor, un enchufe o la puerta de la cocina.
 
-![Detalle de una mesa de dulces de XV años sencilla en un salón de eventos de la Ciudad de México: frascos de vidrio llenos de malvaviscos blancos, gomitas rosa palo y chocolates envueltos en dorado, etiquetas iguales sin texto legible, soportes dorados de distintas alturas, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-para-15-anos-economica/escena-1.avif "Pocas variedades en frascos llenos y etiquetas iguales: la mesa se ve abundante sin gastar más")
-![Jardín de eventos en el Estado de México al atardecer con una mesa de dulces sencilla en rosa palo y dorado bajo una carpa en primer plano y, a varios metros al fondo, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, instalado sobre el pasto con niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-para-15-anos-economica/escena-2.avif "La mesa bajo la carpa y el inflable al fondo, cada uno en su zona")
+![Detalle de una mesa de dulces de XV años sencilla en un salón de eventos de la Ciudad de México: frascos de vidrio llenos de malvaviscos blancos, gomitas rosa palo y chocolates envueltos en dorado, etiquetas iguales sin texto legible, soportes dorados de distintas alturas, luz cálida lateral, encuadre cerrado](/img/blog/mesa-de-dulces-para-15-anos-economica/frascos-de-gomitas-rosas-y-chocolates-dorados.avif "Pocas variedades en frascos llenos y etiquetas iguales: la mesa se ve abundante sin gastar más")
+![Jardín de eventos en el Estado de México al atardecer con una mesa de dulces sencilla en rosa palo y dorado bajo una carpa en primer plano y, a varios metros al fondo, el inflable Castillo Blanco, un castillo inflable completamente blanco con torres, instalado sobre el pasto con niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-para-15-anos-economica/mesa-rosa-bajo-carpa-con-castillo-blanco.avif "La mesa bajo la carpa y el inflable al fondo, cada uno en su zona")
 
 ## ¿Qué dulces poner en una mesa de dulces para XV años sencilla?
 

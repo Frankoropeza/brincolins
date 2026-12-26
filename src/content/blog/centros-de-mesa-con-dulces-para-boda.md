@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "boda"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/centros-de-mesa-con-dulces-para-boda/portada.avif"
+heroImage: "/img/blog/centros-de-mesa-con-dulces-para-boda/centro-de-mesa-con-peladillas-y-velas.avif"
 heroImageAlt: "Centros de mesa con dulces para boda en un salón de Huixquilucan: mesa redonda con mantel blanco, centro bajo de tres frascos de cristal con almendras confitadas blancas y peladillas doradas, rodeado de eucalipto y velas en vaso, platos y copas alrededor, luz cálida de noche, encuadre en ángulo alto"
 intro:
   - "Los centros de mesa son lo que cada invitado tiene enfrente durante toda la cena. Si llevan dulces, además, pueden hacer de recuerdo y ahorrar los detalles individuales. El problema es que muchos se ven bien en una foto de catálogo y mal en la mesa real: tapan la vista, ocupan el espacio de los platos o se quedan a la mitad cuando alguien empieza a picar."
@@ -88,8 +88,8 @@ Lo que no funciona es la altura intermedia: un frasco grande o un arreglo de 40 
 
 Las mesas redondas para 10 personas suelen medir de 1.5 a 1.8 m de diámetro. Entre platos, copas, pan y servilletas queda poco espacio libre al centro. Como referencia, que el centro no ocupe más de un tercio del diámetro de la mesa. En mesas imperiales, mejor varios centros chicos repartidos que uno largo que estorbe al pasar los platos.
 
-![Detalle de un centro de mesa con dulces para boda: corona de frascos individuales de cristal con tapa, llenos de gomitas color durazno y almendras blancas, alrededor de una vela en vaso de cristal y ramitas de eucalipto, sobre mantel de lino marfil en un salón de CDMX, luz cálida, encuadre cercano en ángulo alto](/img/blog/centros-de-mesa-con-dulces-para-boda/escena-1.avif "Frascos individuales: centro de mesa y recuerdo a la vez")
-![Mesa de dulces de boda en blanco y verde bajo carpa en un jardín del Estado de México, con centros bajos de frascos en primer plano, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de atardecer, encuadre abierto](/img/blog/centros-de-mesa-con-dulces-para-boda/escena-2.avif "Centros, mesa de dulces e inflable, cada uno en su zona")
+![Detalle de un centro de mesa con dulces para boda: corona de frascos individuales de cristal con tapa, llenos de gomitas color durazno y almendras blancas, alrededor de una vela en vaso de cristal y ramitas de eucalipto, sobre mantel de lino marfil en un salón de CDMX, luz cálida, encuadre cercano en ángulo alto](/img/blog/centros-de-mesa-con-dulces-para-boda/centro-de-mesa-con-frascos-vela-y-eucalipto.avif "Frascos individuales: centro de mesa y recuerdo a la vez")
+![Mesa de dulces de boda en blanco y verde bajo carpa en un jardín del Estado de México, con centros bajos de frascos en primer plano, y al fondo, a varios metros sobre el pasto, el inflable Castillo Blanco, un castillo inflable de blanco puro, niños desenfocados de espaldas, luz de atardecer, encuadre abierto](/img/blog/centros-de-mesa-con-dulces-para-boda/postres-de-boda-bajo-carpa-con-inflable-blanco.avif "Centros, mesa de dulces e inflable, cada uno en su zona")
 
 ## ¿Cuántos centros de mesa con dulces se necesitan?
 

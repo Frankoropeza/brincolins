@@ -108,7 +108,7 @@ Estas opciones suelen ser sencillas de integrar porque ocurren sentadas y lejos 
 
 No metas cuentas, ligas, peines, frascos, espejos ni otros objetos al castillo. Antes de entrar, las niñas se quitan accesorios rígidos y dejan sus materiales con una persona adulta. La [guía de seguridad en inflables para fiestas infantiles](/blog/seguridad-inflables-fiestas-infantiles/) reúne otras reglas para mantener libre el área de salto sin volver el juego una lista de prohibiciones.
 
-![Mesa de estación spa infantil con toallas enrolladas, pulseras de cuentas grandes y frascos de colores en un patio](/img/blog/fiesta-spa-para-ninas-con-inflable/escena-1.avif "Una mesa estable y ordenada, lejos del inflable, facilita limpiar entre turnos.")
+![Mesa de estación spa infantil con toallas enrolladas, pulseras de cuentas grandes y frascos de colores en un patio](/img/blog/fiesta-spa-para-ninas-con-inflable/mesa-de-spa-infantil-con-toallas-enrolladas.avif "Una mesa estable y ordenada, lejos del inflable, facilita limpiar entre turnos.")
 ![Inflable Castillo de Princesas instalado en el área verde común de una privada](/img/inflables/castillo-princesas/castillo-princesas-privada-condominio.avif "Castillo de Princesas en el área común de una privada")
 
 Si piensas contratar mobiliario, confirma la configuración exacta desde el inicio. El paquete publicado de BRINCOLINS incluye Jungla o Dragones Rojos, una mesa con 10 sillitas y pintacaritas; no incluye el Castillo de Princesas. Puedes revisar las opciones vigentes de [paquetes de fiesta con inflable](/servicios/paquetes-de-fiesta/) y pedir una cotización separada para el modelo y los elementos que necesites, sin suponer que forman un paquete.

@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-frutas"
 author: "Equipo BRINCOLINS"
 readTime: "9 min"
-heroImage: "/img/blog/mesa-de-frutas-para-fiesta-infantil/portada.avif"
+heroImage: "/img/blog/mesa-de-frutas-para-fiesta-infantil/mesa-infantil-con-fruta-en-vasitos-pastel.avif"
 heroImageAlt: "Mesa de frutas para fiesta infantil en un jardín del Estado de México: vasitos transparentes con tapa de colores llenos de sandía, melón y uvas partidas, brochetas cortas de fruta en una base, mantel blanco con detalles amarillos, a la sombra de un toldo, luz suave de mediodía"
 intro:
   - "Pones fruta en la fiesta y al final regresa casi entera, mientras los dulces desaparecen en minutos. No es que a los niños no les guste la fruta: es que se sirvió en charolas grandes, en trozos difíciles de comer o en el momento equivocado."
@@ -73,8 +73,8 @@ Las dos opciones funcionan, y cada una tiene su público. Los vasitos de fruta p
 
 Para que los vasitos se vean bien, alterna capas por color: sandía abajo, melón en medio, uva o fresa arriba. Ponles una etiqueta con el nombre del festejado o una calcomanía de la temática. Si hay brochetas, córtales la punta con tijera antes de montarlas o usa palitos de punta roma.
 
-![Detalle de vasitos de fruta para fiesta infantil sobre una mesa en un patio de la Ciudad de México: capas de sandía, melón y uvas partidas en vasos transparentes con tapa, tenedores de colores, brochetas cortas de fresa y mango en una base de madera, luz natural suave, encuadre cerrado](/img/blog/mesa-de-frutas-para-fiesta-infantil/escena-1.avif "Capas de colores y tapa: el vasito se lleva caminando sin tirar nada")
-![Jardín de una casa en el Estado de México con una mesa de frutas infantil bajo un toldo blanco y, a varios metros al fondo, el inflable Jungla con palmeras y dinosaurios en verdes y amarillos de selva sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-frutas-para-fiesta-infantil/escena-2.avif "La fruta espera a la sombra mientras los niños brincan; se come afuera del inflable")
+![Detalle de vasitos de fruta para fiesta infantil sobre una mesa en un patio de la Ciudad de México: capas de sandía, melón y uvas partidas en vasos transparentes con tapa, tenedores de colores, brochetas cortas de fresa y mango en una base de madera, luz natural suave, encuadre cerrado](/img/blog/mesa-de-frutas-para-fiesta-infantil/vasitos-de-fruta-con-tapa-y-brochetas.avif "Capas de colores y tapa: el vasito se lleva caminando sin tirar nada")
+![Jardín de una casa en el Estado de México con una mesa de frutas infantil bajo un toldo blanco y, a varios metros al fondo, el inflable Jungla con palmeras y dinosaurios en verdes y amarillos de selva sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-frutas-para-fiesta-infantil/mesa-de-frutas-con-inflable-selvatico.avif "La fruta espera a la sombra mientras los niños brincan; se come afuera del inflable")
 
 ## ¿Cuánta fruta calcular por niño?
 

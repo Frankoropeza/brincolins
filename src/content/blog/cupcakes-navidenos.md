@@ -9,7 +9,7 @@ category: "Mesas de dulces"
 servicio: "mesa-de-donas-y-cupcakes"
 author: "Equipo BRINCOLINS"
 readTime: "10 min"
-heroImage: "/img/blog/cupcakes-navidenos/portada.avif"
+heroImage: "/img/blog/cupcakes-navidenos/cupcakes-navidenos-en-base-escalonada-de-madera.avif"
 heroImageAlt: "Cupcakes navideños sencillos en una base escalonada de madera sobre mantel rojo, con betún verde en forma de arbolito, betún blanco con copos de azúcar y gorritos rojos, junto a ramas de pino y esferas mate, en el patio techado de una casa en Tlalnepantla de noche, luz cálida de foquitos"
 intro:
   - "En diciembre las fiestas se juntan: la posada de la familia, la de la escuela, la de la cuadra y algún cumpleaños que cae en medio. Los cupcakes navideños resuelven el postre de todas sin complicarse: se preparan antes, se reparten sin cuchillo y con un poco de betún verde o blanco ya parecen de temporada."
@@ -75,8 +75,8 @@ La paleta de temporada es amplia, pero con dos o tres colores basta. Las combina
 
 En sabores, los de temporada se agradecen sin complicar: canela, chocolate, naranja, vainilla con nuez moscada, o un toque de piloncillo. Si hay niños pequeños, deja al menos una opción de vainilla o chocolate simple. Para acompañar, la guía de [dulces navideños mexicanos](/blog/dulces-navidenos-mexicanos/) reúne lo tradicional que se pone en la mesa de diciembre junto a los cupcakes.
 
-![Detalle de cupcakes navideños sobre charola blanca en una cocina con luz cálida: arbolitos de betún verde con chispas de colores, gorros de Santa con fresa y betún blanco, y renos de chocolate con cuernos de pretzel, ramitas de pino a un lado, encuadre cerrado a 45 grados](/img/blog/cupcakes-navidenos/escena-1.avif "Arbolito, gorro de Santa y reno: tres diseños con una sola manga")
-![Patio techado de una casa en la Ciudad de México de noche, iluminado con foquitos cálidos, con una mesa de cupcakes y donas navideñas pegada a la pared y, a varios metros, el inflable Gusanitos con su túnel verde de entrada, arcos para brincar y resbaladilla doble con dos gusanos, sin personas](/img/blog/cupcakes-navidenos/escena-2.avif "Bajo techo y con luz propia: la mesa a un lado y el Gusanitos a varios metros")
+![Detalle de cupcakes navideños sobre charola blanca en una cocina con luz cálida: arbolitos de betún verde con chispas de colores, gorros de Santa con fresa y betún blanco, y renos de chocolate con cuernos de pretzel, ramitas de pino a un lado, encuadre cerrado a 45 grados](/img/blog/cupcakes-navidenos/cupcakes-navidenos-con-renos-arbolitos-y-gorros.avif "Arbolito, gorro de Santa y reno: tres diseños con una sola manga")
+![Patio techado de una casa en la Ciudad de México de noche, iluminado con foquitos cálidos, con una mesa de cupcakes y donas navideñas pegada a la pared y, a varios metros, el inflable Gusanitos con su túnel verde de entrada, arcos para brincar y resbaladilla doble con dos gusanos, sin personas](/img/blog/cupcakes-navidenos/mesa-de-postres-navidenos-con-brincolin-iluminado.avif "Bajo techo y con luz propia: la mesa a un lado y el Gusanitos a varios metros")
 
 ## ¿Cómo armar una mesa de temporada con cupcakes y donas?
 
