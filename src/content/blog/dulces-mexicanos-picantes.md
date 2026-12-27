@@ -192,7 +192,7 @@ La regla fija: nadie entra al inflable con dulces, paletas, chicles ni comida. L
 
 ### Quién lo usa
 
-El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y va en exterior. Si la fiesta tiene niños de varias edades, el [inflable Barco Pirata](/inflables/barco-pirata/) es para 3 a 12 años, mide 6 × 3.5 × 3.80 m, con mástil, velas y tobogán, y también va en exterior. Ninguno de los dos se instala bajo techo.
+El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y va en exterior. Si la fiesta tiene niños de varias edades, el [inflable Barco Pirata](/inflables/barco-pirata/) es para 3 a 12 años, mide 6 × 3.5 × 3.80 m, con mástil, ancla y tobogán, y también va en exterior. Ninguno de los dos se instala bajo techo.
 
 ### Corriente
 

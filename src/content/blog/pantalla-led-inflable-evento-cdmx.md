@@ -99,7 +99,7 @@ El error más común es colocar cada equipo donde quedó espacio, sin pensar en 
 4. Se deja un pasillo central libre para que los niños lleguen al inflable.
 
 ![Salón de eventos preparado antes de la llegada de los invitados, con mesas de banquete al frente, una pantalla LED encendida a un costado y un área libre al fondo para el área de juegos](/img/blog/pantalla-led-inflable-evento-cdmx/salon-de-eventos-con-pantalla-led-y-mesas.avif "Distribución en L: pantalla a un costado, mesas al frente y el fondo libre para el inflable.")
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ### Zona de cámara
 
@@ -121,8 +121,8 @@ No todos los modelos producen el mismo efecto. Por lo que hemos visto en eventos
 
 **[Barco Pirata](/inflables/barco-pirata/).** Su estructura vertical lo vuelve un fondo excelente para fotografías. Cuando la pantalla ilumina el espacio con tonos azules y dorados, el barco parece escenografía. En el cumpleaños de Polanco que mencionamos, esa combinación dio la foto que los papás buscan durante todo el evento. Funciona en eventos temáticos, XV años con concepto náutico y celebraciones que buscan impacto desde la entrada.
 
-![Inflable Barco Pirata instalado en el área verde de unas oficinas para un día familiar de empresa](/img/inflables/barco-pirata/barco-pirata-evento-empresa.avif "Barco Pirata en un día familiar de empresa")
-![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
+![Inflable Barco Pirata instalado en el área verde de unas oficinas para un día familiar de empresa](/img/inflables/barco-pirata/barco-pirata-proa-morada-evento-empresa.avif "Barco Pirata en un día familiar de empresa")
+![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-proa-morada-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
 
 **[Extremo](/inflables/extremo/).** Es el más fotogénico cuando hay competencia: dos participantes en paralelo mientras sus tiempos aparecen en la pantalla. Es el modelo que más se renta para eventos corporativos y kermesses de primaria; las dinámicas están en la guía de [team building con retos físicos](/blog/inflables-para-adultos-eventos-corporativos/).
 

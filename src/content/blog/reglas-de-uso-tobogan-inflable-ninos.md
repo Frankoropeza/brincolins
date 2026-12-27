@@ -8,7 +8,7 @@ updatedDate: "2026-11-04"
 category: "Barco Pirata"
 author: "Equipo BRINCOLINS"
 readTime: "15 min"
-heroImage: "/img/inflables/barco-pirata/barco-pirata-lateral-cdmx.avif"
+heroImage: "/img/inflables/barco-pirata/barco-pirata-proa-morada-lateral-cdmx.avif"
 heroImageAlt: "Barco Pirata inflable instalado en un patio soleado, con un castillo inflable de colores al lado"
 galleryImages: []
 intro:
@@ -115,8 +115,8 @@ La tabla reúne las ocho reglas. La conclusión práctica para tu equipo: casi t
 | Sin comida ni dulces dentro | Ensucian, resbalan y pueden atragantar | Adulto en la entrada |
 | Todos bajan si llueve o el inflable pierde forma | La superficie cambia y el tobogán se vuelve impredecible | Quien organiza |
 
-![Barco Pirata morado, negro y verde sobre pasto bajo carpa blanca, listo para aplicar reglas de tobogán inflable](/img/inflables/barco-pirata/barco-pirata-renta-cdmx.avif)
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Barco Pirata sobre pasto, con ancla blanca en la proa morada y entrada en arco](/img/inflables/barco-pirata/barco-pirata-proa-morada-renta-cdmx.avif)
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 > **¿Quieres un tobogán para tu fiesta?** Dinos la fecha, la zona y cuántos niños vienen, y te confirmamos disponibilidad y capacidad. [Cotizar un inflable con tobogán](https://wa.me/525531281706?text=Hola%20BRINCOLINS%20quiero%20cotizar%20un%20inflable%20con%20tobogan%20para%20una%20fiesta%20infantil)
 
@@ -163,8 +163,8 @@ Controla quién sube, revisa que no lleve zapatos ni objetos y cuenta a los niñ
 
 Cuida que la llegada quede libre. Da la señal. Se para a un costado, nunca enfrente ni dentro del área de llegada. Desde ahí también ve si alguien intenta subir por la rampa.
 
-![Casco del Barco Pirata con un ancla blanca y mástiles de colores, a un costado de un edificio](/img/inflables/barco-pirata/barco-pirata-exterior-evento.avif)
-![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
+![Costado del Barco Pirata sobre pasto, con ancla blanca, mástil amarillo y tobogán de bordes verdes](/img/inflables/barco-pirata/barco-pirata-proa-morada-exterior-evento.avif)
+![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-proa-morada-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
 
 Por eso, cuando decidas dónde va tu inflable, piensa también dónde va a estar ese adulto. La salida necesita espacio libre alrededor: sin mesas, sin sillas, sin hieleras y lejos del camino de los platos. El espacio libre exacto de cada modelo lo confirmamos al cotizar.
 

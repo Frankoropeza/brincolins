@@ -25,7 +25,7 @@ faqs:
   - question: "¿Cuánto cuesta una mesa de dulces para primera comunión de niño?"
     answer: "Con nuestro aliado MEDEDUL cuesta $4,200 para 40 a 60 invitados en el nivel Esencial, $7,500 para 60 a 100 en Premium y $12,800 para más de 100 en Luxury, siempre más IVA. El nivel Esencial ya incluye paleta blanco-azul o blanco-dorado, cáliz central, etiquetas con el nombre y bolos con medalla."
   - question: "¿Qué inflable rentar para la primera comunión de un niño?"
-    answer: "Para amigos de 8 a 10 años, el Barco Pirata y el Extremo son para niños de 3 a 12 años y van en exterior. El Barco Pirata, con mástil, velas y tobogán, mide 6 × 3.5 × 3.80 m. El Extremo es un circuito de carreras de 8 m con doble carril, ideal si los niños quieren competir."
+    answer: "Para amigos de 8 a 10 años, el Barco Pirata y el Extremo son para niños de 3 a 12 años y van en exterior. El Barco Pirata, con mástil, ancla y tobogán, mide 6 × 3.5 × 3.80 m. El Extremo es un circuito de carreras de 8 m con doble carril, ideal si los niños quieren competir."
   - question: "¿Cuándo se abre la mesa de dulces en una primera comunión?"
     answer: "Lo habitual es que la mesa esté montada desde que llegan los invitados para las fotos, pero cerrada hasta después del pastel. Así los niños comen primero, salen en la foto del corte y luego se sirven. Si hay inflable, se cierra durante la comida y el pastel y se reabre junto con la mesa."
   - question: "¿Cómo evitar que el festejado manche el traje de comunión?"
@@ -106,7 +106,7 @@ A esta edad los piden mucho. El problema es la ropa blanca y la mantelería. Si 
 La mesa y el pastel se fotografían juntos. Un pastel blanco con espigas o con detalles en azul es el que mejor combina con estas paletas. La guía de [pastel para primera comunión](/blog/pastel-para-primera-comunion/) explica diseños para niño, tamaño por invitados y cómo montar la mesa del pastel.
 
 ![Detalle de la mesa de dulces para primera comunión de niño: galletas redondas tipo hostia, chocolates envueltos en papel azul y plata dentro de una bombonera de cristal, tres espigas de trigo atadas con listón azul y un cáliz plateado pequeño, sobre mantel blanco y base de madera clara, luz natural lateral](/img/blog/mesa-de-dulces-primera-comunion-nino/galletas-tipo-hostia-con-espigas-y-liston-azul.avif "Galletas hostia, chocolates en azul y plata y espigas de trigo")
-![Mesa de dulces de primera comunión en blanco y azul a la sombra de un árbol en un jardín de casa en la Ciudad de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Barco Pirata con su mástil, velas y tobogán, niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-primera-comunion-nino/mesa-azul-de-comunion-con-barco-pirata-inflable.avif "La mesa a la sombra y el Barco Pirata aparte, para los amigos del festejado")
+![Mesa de dulces de primera comunión en blanco y azul a la sombra de un árbol en un jardín de casa en la Ciudad de México, y al fondo, a varios metros sobre el pasto a cielo abierto, el inflable Barco Pirata con su mástil, ancla y tobogán, niños de espaldas fuera de foco](/img/blog/mesa-de-dulces-primera-comunion-nino/mesa-azul-de-comunion-con-barco-de-proa-morada.avif "La mesa a la sombra y el Barco Pirata aparte, para los amigos del festejado")
 
 ## ¿Cuánto dulce y qué nivel de mesa necesitas?
 
@@ -126,7 +126,7 @@ Los amigos del festejado tienen 8 a 10 años y muchos primos llegan a los 12. A 
 
 ### Quién lo usa
 
-- **[Inflable Barco Pirata](/inflables/barco-pirata/):** mástil, velas y tobogán. Mide 6 × 3.5 × 3.80 m, es para niños de 3 a 12 años y **se instala solo en exterior**, a cielo abierto, con 5.2 m de altura libre. Va bien si hay edades mezcladas, de primos chicos a amigos del festejado.
+- **[Inflable Barco Pirata](/inflables/barco-pirata/):** mástil, ancla y tobogán. Mide 6 × 3.5 × 3.80 m, es para niños de 3 a 12 años y **se instala solo en exterior**, a cielo abierto, con 5.2 m de altura libre. Va bien si hay edades mezcladas, de primos chicos a amigos del festejado.
 - **[Inflable Extremo](/inflables/extremo/):** circuito de carreras de 8 m de largo, pista de obstáculos, tobogán doble y doble carril. Mide 8 × 4.5 × 3.50 m, es para niños de 3 a 12 años y **va solo en exterior**, con 4.5 m de altura libre. Es el que más piden cuando los niños quieren competir entre ellos.
 
 Si dudas entre los dos, la guía [Barco Pirata o Extremo](/blog/barco-pirata-o-extremo-inflables-grandes/) los compara por espacio y edades.

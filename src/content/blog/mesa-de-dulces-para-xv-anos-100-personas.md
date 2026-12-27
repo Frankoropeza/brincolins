@@ -160,7 +160,7 @@ En un XV de 100 invitados suele haber un grupo de niños: primos, sobrinos, hijo
 
 ### Quién lo usa
 
-El [inflable Castillo Blanco](/inflables/castillo-blanco/) mide 5 × 7 × 4 m, es para niños de 3 a 12 años, va solo en exterior y su blanco combina con cualquier paleta de XV. Si los niños prefieren aventura, el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, trae mástil, velas y tobogán, es para niños de 3 a 12 años, va en exterior y pide 5.2 m de altura libre. La capacidad por turno de cada modelo se confirma al cotizar.
+El [inflable Castillo Blanco](/inflables/castillo-blanco/) mide 5 × 7 × 4 m, es para niños de 3 a 12 años, va solo en exterior y su blanco combina con cualquier paleta de XV. Si los niños prefieren aventura, el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, trae mástil, ancla y tobogán, es para niños de 3 a 12 años, va en exterior y pide 5.2 m de altura libre. La capacidad por turno de cada modelo se confirma al cotizar.
 
 ### Corriente
 

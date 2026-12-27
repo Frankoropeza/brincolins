@@ -162,7 +162,7 @@ Palanquetas, tamarindos con palito, dulces duros y cualquier cosa con picante se
 ### ¿Qué inflable elegir?
 
 - **[Inflable Jungla](/inflables/mini-jungla/):** 5 × 3 × 2.50 m, para niños de 3 a 8 años, con dinosaurios y palmeras. Va solo en exterior (jardín, patio descubierto). Combina con una mesa mexicana de tonos verdes y tierra.
-- **[Inflable Barco Pirata](/inflables/barco-pirata/):** 6 × 3.5 × 3.80 m, para niños de 3 a 12 años, con mástil, velas y tobogán. También solo en exterior. Funciona cuando hay primos grandes y chicos en la misma fiesta.
+- **[Inflable Barco Pirata](/inflables/barco-pirata/):** 6 × 3.5 × 3.80 m, para niños de 3 a 12 años, con mástil, ancla y tobogán. También solo en exterior. Funciona cuando hay primos grandes y chicos en la misma fiesta.
 
 ### ¿Qué hay que saber de la corriente?
 

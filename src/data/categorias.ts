@@ -320,6 +320,7 @@ export const CATEGORIAS: Categoria[] = [
     prioridad: 1,
     color: "extremo",
     image: "/img/inflables/extremo.avif",
+    imageAlt: "Circuito inflable Extremo con dos túneles naranjas al frente y resbaladilla verde sobre el pasto",
   },
 
   /* ─────────────────── P2 ─────────────────── */
@@ -375,6 +376,7 @@ export const CATEGORIAS: Categoria[] = [
     prioridad: 2,
     color: "castillo",
     image: "/img/inflables/mini-castillo.avif",
+    imageAlt: "Castillo Baby con cuatro torres de colores, entrada amarilla y escalón verde",
   },
   {
     slug: "toboganes",
@@ -428,6 +430,7 @@ export const CATEGORIAS: Categoria[] = [
     prioridad: 2,
     color: "jungla",
     image: "/img/inflables/mini-jungla.avif",
+    imageAlt: "Inflable Jungla con palmeras y dos dinosaurios verdes a los lados de la resbaladilla",
   },
   {
     slug: "para-interiores",
@@ -677,7 +680,7 @@ export const CATEGORIAS: Categoria[] = [
     guiaTitle: "Cómo hacer que el inflable sostenga la temática",
     guiaSub:   "Coherencia visual, punto de fotos y presupuesto de decoración.",
     guia: [
-      "El Barco Pirata es el más literal: mástil, velas y casco de barco de 6 metros de largo. Puesto cerca de la entrada funciona como fondo de fotos, y con eso una fiesta pirata queda resuelta visualmente con muy poca decoración extra. El Castillo de Princesas cumple el mismo papel en rosa y turquesa, con torres que combinan con globos del mismo tono.",
+      "El Barco Pirata es el más literal: mástil, ancla y casco de barco de 6 metros de largo. Puesto cerca de la entrada funciona como fondo de fotos, y con eso una fiesta pirata queda resuelta visualmente con muy poca decoración extra. El Castillo de Princesas cumple el mismo papel en rosa y turquesa, con torres que combinan con globos del mismo tono.",
       "Dragones Rojos y Jungla son las opciones de aventura. El primero funciona para fiestas medievales, de caballeros o de dragones; la Jungla, con animales y palmeras, cubre safari, selva y exploradores. En los cuatro casos el criterio práctico es el mismo: elige primero el inflable, porque es la pieza que no puedes modificar, y después ajusta manteles, globos y piñata a su paleta.",
     ],
     incluyeNota: "Coordinamos con tu decorador el punto de instalación para que el inflable quede donde mejor luce en las fotos.",
@@ -704,7 +707,8 @@ export const CATEGORIAS: Categoria[] = [
     grupo: "tipo",
     prioridad: 3,
     color: "pirata",
-    image: "/img/inflables/barco-pirata.avif",
+    image: "/img/inflables/barco-pirata-proa-morada.avif",
+    imageAlt: "Barco Pirata de perfil, con ancla blanca en la proa morada y tobogán verde y naranja en la popa",
   },
 ];
 

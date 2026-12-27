@@ -8,13 +8,17 @@ updatedDate: "2026-11-04"
 category: "Fiesta Pirata"
 author: "Equipo BRINCOLINS"
 readTime: "11 min"
-heroImage: "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/main.avif"
-heroImageAlt: "Fiesta pirata infantil con tobogán inflable en la Ciudad de México"
+heroImage: "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/barco-pirata-proa-morada-en-jardin.avif"
+heroImageAlt: "Proa morada con ancla blanca y entrada en arco en un jardín con banderines"
 galleryImages:
-  - "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/tobogan-inflable-multicolor-con-banderines-en-jardin.avif"
-  - "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/carriles-azules-de-inflable-con-division-amarilla.avif"
-  - "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/resbaladilla-inflable-roja-con-globos-y-banderines.avif"
-  - "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/castillo-inflable-con-resbaladilla-al-atardecer.avif"
+  - src: "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/barco-pirata-de-perfil-con-ancla-blanca.avif"
+    alt: "Costado del barco con ancla blanca, mástil amarillo y resbaladilla de bordes verdes"
+  - src: "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/barco-pirata-popa-roja-con-calavera.avif"
+    alt: "Torre roja de popa y calavera blanca sobre la franja negra del barco en un jardín"
+  - src: "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/barco-pirata-tobogan-verde-en-jardin.avif"
+    alt: "Perfil del barco con el tobogán verde junto a la torre roja y el mástil amarillo"
+  - src: "/img/blog/fiesta-pirata-infantil-tobogan-cdmx/barco-pirata-entrada-en-proa-al-atardecer.avif"
+    alt: "Entrada en arco bajo la proa morada con ancla blanca al atardecer"
 intro:
   - "La **fiesta pirata infantil** es una de las temáticas que mejor funcionan en los cumpleaños de la **Ciudad de México**. Si le sumas un **tobogán inflable con forma de barco pirata**, la fiesta tiene desde el primer minuto una atracción que todos quieren probar."
   - "En esta guía encontrarás lo necesario para organizar una **fiesta pirata completa en CDMX**: decoración, juegos, comida temática, el espacio que pide el barco y las reglas del tobogán. Atendemos la Ciudad de México y el Estado de México; escríbenos por **WhatsApp** para cotizar tu fecha."
@@ -47,8 +51,8 @@ Para una fiesta pirata infantil con tobogán inflable, usa el Barco Pirata como 
 - En el tobogán se baja sentado, con los pies por delante y uno por uno.
 - Si van niños de 1 a 3 años, dales un turno exclusivo o un inflable aparte.
 
-![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-proa-morada-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ## ¿Por qué la temática pirata funciona tan bien?
 
@@ -86,7 +90,7 @@ Con el barco como elemento central, la mitad de la decoración ya está resuelta
 > **Idea de decoración:** arma una "entrada al puerto pirata" con un arco de globos negros y dorados y un letrero de "Bienvenidos a la Isla del Tesoro" con el nombre del festejado como capitán.
 
 ![Mesa de fiesta pirata con cofre de cartón lleno de monedas doradas, mapas de papel kraft y banderas negras en un jardín](/img/blog/fiesta-pirata-infantil-tobogan-cdmx/mesa-pirata-con-cofre-monedas-y-banderas.avif "Cofres, mapas y banderas bastan para completar el ambiente pirata alrededor del inflable.")
-![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-kermes-escolar.avif "Barco Pirata en una kermés escolar")
+![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-proa-morada-kermes-escolar.avif "Barco Pirata en una kermés escolar")
 
 ## ¿Qué juegos piratas complementan el inflable?
 

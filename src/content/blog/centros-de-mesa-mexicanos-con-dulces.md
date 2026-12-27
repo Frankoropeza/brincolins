@@ -171,7 +171,7 @@ En una fiesta mexicana con inflable hay tres zonas: las mesas de invitados con s
 ### ¿Qué inflable elegir?
 
 - **[Inflable Jungla](/inflables/mini-jungla/):** 5 × 3 × 2.50 m, para niños de 3 a 8 años, con dinosaurios y palmeras en colores de selva. Solo en exterior. Sus verdes combinan con barro y papel picado.
-- **[Inflable Barco Pirata](/inflables/barco-pirata/):** 6 × 3.5 × 3.80 m, para niños de 3 a 12 años, con mástil, velas y tobogán. Solo en exterior. Para fiestas con primos de edades mezcladas y jardín amplio.
+- **[Inflable Barco Pirata](/inflables/barco-pirata/):** 6 × 3.5 × 3.80 m, para niños de 3 a 12 años, con mástil, ancla y tobogán. Solo en exterior. Para fiestas con primos de edades mezcladas y jardín amplio.
 
 ### Corriente y logística
 

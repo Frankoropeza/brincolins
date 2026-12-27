@@ -171,7 +171,7 @@ Con centros de dulce en cada mesa, lo que menos quieres es a los niños corriend
 
 ### Quién lo usa
 
-El [inflable Castillo Blanco](/inflables/castillo-blanco/) es el más fácil de integrar a un XV: mide 5 × 7 × 4 m, es para niños de 3 a 12 años, va solo en exterior y su blanco combina con cualquier paleta. Si los primos prefieren algo con aventura, el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, trae mástil, velas y tobogán, es para niños de 3 a 12 años y también va en exterior, con 5.2 m de altura libre.
+El [inflable Castillo Blanco](/inflables/castillo-blanco/) es el más fácil de integrar a un XV: mide 5 × 7 × 4 m, es para niños de 3 a 12 años, va solo en exterior y su blanco combina con cualquier paleta. Si los primos prefieren algo con aventura, el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, trae mástil, ancla y tobogán, es para niños de 3 a 12 años y también va en exterior, con 5.2 m de altura libre.
 
 ### Corriente
 

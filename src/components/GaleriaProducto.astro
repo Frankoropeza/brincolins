@@ -5,10 +5,7 @@
  * carrusel con scroll-snap en móvil y visor a pantalla completa (<dialog>)
  * con flechas, teclado, swipe, contador y miniaturas. CSS scoped.
  */
-interface GalleryImage {
-  src: string;
-  alt: string;
-}
+import type { GalleryImage } from "../data/productos";
 
 interface Props {
   images: GalleryImage[];
@@ -27,9 +24,12 @@ const total = images.length;
         <button type="button" class="gp__open" data-gp-open={i} aria-label={`Ampliar foto ${i + 1} de ${total}: ${img.alt}`}>
           <img
             src={img.src}
+            srcset={img.srcset}
+            sizes={img.srcset && "(max-width: 700px) 85vw, (max-width: 1024px) 33vw, 25vw"}
+            style={img.encuadre && { objectPosition: img.encuadre }}
             alt={img.alt}
-            width="1200"
-            height="675"
+            width={img.width ?? 1200}
+            height={img.height ?? 675}
             loading="lazy"
             decoding="async"
           />
@@ -58,7 +58,7 @@ const total = images.length;
     </div>
 
     <figure class="gp__stage">
-      <img data-gp-img loading="lazy" decoding="async" src={images[0]?.src} alt={images[0]?.alt} width="1200" height="675" />
+      <img data-gp-img sizes="90vw" loading="lazy" decoding="async" src={images[0]?.src} alt={images[0]?.alt} width="1200" height="675" />
       <figcaption data-gp-cap>{images[0]?.alt}</figcaption>
     </figure>
 
@@ -73,7 +73,7 @@ const total = images.length;
       {images.map((img, i) => (
         <li>
           <button type="button" data-gp-thumb={i} aria-label={`Ver foto ${i + 1}`}>
-            <img src={img.src} alt="" width="120" height="68" loading="lazy" decoding="async" />
+            <img src={img.src} srcset={img.srcset} sizes={img.srcset && "88px"} style={img.encuadre && { objectPosition: img.encuadre }} alt="" width="120" height="68" loading="lazy" decoding="async" />
           </button>
         </li>
       ))}
@@ -88,12 +88,14 @@ const total = images.length;
     const cap = root.querySelector<HTMLElement>("[data-gp-cap]")!;
     const num = root.querySelector<HTMLElement>("[data-gp-n]")!;
     const thumbs = [...root.querySelectorAll<HTMLButtonElement>("[data-gp-thumb]")];
-    const sources = [...root.querySelectorAll<HTMLImageElement>(".gp__open img")].map((img) => ({ src: img.src, alt: img.alt }));
+    const sources = [...root.querySelectorAll<HTMLImageElement>(".gp__open img")];
     let current = 0;
 
     const show = (i: number) => {
       current = (i + sources.length) % sources.length;
-      const { src, alt } = sources[current];
+      const { src, alt, srcset } = sources[current];
+      if (srcset) stageImg.srcset = srcset;
+      else stageImg.removeAttribute("srcset");
       stageImg.src = src;
       stageImg.alt = alt;
       cap.textContent = alt;

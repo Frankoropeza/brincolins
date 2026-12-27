@@ -172,12 +172,12 @@ Elige el Extremo si tu fiesta gira alrededor de competir, y el Barco Pirata si p
 | Edades | 3 a 12 años | 3 a 12 años | 3 a 8 años |
 | Instalación | 30 min | 30 min | 20 min |
 | Precio neto por evento | $2,500 | $2,300 | $1,600 |
-| Lo que lo distingue | Doble carril y tobogán doble | Mástil, velas y tobogán por la popa | Dos dragones decorativos y resbaladilla |
+| Lo que lo distingue | Doble carril y tobogán doble | Mástil, ancla en la proa y tobogán por la popa | Dos dragones decorativos y resbaladilla |
 
 La conclusión práctica: el doble carril es lo que permite carreras justas y eliminatorias, y sólo lo tiene el Extremo. El [Barco Pirata para fiestas de piratas](/inflables/barco-pirata/) pide más altura libre, 5.2 m, y gana cuando tu festejado sueña con barcos y tesoros. Los [Dragones Rojos, de 3 a 8 años](/inflables/dragones-rojos/), son una buena opción para hermanos menores, pero su rango ya no alcanza al grupo de 5.º.
 
-![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-privada-condominio.avif "Barco Pirata en el área común de una privada")
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-proa-morada-privada-condominio.avif "Barco Pirata en el área común de una privada")
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ## ¿Cómo repartir la tarde en bloques?
 

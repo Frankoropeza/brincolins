@@ -150,7 +150,7 @@ La guía de [fiesta de 7 años para niña](/blog/fiesta-de-7-anos-nina-ideas-cas
 
 **Qué funciona:** búsqueda del tesoro con mapa, retos por equipos y una tarde organizada por bloques. A los 8 años se aburren si todo es libre.
 
-**Inflable adecuado:** Barco Pirata, de 3 a 12 años, con mástil, velas y tobogán. Mide 6×3.5×3.80 m y necesita 5.2 m de altura libre, así que va al aire libre.
+**Inflable adecuado:** Barco Pirata, de 3 a 12 años, con mástil, ancla y tobogán. Mide 6×3.5×3.80 m y necesita 5.2 m de altura libre, así que va al aire libre.
 
 **Actividades:** búsqueda del tesoro con pistas, retos de puntería, carreras de relevos y turnos en el tobogán por equipos.
 

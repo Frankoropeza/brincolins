@@ -13,7 +13,14 @@
 
 import { PRICE_NOTE } from "./inflables";
 
-export interface GalleryImage { src: string; alt: string; }
+export interface GalleryImage {
+  src: string;
+  alt: string;
+  srcset?: string;
+  width?: number;
+  height?: number;
+  encuadre?: "bottom" | "top";
+}
 export interface PricingFeature { text: string; included: boolean; }
 export interface PricingPackage {
   name: string;
@@ -82,8 +89,8 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     badge: "Aventura pirata de gran tamaño",
     cta: "Cotizar Barco Pirata",
     galeria: {
-      copy1: "El Barco Pirata impresiona desde cualquier ángulo: su imponente estructura de 3.80 metros de altura con ancla, banderas piratas y franjas morada, negra, verde y azul lo convierte en el centro de atención de cualquier evento al aire libre.",
-      copy2: "Míralo desde todos los ángulos y en detalle: la proa con el ancla, el mástil con su cofa y cañón, el túnel lateral y la rampa de acceso. Así sabes exactamente cómo luce armado antes de reservar.",
+      copy1: "El Barco Pirata impresiona desde cualquier ángulo: su imponente estructura de 3.80 metros de altura con ancla blanca, mástil amarillo y franjas morada, negra, verde y azul lo convierte en el centro de atención de cualquier evento al aire libre.",
+      copy2: "Míralo desde todos los ángulos y en detalle: la proa morada con el ancla, la entrada en arco, el mástil amarillo y la torre de popa con la calavera y el tobogán. Así sabes exactamente cómo luce armado antes de reservar.",
     },
     precios: {
       copy1: "El Barco Pirata es ideal para fiestas grandes donde necesitas una atracción que mantenga entretenidos a varios niños al mismo tiempo. Sus 6 metros de largo y el tobogán integrado lo convierten en uno de los modelos de mayor impacto del catálogo.",
@@ -94,15 +101,22 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       copy2: "Todos nuestros inflables pasan por sanitización antes de cada evento. Cotiza y recibe respuesta en minutos.",
     },
     galleryImages: [
-      { src: "/img/inflables/barco-pirata/barco-pirata-tres-cuartos-jardin-casa.avif", alt: "Barco Pirata inflable visto desde la proa en jardín de casa en CDMX" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-perfil-jardin-eventos.avif", alt: "Barco Pirata inflable de perfil en jardín de eventos" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-popa-rampa-acceso.avif", alt: "Barco Pirata inflable visto desde la popa con rampa de acceso" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-detalle-mastil.avif", alt: "Detalle del mástil con cofa, cañón, bandera y loro del Barco Pirata inflable" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-detalle-proa-ancla.avif", alt: "Detalle de la proa del Barco Pirata inflable con ancla y franjas de colores" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-cochera-privada.avif", alt: "Barco Pirata inflable en cochera de casa en privada" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-patio-escolar-cdmx.avif", alt: "Barco Pirata inflable en patio de escuela en CDMX" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-jardin-atardecer.avif", alt: "Barco Pirata inflable en jardín de salón de eventos al atardecer" },
-      { src: "/img/inflables/barco-pirata/barco-pirata-vista-aerea-cubierta.avif", alt: "Barco Pirata inflable visto desde arriba con cubierta, torres y rampa de acceso" },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-tres-cuartos-jardin-casa.avif", alt: "Barco Pirata inflable visto desde la proa en jardín de casa en CDMX" },
+      {
+        src: "/img/inflables/barco-pirata/brincolin-barco-pirata-con-resbaladilla.avif",
+        alt: "Barco Pirata con ancla blanca en la proa morada, mástil amarillo y resbaladilla",
+        srcset: "/img/inflables/barco-pirata/brincolin-barco-pirata-con-resbaladilla-400.avif 400w, /img/inflables/barco-pirata/brincolin-barco-pirata-con-resbaladilla-800.avif 800w, /img/inflables/barco-pirata/brincolin-barco-pirata-con-resbaladilla.avif 1500w",
+        width: 1500,
+        height: 1000,
+        encuadre: "bottom",
+      },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-perfil-jardin-eventos.avif", alt: "Barco Pirata inflable de perfil en jardín de eventos" },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-popa-rampa-acceso.avif", alt: "Barco Pirata inflable visto desde la popa con torre de calavera y tobogán" },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-detalle-mastil.avif", alt: "Detalle del mástil amarillo con calavera del Barco Pirata inflable" },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-detalle-proa-ancla.avif", alt: "Detalle de la proa morada del Barco Pirata inflable con ancla blanca" },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-cochera-privada.avif", alt: "Barco Pirata inflable en cochera de casa en privada" },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-patio-escolar-cdmx.avif", alt: "Barco Pirata inflable en patio de escuela en CDMX" },
+      { src: "/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-atardecer.avif", alt: "Barco Pirata inflable en jardín de salón de eventos al atardecer" },
     ],
     pricingPackages: [
       {
@@ -132,7 +146,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     ],
     detalle: {
       h1: { antes: "Renta de inflable", despues: "con tobogán para fiestas" },
-      resumen: "El Barco Pirata es un inflable de 6 × 3.5 m con mástil, velas y tobogán para fiestas al aire libre de niños de 3 a 12 años; también lo pueden usar adultos. La renta cuesta $2,300 MXN por 4 a 6 horas e incluye instalación, motor, sanitización y recolección. Apartas tu fecha con 50% de anticipo.",
+      resumen: "El Barco Pirata es un inflable de 6 × 3.5 m con mástil, ancla y tobogán para fiestas al aire libre de niños de 3 a 12 años; también lo pueden usar adultos. La renta cuesta $2,300 MXN por 4 a 6 horas e incluye instalación, motor, sanitización y recolección. Apartas tu fecha con 50% de anticipo.",
       paraQuien: "Funciona mejor en cumpleaños de 5 a 12 años con muchos invitados, en reuniones de primos con edades mezcladas y en eventos familiares donde los adultos también quieren subir. Es de los tres modelos del catálogo que admiten adultos, junto con el Extremo y el Castillo Blanco, así que también sirve en convivios de empresa o fiestas de adolescentes. Para menores de 3 años no es la mejor opción: el tobogán está pensado para niños que ya suben y bajan solos.",
       espacio: "Mide 6 m de largo, 3.5 m de ancho y 3.80 m de alto, y necesita 5.2 m de altura libre. Por eso se instala solo en exterior: jardín, patio amplio, quinta, explanada o terraza descubierta. Revisa que sobre el área no haya cables, ramas ni toldos, y que frente al tobogán quede espacio despejado para la llegada de los niños.",
       instalacion: "El montaje toma unos 30 minutos y llegamos antes de que empiece la fiesta. Extendemos el barco, lo anclamos con estacas en pasto o con sacos de arena en cemento y lo inflamos con el motor conectado a una toma de 110 V a menos de 20 m. Al terminar las 4 a 6 horas lo desinflamos y lo recogemos; tú no cargas nada.",
@@ -248,7 +262,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       ],
     },
     cards: [
-      { slug: "barco-pirata", name: "Barco Pirata", description: "Aventura pirata con resbaladilla de altura.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Aventura", categoryColor: "pirata", image: "/img/inflables/barco-pirata.avif" },
+      { slug: "barco-pirata", name: "Barco Pirata", description: "Aventura pirata con resbaladilla de altura.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Aventura", categoryColor: "pirata", image: "/img/inflables/barco-pirata-proa-morada.avif" },
       { slug: "extremo", name: "Extremo", description: "Circuito de 8m con obstáculos y tobogán doble.", price: "$2,500", size: "8×4.5×3.50m", ages: "3-12 años", category: "Extremo", categoryColor: "extremo", image: "/img/inflables/extremo.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con princesas de 3m y resbaladilla.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
       { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
@@ -361,6 +375,14 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     },
     galleryImages: [
       { src: "/img/inflables/dragones-rojos/castillo-dragones-exterior-jardin.avif", alt: "Inflable Dragones Rojos en jardín exterior para fiesta infantil CDMX" },
+      {
+        src: "/img/inflables/dragones-rojos/brincolin-castillo-con-resbaladilla-de-dragones.avif",
+        alt: "Castillo inflable Dragones Rojos con resbaladilla",
+        srcset: "/img/inflables/dragones-rojos/brincolin-castillo-con-resbaladilla-de-dragones-400.avif 400w, /img/inflables/dragones-rojos/brincolin-castillo-con-resbaladilla-de-dragones-800.avif 800w, /img/inflables/dragones-rojos/brincolin-castillo-con-resbaladilla-de-dragones.avif 1500w",
+        width: 1500,
+        height: 1000,
+        encuadre: "top",
+      },
       { src: "/img/inflables/dragones-rojos/castillo-dragones-lateral-cdmx.avif", alt: "Vista lateral del castillo Dragones Rojos en evento CDMX" },
       { src: "/img/inflables/dragones-rojos/castillo-dragones-renta-cdmx.avif", alt: "Renta de castillo inflable Dragones Rojos en Ciudad de México" },
       { src: "/img/inflables/dragones-rojos/dragones-detalle-exterior.avif", alt: "Detalle de los dragones decorativos del inflable rojo" },
@@ -520,7 +542,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       ],
     },
     cards: [
-      { slug: "barco-pirata", name: "Barco Pirata", description: "Aventura pirata con resbaladilla de altura.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Aventura", categoryColor: "pirata", image: "/img/inflables/barco-pirata.avif" },
+      { slug: "barco-pirata", name: "Barco Pirata", description: "Aventura pirata con resbaladilla de altura.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Aventura", categoryColor: "pirata", image: "/img/inflables/barco-pirata-proa-morada.avif" },
       { slug: "castillo-blanco", name: "Castillo Blanco", description: "Elegante para bodas, bautizos y XV años.", price: "$2,600", size: "5×7×4m", ages: "3-12 años", category: "Bodas", categoryColor: "bodas", image: "/img/inflables/castillo-blanco.avif" },
       { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más popular con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Castillo", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con princesas de 3m y resbaladilla.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
@@ -802,7 +824,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       { slug: "gusanitos", name: "Gusanitos", description: "Inflable tropical con gusanitos y colores vibrantes.", price: "$1,600", size: "5×3×2.80m", ages: "2-8 años", category: "Tropical", categoryColor: "jungla", image: "/img/inflables/gusanitos.avif" },
       { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo rosa con torres decorativas y resbaladilla incluida.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
       { slug: "dragones-rojos", name: "Dragones Rojos", description: "El más rentado en CDMX con dos dragones rojos y resbaladilla.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
-      { slug: "barco-pirata", name: "Barco Pirata", description: "Barco pirata de gran escala con velas y tobogán gigante.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Grande", categoryColor: "pirata", image: "/img/inflables/barco-pirata.avif" },
+      { slug: "barco-pirata", name: "Barco Pirata", description: "Barco pirata de gran escala con ancla en la proa y tobogán gigante.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Grande", categoryColor: "pirata", image: "/img/inflables/barco-pirata-proa-morada.avif" },
     ],
   },
 };

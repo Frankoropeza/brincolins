@@ -8,12 +8,12 @@ updatedDate: "2026-11-05"
 category: "Barco Pirata"
 author: "Equipo BRINCOLINS"
 readTime: "13 min"
-heroImage: "/img/inflables/barco-pirata-fiesta-tematica-pirata.avif"
-heroImageAlt: "Inflable Barco Pirata con mástil, velas y tobogán para una fiesta al aire libre"
+heroImage: "/img/inflables/barco-pirata-proa-morada-fiesta-tematica-pirata.avif"
+heroImageAlt: "Inflable Barco Pirata con mástil, ancla y tobogán para una fiesta al aire libre"
 galleryImages:
-  - "/img/inflables/barco-pirata-decoracion-pirata-evento.avif"
-  - "/img/inflables/barco-pirata-renta-evento-grande-cdmx.avif"
-  - "/img/inflables/barco-pirata-zona-brinco-jardin-cdmx.avif"
+  - "/img/inflables/barco-pirata-proa-morada-decoracion-pirata-evento.avif"
+  - "/img/inflables/barco-pirata-proa-morada-renta-evento-grande-cdmx.avif"
+  - "/img/inflables/barco-pirata-proa-morada-zona-brinco-jardin-cdmx.avif"
 intro:
   - "Una fiesta de 11 o 12 años cambia cuando el festejado deja de querer una tarde llena de juegos dirigidos, pero todavía disfruta moverse y competir con sus amistades. El mejor plan combina retos con reglas claras, ratos para platicar y una actividad central que no se sienta infantil."
   - "El Barco Pirata puede ser esa actividad si el grupo todavía conecta con una temática de aventura y el jardín cumple las condiciones del modelo. Si prefieren carreras directas, el circuito Extremo suele encajar mejor."
@@ -90,7 +90,7 @@ El truco está en poner un reto que sea claro en menos de un minuto y terminarlo
 | Mapa de misión | Cuatro pistas con una decisión en cada estación | 30 minutos | El barco es la base final, no el único juego de la tarde |
 
 ![Mesa de jardín con sobres numerados, un mapa dibujado a mano, pulseras de colores y un cofre de cartón listos para un reto por equipos](/img/blog/fiesta-de-11-y-12-anos-ideas/mapa-del-tesoro-con-sobres-cofre-y-brujula.avif "Sobres con pistas, mapa y pulseras por equipo: el material de un reto de coordenadas")
-![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-kermes-escolar.avif "Barco Pirata en una kermés escolar")
+![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-proa-morada-kermes-escolar.avif "Barco Pirata en una kermés escolar")
 
 La [búsqueda del tesoro para una fiesta pirata](/blog/fiesta-pirata-infantil-tobogan-cdmx/) desarrolla el cuarto formato con pistas por edad y una secuencia para terminar en el inflable. Para que sea una fiesta mixta y no una historia asignada por adultos, puedes repartir papeles como cartógrafa, capitán, vigía o guardiana del cofre; la guía de [fiesta pirata para niñas y niños](/blog/fiesta-de-sirenas-y-piratas-con-inflable/) da más ideas de roles que no dependen del género.
 
@@ -100,8 +100,8 @@ Funciona cuando el festejado aún disfruta el tema de aventura y el inflable aco
 
 El modelo mide 6 × 3.5 × 3.80 m, requiere 5.2 m de altura libre y se instala en alrededor de 30 minutos. Va únicamente en exterior. Por eso puede ser buena elección para un jardín despejado con una fiesta de piratas, pero no para una cochera techada ni un patio con ramas, cables o toldos bajos. Los [datos del Barco Pirata para una fiesta al aire libre](/inflables/barco-pirata/) reúnen sus requisitos de espacio, energía y acceso antes de que compres decoración.
 
-![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
-![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-privada-condominio.avif "Barco Pirata en el área común de una privada")
+![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-proa-morada-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
+![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-proa-morada-privada-condominio.avif "Barco Pirata en el área común de una privada")
 
 Para mantener el uso ordenado, explica estas reglas antes del primer turno:
 
@@ -119,7 +119,7 @@ El Extremo suele ganar cuando el festejado quiere competencia directa. Tiene obs
 
 | Si el grupo busca... | Barco Pirata | Extremo |
 |---|---|---|
-| Tema visible para una misión o una fiesta de aventura | Sí: mástil, velas y tobogán dan contexto | Puede funcionar, pero su diseño no cuenta una historia pirata |
+| Tema visible para una misión o una fiesta de aventura | Sí: mástil, ancla y tobogán dan contexto | Puede funcionar, pero su diseño no cuenta una historia pirata |
 | Carreras simultáneas entre amistades | Mejor como reto por turnos | Sí: doble carril y circuito de obstáculos |
 | Jardín corto con cielo totalmente despejado | Puede convenir: mide 6 m de largo | Requiere 8 m de largo |
 | Jardín con ramas a baja altura | No si no llegan a 5.2 m libres | Puede convenir si alcanza 4.5 m de altura libre |

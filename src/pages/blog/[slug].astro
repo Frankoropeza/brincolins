@@ -210,8 +210,8 @@ const howToSchema = d.howto
 
           {d.galleryImages?.length ? (
             <div class="art-gallery">
-              {d.galleryImages.map((src, i) => (
-                <img src={src} alt={`${heading} — foto ${i + 1}`} width="600" height="450" loading="lazy" class="art-gallery__img" />
+              {d.galleryImages.map((img, i) => (
+                <img src={typeof img === "string" ? img : img.src} alt={typeof img === "string" ? `${heading} — foto ${i + 1}` : img.alt} width="600" height="450" loading="lazy" class="art-gallery__img" />
               ))}
             </div>
           ) : null}

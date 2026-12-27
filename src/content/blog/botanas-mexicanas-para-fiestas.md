@@ -159,7 +159,7 @@ La mesa de botanas mexicanas y el inflable atraen a los niños al mismo tiempo. 
 
 **Horarios.** Las botanas secas se abren desde la llegada. El inflable trabaja por turnos, con un adulto en la entrada que revisa que nadie entre con comida, dulces, chicles o paletas con palito, y que las manos no vengan con chamoy. Durante la comida y el pastel el inflable se cierra; después de comer, unos minutos de descanso antes de volver a brincar.
 
-**Quién lo usa.** El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y tiene dinosaurios, palmeras y colores de selva; encaja en jardines medianos y cumpleaños de niños pequeños. El [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, lleva mástil, velas y tobogán, y recibe a niños de 3 a 12 años, así que funciona cuando hay primos grandes. Ninguno de los dos va bajo techo: necesitan jardín, patio o explanada al aire libre.
+**Quién lo usa.** El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años y tiene dinosaurios, palmeras y colores de selva; encaja en jardines medianos y cumpleaños de niños pequeños. El [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, lleva mástil, ancla y tobogán, y recibe a niños de 3 a 12 años, así que funciona cuando hay primos grandes. Ninguno de los dos va bajo techo: necesitan jardín, patio o explanada al aire libre.
 
 **Corriente.** El motor del inflable necesita un contacto de 110 V cercano y exclusivo. No lo compartas en una extensión delgada con una parrilla eléctrica para los esquites, una cafetera o la bocina. Si la mesa necesita corriente, va en otro contacto.
 

@@ -108,7 +108,7 @@ Dos temáticas que se ven muy bien en jardín y que tienen inflable propio en el
 
 **Atrezzo:** un cofre de madera, cuerda, un mapa de papel envejecido y un catalejo de juguete.
 
-**Inflable:** el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, es para niños de 3 a 12 años y tiene mástil, velas y tobogán. Va solo en exterior y necesita un jardín amplio. Por su rango de edad funciona muy bien en fiestas con primos de distintas edades.
+**Inflable:** el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, es para niños de 3 a 12 años y tiene mástil, ancla y tobogán. Va solo en exterior y necesita un jardín amplio. Por su rango de edad funciona muy bien en fiestas con primos de distintas edades.
 
 ## ¿Qué mesa de dulces para cumpleaños de niña combina con el Castillo de Princesas?
 

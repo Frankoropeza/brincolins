@@ -149,7 +149,7 @@ El candy bar y el inflable son las dos zonas favoritas de los niños. Si se acom
 
 ### ¿Qué inflable para qué espacio y qué edades?
 
-El [inflable Castillo de Princesas](/inflables/castillo-princesas/) mide 5 × 3.30 × 3 m y es para niños de 2 a 10 años, con torres, resbaladilla y mallas laterales en rosa y azul turquesa; combina muy bien con un carrito de toldo rosa. El [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m y es para niños de 3 a 12 años, con mástil, velas y tobogán; pide más espacio y combina con una pared o mesa en tonos madera. Ninguno de los dos va bajo techo: necesitan exterior. Para comparar las medidas de todos los modelos con tu espacio, revisa la [tabla de medidas de inflables para fiestas](/blog/medidas-de-inflables-para-fiestas-tabla/).
+El [inflable Castillo de Princesas](/inflables/castillo-princesas/) mide 5 × 3.30 × 3 m y es para niños de 2 a 10 años, con torres, resbaladilla y mallas laterales en rosa y azul turquesa; combina muy bien con un carrito de toldo rosa. El [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m y es para niños de 3 a 12 años, con mástil, ancla y tobogán; pide más espacio y combina con una pared o mesa en tonos madera. Ninguno de los dos va bajo techo: necesitan exterior. Para comparar las medidas de todos los modelos con tu espacio, revisa la [tabla de medidas de inflables para fiestas](/blog/medidas-de-inflables-para-fiestas-tabla/).
 
 ### Corriente
 

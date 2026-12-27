@@ -8,8 +8,8 @@ updatedDate: "2026-11-04"
 category: "Barco Pirata"
 author: "Equipo BRINCOLINS"
 readTime: "14 min"
-heroImage: "/img/inflables/barco-pirata/barco-pirata-renta-cdmx.avif"
-heroImageAlt: "Barco Pirata sobre pasto entre carpa blanca y árboles, montaje típico de una fiesta en quinta con inflable"
+heroImage: "/img/inflables/barco-pirata/barco-pirata-proa-morada-renta-cdmx.avif"
+heroImageAlt: "Barco Pirata sobre pasto entre árboles, montaje típico de una fiesta en quinta con inflable"
 galleryImages: []
 intro:
   - "Rentaste la quinta porque tiene pasto, estacionamiento y nadie se queja del ruido. Pero cada lugar tiene sus reglas para proveedores, sus horarios y sus árboles, y un inflable grande depende de todo eso."
@@ -54,7 +54,7 @@ Aquí tienes las siete preguntas para la administración y todo lo que conviene 
 
 Cambia quién decide. En tu casa el inflable va donde quieres; en una quinta, la administración pone condiciones sobre quién entra, a qué hora y por dónde. Y cambia la escala: los jardines amplios del Estado de México y del sur de la ciudad invitan a rentar un modelo grande.
 
-El Barco Pirata es el modelo de mayor impacto visual del catálogo. Tiene mástil, velas y tobogán por la popa, mide 6 × 3.5 × 3.80 m y se instala en unos 30 minutos. En un jardín grande se ve desde la entrada. A cambio, te pide 5.2 m de altura libre. Y exterior siempre.
+El Barco Pirata es el modelo de mayor impacto visual del catálogo. Tiene mástil, ancla en la proa y tobogán por la popa, mide 6 × 3.5 × 3.80 m y se instala en unos 30 minutos. En un jardín grande se ve desde la entrada. A cambio, te pide 5.2 m de altura libre. Y exterior siempre.
 
 ¿La fiesta es en tu jardín y no en una quinta? Entonces te sirve más la guía de [fiesta en el jardín de casa con inflable y mesas](/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/). Ahí también está cómo repartir zonas al aire libre. Y si todavía no decides entre rentar un lugar o hacerla en casa, compara costos y logística en [salón de fiestas o fiesta en casa](/blog/salon-de-fiestas-o-fiesta-en-casa-cdmx/).
 
@@ -94,8 +94,8 @@ Pregunta dónde se estaciona el proveedor y cuál es el camino hasta el jardín.
 
 No es un impedimento, pero sí cambia los tiempos. Avísanos cuántos son y si hay rampa. Si tienes la opción de entrar por un acceso de servicio, pregúntalo: suele ser más corto.
 
-![Barco Pirata inflable junto a un edificio, con ancla blanca en el casco y mástiles de colores](/img/inflables/barco-pirata/barco-pirata-exterior-evento.avif)
-![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
+![Costado del Barco Pirata sobre pasto, con ancla blanca, mástil amarillo y tobogán de bordes verdes](/img/inflables/barco-pirata/barco-pirata-proa-morada-exterior-evento.avif)
+![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-proa-morada-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
 
 > **¿Ya visitaste la quinta?** Mándanos la dirección, las fotos del camino y las medidas del área, y te decimos si el barco entra sin problema. [Enviar datos de la quinta por WhatsApp](https://wa.me/525531281706?text=Hola%20BRINCOLINS%20quiero%20el%20Barco%20Pirata%20para%20una%20fiesta%20en%20quinta%20y%20les%20mando%20fotos)
 
@@ -124,7 +124,7 @@ Pregunta también si el riego se activa solo. Un aspersor que se enciende a medi
 
 ## ¿Cómo acomodas el Barco Pirata entre árboles, cables y carpas?
 
-Midiendo hacia arriba, no sólo hacia los lados. El barco mide 3.80 m de alto, pero necesita 5.2 m de altura libre por el mástil, las velas y el espacio de trabajo durante el inflado. En las quintas, lo que suele quitar esa altura son los árboles, las guirnaldas de focos y las carpas.
+Midiendo hacia arriba, no sólo hacia los lados. El barco mide 3.80 m de alto, pero necesita 5.2 m de altura libre por el mástil, la torre de popa y el espacio de trabajo durante el inflado. En las quintas, lo que suele quitar esa altura son los árboles, las guirnaldas de focos y las carpas.
 
 ### Árboles
 
@@ -139,14 +139,14 @@ Revisa si hay cables cruzando el jardín, guirnaldas colgadas entre árboles o l
 Lleva una cinta métrica o un medidor láser. Mide desde el pasto hasta la rama, el cable o el toldo más bajo sobre el área donde iría el barco. ¿Te da menos de 5.2 m? Ese punto no sirve. Para comparar con otros modelos, la [tabla de medidas de inflables para fiestas](/blog/medidas-de-inflables-para-fiestas-tabla/) reúne huella y altura libre de cada uno.
 
 ![Persona de espaldas midiendo con cinta métrica la altura de una rama sobre el pasto de un jardín de eventos con carpa al fondo](/img/blog/fiesta-en-quinta-o-jardin-de-eventos-edomex/medicion-de-altura-bajo-arbol-en-jardin.avif "En la visita, mide desde el pasto hasta la rama, el cable o el toldo más bajo.")
-![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-kermes-escolar.avif "Barco Pirata en una kermés escolar")
+![Inflable Barco Pirata instalado en el patio de una escuela para la kermés](/img/inflables/barco-pirata/barco-pirata-proa-morada-kermes-escolar.avif "Barco Pirata en una kermés escolar")
 
 ### Carpas y toldos
 
 Muchas quintas montan carpas para las mesas. El inflable casi nunca va debajo, porque pocas carpas dejan 5.2 m libres. Lo práctico es dejarlo a cielo abierto y a un lado, con la salida del tobogán hacia una zona sin mesas.
 
-![Barco Pirata armado en un patio con sol, compartiendo espacio con un castillo inflable de colores](/img/inflables/barco-pirata/barco-pirata-lateral-cdmx.avif)
-![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-privada-condominio.avif "Barco Pirata en el área común de una privada")
+![Barco Pirata armado en un patio con sol, compartiendo espacio con un castillo inflable de colores](/img/inflables/barco-pirata/barco-pirata-proa-morada-lateral-cdmx.avif)
+![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-proa-morada-privada-condominio.avif "Barco Pirata en el área común de una privada")
 
 ## ¿A qué hora se monta y se retira el inflable en una quinta?
 

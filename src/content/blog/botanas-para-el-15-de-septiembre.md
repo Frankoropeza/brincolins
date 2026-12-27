@@ -185,7 +185,7 @@ En una noche mexicana los adultos platican durante horas y los niños necesitan 
 
 **Horarios.** El inflable funciona mejor en la primera parte de la fiesta, con luz natural; si se usa al anochecer, el jardín necesita buena iluminación. Los horarios de entrega y recolección se confirman al cotizar. Un adulto en la entrada revisa que nadie entre con comida, dulces de piñata, chicles, paletas con palito ni cañas. Durante la cena, el grito o la piñata, el inflable se cierra y los niños se reúnen con la familia.
 
-**Quién lo usa.** El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años, con dinosaurios, palmeras y colores de selva; encaja en jardines medianos. El [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, con mástil, velas y tobogán, para niños de 3 a 12 años; funciona cuando hay primos grandes. Ninguno de los dos va bajo techo: necesitan jardín, patio o explanada al aire libre.
+**Quién lo usa.** El [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m, es para niños de 3 a 8 años, con dinosaurios, palmeras y colores de selva; encaja en jardines medianos. El [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 × 3.80 m, con mástil, ancla y tobogán, para niños de 3 a 12 años; funciona cuando hay primos grandes. Ninguno de los dos va bajo techo: necesitan jardín, patio o explanada al aire libre.
 
 **Corriente.** El motor del inflable necesita un contacto de 110 V cercano y para él solo. En estas fiestas es fácil saturar una extensión con foquitos, bocina, parrilla para esquites y olla de ponche; el motor no debe compartir esa extensión delgada.
 

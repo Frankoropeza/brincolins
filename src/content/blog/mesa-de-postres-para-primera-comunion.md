@@ -167,7 +167,7 @@ Mientras los adultos disfrutan la sobremesa, los niños necesitan su propio espa
 ### Quién lo usa
 
 - **Niños de 3 a 12 años, con los compañeros de comunión:** el [inflable Castillo Blanco](/inflables/castillo-blanco/), de 5 × 7 × 4 m, blanco y pensado para eventos formales. **Va solo en exterior**, a cielo abierto, con 4.7 m de altura libre.
-- **Si hay muchos niños y edades mezcladas, de 3 a 12 años:** el [inflable Barco Pirata](/inflables/barco-pirata/), con mástil, velas y tobogán, de 6 × 3.5 × 3.80 m. También **solo en exterior**, con 5.2 m de altura libre.
+- **Si hay muchos niños y edades mezcladas, de 3 a 12 años:** el [inflable Barco Pirata](/inflables/barco-pirata/), con mástil, ancla y tobogán, de 6 × 3.5 × 3.80 m. También **solo en exterior**, con 5.2 m de altura libre.
 
 ### Corriente
 

@@ -25,7 +25,7 @@ faqs:
   - question: "¿Cuántos niños se invitan a una fiesta de 8 años?"
     answer: "Depende de tu familia, pero es común invitar al salón completo o a una parte. Con un grupo grande conviene un inflable grande y actividades en paralelo, para que nadie espere mucho. La capacidad exacta del inflable se confirma al cotizar."
   - question: "¿El Barco Pirata sirve para niños de 8 y 9 años?"
-    answer: "Sí. El Barco Pirata está recomendado de 3 a 12 años, así que un grupo de 8 y 9 queda a la mitad del rango y no en el borde. Tiene mástil, velas y tobogán por la popa, y se instala sólo en exterior con 5.2 m de altura libre."
+    answer: "Sí. El Barco Pirata está recomendado de 3 a 12 años, así que un grupo de 8 y 9 queda a la mitad del rango y no en el borde. Tiene mástil, ancla en la proa y tobogán por la popa, y se instala sólo en exterior con 5.2 m de altura libre."
   - question: "¿Qué premios dar en una fiesta de 8 años sin gastar mucho?"
     answer: "Premios pequeños para todos y uno simbólico para el equipo ganador. Monedas de chocolate, una medalla de cartón o elegir primero en el siguiente turno funcionan muy bien. A los 8 años les importa más el marcador que el valor del premio."
   - question: "¿Cuánto cuesta rentar un inflable grande para una fiesta de 8 años?"
@@ -88,8 +88,8 @@ Esta tabla pone los tres grandes junto al Dragones Rojos, el más rentado del ca
 
 El barco funciona si tu fiesta tiene algo de juego de rol. Es la base de una tripulación, el tobogán es la salida al abordaje y el mástil marca el centro del jardín. Va sólo en exterior y necesita 5.2 m de altura libre. ¿Tienes ramas bajas? Mídelas antes.
 
-![Patio soleado con el Barco Pirata inflable y, a un lado, un castillo inflable de colores](/img/inflables/barco-pirata/barco-pirata-lateral-cdmx.avif)
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Patio soleado con el Barco Pirata inflable y, a un lado, un castillo inflable de colores](/img/inflables/barco-pirata/barco-pirata-proa-morada-lateral-cdmx.avif)
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ### El Extremo, cuando todo se vuelve carrera
 
@@ -138,7 +138,7 @@ Con coordenadas y acertijos de verdad. A los 8, si las pistas son obvias, la bú
 Dibuja tu jardín o tu casa con una cuadrícula de letras y números. Dale una copia a cada tripulación, con un lápiz para rayarla. La coordenada dice la zona; el acertijo dice el objeto donde está la siguiente pista.
 
 ![Mapa del tesoro dibujado a mano con cuadrícula de letras y números sobre una mesa de jardín, junto a lápices y sobres con pistas](/img/blog/fiesta-de-8-anos-ideas-actividades/mapa-del-tesoro-con-lapices-y-sobres.avif "Un mapa con cuadrícula y acertijos hace que la búsqueda dure y les cueste pensar.")
-![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
+![Inflable Barco Pirata instalado sobre lona en el patio de cemento de una casa](/img/inflables/barco-pirata/barco-pirata-proa-morada-patio-cochera.avif "Barco Pirata en un patio de cemento, sobre lona")
 
 ### Las pistas y el cofre final
 
@@ -146,8 +146,8 @@ Usa seis o siete pistas. Más, y se cansan. Menos, y se acaba rápido. La últim
 
 ¿Quieres darle historia de mar? La guía de [fiesta de sirenas y piratas alrededor del barco](/blog/fiesta-de-sirenas-y-piratas-con-inflable/) trae el reparto de pistas por zonas, y lo puedes adaptar a esta edad subiendo la dificultad.
 
-![Barco Pirata morado, negro y verde con mástiles rojos y amarillos instalado en pasto bajo una carpa blanca](/img/inflables/barco-pirata/barco-pirata-renta-cdmx.avif)
-![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-privada-condominio.avif "Barco Pirata en el área común de una privada")
+![Barco Pirata sobre pasto, con ancla blanca en la proa morada y entrada en arco](/img/inflables/barco-pirata/barco-pirata-proa-morada-renta-cdmx.avif)
+![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-proa-morada-privada-condominio.avif "Barco Pirata en el área común de una privada")
 
 ## ¿Cómo se ordenan los turnos del tobogán con un grupo del salón?
 

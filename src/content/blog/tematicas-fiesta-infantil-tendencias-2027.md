@@ -72,8 +72,8 @@ Una evolución de la clásica fiesta de sirenas, con más peso en el océano: pe
 - **Decoración clave:** globos en tonos de agua, redes de pesca con conchas de papel y una mesa principal con mantel arena.
 - **Actividad:** búsqueda del tesoro con monedas doradas escondidas.
 
-![Inflable Barco Pirata instalado en un jardín de eventos junto a las mesas de la fiesta](/img/inflables/barco-pirata/barco-pirata-jardin-eventos.avif "Barco Pirata en un jardín de eventos")
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Inflable Barco Pirata instalado en un jardín de eventos junto a las mesas de la fiesta](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-eventos.avif "Barco Pirata en un jardín de eventos")
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ### Mini olimpiadas
 
@@ -132,7 +132,7 @@ Los castillos no pasan de moda. El Castillo de Princesas, rosa y azul turquesa c
 
 ### Piratas
 
-El Barco Pirata, con mástil, velas y tobogán, es la pieza central de una fiesta pirata. Funciona de los 3 a los 12 años y con grupos mezclados.
+El Barco Pirata, con mástil, ancla y tobogán, es la pieza central de una fiesta pirata. Funciona de los 3 a los 12 años y con grupos mezclados.
 
 - **Paleta:** rojo, negro y crema, con detalles en dorado.
 - **Decoración clave:** mapa del tesoro, cofre con dulces y parches para los invitados.

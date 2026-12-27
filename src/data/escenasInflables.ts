@@ -44,18 +44,21 @@ export interface ImagenEscena {
 }
 
 export const ESCENAS_INFLABLES: Record<string, ImagenEscena[]> = Object.fromEntries(
-  INFLABLES.map((i) => [
-    i.slug,
-    (i.indoor ? ESCENAS_INTERIOR : ESCENAS_EXTERIOR)
-      .map((escena) => ({
-        src: `/img/inflables/${i.slug}/${i.slug}-${escena}.avif`,
-        alt: `Inflable ${i.name} ${LUGAR[escena]}`,
-        escena,
-      }))
-      /* Solo las que existen: si una escena se retira de public/, la tarjeta
-         elige otra en vez de pintar una imagen rota (build estático). */
-      .filter((e) => existsSync(join(process.cwd(), "public", e.src))),
-  ]),
+  INFLABLES.map((i) => {
+    const prefijo = i.slug === "barco-pirata" ? "barco-pirata-proa-morada" : i.slug;
+    return [
+      i.slug,
+      (i.indoor ? ESCENAS_INTERIOR : ESCENAS_EXTERIOR)
+        .map((escena) => ({
+          src: `/img/inflables/${i.slug}/${prefijo}-${escena}.avif`,
+          alt: `Inflable ${i.name} ${LUGAR[escena]}`,
+          escena,
+        }))
+        /* Solo las que existen: si una escena se retira de public/, la tarjeta
+           elige otra en vez de pintar una imagen rota (build estático). */
+        .filter((e) => existsSync(join(process.cwd(), "public", e.src))),
+    ];
+  }),
 );
 
 /* ── Modelos que recomienda un post ─────────────────────────────────────

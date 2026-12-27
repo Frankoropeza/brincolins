@@ -75,3 +75,5 @@ Es el mismo criterio que aplicamos a la vigilancia del inflable: el equipo no se
 - Pasada de limpieza a media fiesta si dura varias horas.
 
 Bien colocada, la máquina de palomitas ordena la fiesta: los niños entran y salen del inflable, pasan por la máquina y vuelven. Mal colocada, deja un rastro que alguien tendrá que recoger al final.
+
+Coordina la zona de snacks con nuestra [renta de inflables para fiestas](/inflables/) o pide tu paquete en la página de [cotización de inflables](/cotizar/).

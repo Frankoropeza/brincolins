@@ -191,7 +191,7 @@ Las chamoyadas encajan perfecto en una carne asada familiar con inflable: el asa
 
 ### Quién lo usa
 
-Para niños de 3 a 8 años, el [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m y va en exterior, no bajo techo. Si en la carne asada hay primos de varias edades, el [inflable Barco Pirata](/inflables/barco-pirata/) es para niños de 3 a 12 años, mide 6 × 3.5 × 3.80 m, trae mástil, velas y tobogán, y también va en exterior. Necesita más espacio, así que mide tu jardín antes de elegir.
+Para niños de 3 a 8 años, el [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 × 2.50 m y va en exterior, no bajo techo. Si en la carne asada hay primos de varias edades, el [inflable Barco Pirata](/inflables/barco-pirata/) es para niños de 3 a 12 años, mide 6 × 3.5 × 3.80 m, trae mástil, ancla y tobogán, y también va en exterior. Necesita más espacio, así que mide tu jardín antes de elegir.
 
 ### Corriente
 

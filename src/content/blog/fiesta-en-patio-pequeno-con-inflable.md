@@ -62,8 +62,8 @@ En un jardín amplio, el inflable va al centro y lo demás se te acomoda solo. E
 
 Por eso la pregunta útil no es si cabe el inflable. Es si cabe tu fiesta completa con el inflable dentro. Si tu espacio es amplio y piensas en un modelo grande, el enfoque cambia: revisa las medidas del [Barco Pirata, uno de los modelos grandes](/inflables/barco-pirata/).
 
-![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-privada-condominio.avif "Barco Pirata en el área común de una privada")
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-proa-morada-privada-condominio.avif "Barco Pirata en el área común de una privada")
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ## ¿Qué medidas tomas en un patio chico antes de cotizar?
 

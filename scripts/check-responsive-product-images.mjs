@@ -6,7 +6,7 @@ const [component, home, catalog] = await Promise.all([
   readFile('src/pages/inflables/index.astro', 'utf8'),
 ]);
 const products = [
-  'barco-pirata',
+  'barco-pirata-proa-morada',
   'castillo-blanco',
   'castillo-princesas',
   'dragones-rojos',

@@ -20,7 +20,7 @@ const blog = defineCollection({
     heroImageSrcset: z.string().optional(),
     heroImageAlt: z.string().optional(),
     heroCaption: z.string().optional(),
-    galleryImages: z.array(z.string()).optional(),
+    galleryImages: z.array(z.union([z.string(), z.object({ src: z.string(), alt: z.string() }).strict()])).optional(),
     intro: z.array(z.string()).optional(),     // párrafos de entrada (columna derecha del hero)
     tags: z.array(z.string()).optional(),
     draft: z.boolean().default(false),

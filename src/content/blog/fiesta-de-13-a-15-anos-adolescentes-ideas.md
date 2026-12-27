@@ -101,8 +101,8 @@ Para la mayoría de las fiestas de 13 y 14 años, el [circuito Extremo para comp
 
 El [Barco Pirata para fiestas al aire libre](/inflables/barco-pirata/) conviene cuando el grupo prefiere una misión con historia o cuando el jardín es más corto (6 m de largo), siempre que tenga 5.2 m libres hacia arriba, sin ramas ni cables. El Castillo Blanco, por su parte, queda bien cuando la fiesta de 15 tiene una estética definida y el inflable debe integrarse a la decoración en lugar de dominarla.
 
-![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-privada-condominio.avif "Barco Pirata en el área común de una privada")
-![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-jardin-casa.avif "Barco Pirata en el jardín de una casa")
+![Inflable Barco Pirata instalado en el área verde común de una privada](/img/inflables/barco-pirata/barco-pirata-proa-morada-privada-condominio.avif "Barco Pirata en el área común de una privada")
+![Inflable Barco Pirata instalado en el jardín de una casa en CDMX](/img/inflables/barco-pirata/barco-pirata-proa-morada-jardin-casa.avif "Barco Pirata en el jardín de una casa")
 
 ## ¿Qué música poner en una fiesta de 13 a 15 años?
 

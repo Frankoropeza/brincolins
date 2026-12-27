@@ -61,7 +61,7 @@ Es el modelo que más se renta para eventos corporativos. Un **circuito de obst�
 
 ### Barco Pirata: el más grande del catálogo
 
-Con 6 × 3.5 × 3.80 m es el que más llama la atención de lejos: mástil, banderas y tobogán. Es para niños de 3 a 12 años y, en un family day, suele ser el favorito para las fotos familiares desde fuera.
+Con 6 × 3.5 × 3.80 m es el que más llama la atención de lejos: mástil amarillo, ancla y tobogán. Es para niños de 3 a 12 años y, en un family day, suele ser el favorito para las fotos familiares desde fuera.
 
 ### Castillo Blanco: para eventos con estética cuidada
 

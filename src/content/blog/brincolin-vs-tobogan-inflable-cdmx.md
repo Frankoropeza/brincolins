@@ -73,7 +73,7 @@ Para fiestas de bebés (1 a 3 años) o espacios interiores, el [Castillo Baby](/
 
 El inflable con tobogán funciona mejor en **fiestas numerosas y espacios grandes**. El [Barco Pirata](/inflables/barco-pirata/) (6 × 3.5 × 3.80 m, **$2,300 MXN**) es uno de los modelos grandes del catálogo, recomendado de 3 a 12 años, con zona de brinco, mástil y tobogán. Con 20 invitados o más, un brincolín mediano se queda corto y se forma fila. Si dudas del espacio, revisa [dónde instalar un inflable](/blog/donde-instalar-inflable-pasto-cemento-tierra/).
 
-Además del rendimiento está el efecto visual: un barco de 3.80 metros de altura con velas **es la decoración de la fiesta**. Para eventos escolares y kermeses, el [Extremo](/inflables/extremo/) ($2,500 MXN) rinde todavía más con su doble carril para competencias.
+Además del rendimiento está el efecto visual: un barco de 3.80 metros de altura con calavera y ancla **es la decoración de la fiesta**. Para eventos escolares y kermeses, el [Extremo](/inflables/extremo/) ($2,500 MXN) rinde todavía más con su doble carril para competencias.
 
 **Elígelo si:** esperas más de 15 niños, la fiesta es en jardín amplio o explanada y los niños tienen 3 años o más.
 

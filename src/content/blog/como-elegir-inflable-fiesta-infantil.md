@@ -95,7 +95,7 @@ El inflable es el centro visual de la fiesta, así que vale la pena elegir uno q
 | Temática | Inflable | Por qué |
 |---|---|---|
 | Princesas | Castillo de Princesas | Rosa, torres y decoración de cuento |
-| Piratas | Barco Pirata | Mástil, velas y tobogán grande |
+| Piratas | Barco Pirata | Mástil, ancla y tobogán grande |
 | Safari o selva | Jungla | Verde, palmeras y animales |
 | Aventura y fantasía | Dragones Rojos | Dos dragones decorativos y resbaladilla |
 | Retos y carreras | Extremo | Circuito de obstáculos en doble carril |

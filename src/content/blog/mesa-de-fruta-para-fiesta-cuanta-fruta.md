@@ -105,7 +105,7 @@ Los números del ejemplo son solo para mostrar la cuenta: pesa tus propios vasos
 Reparte la fruta limpia entre cinco o seis frutas, dando más peso a las favoritas (sandía, mango, fresa) y menos a las de color o acompañamiento (kiwi, uva). Así nada sobra por exceso de una sola.
 
 ![Detalle de fruta picada para fiesta en una cocina de casa en la Ciudad de México: recipientes transparentes tapados con cubos de sandía, melón, piña y mango, una báscula de cocina con un vaso lleno de fruta, cáscaras en un tazón aparte, luz natural de ventana, encuadre cerrado](/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/fruta-picada-en-recipientes-con-bascula.avif "Pesar un vaso lleno es la forma más fiable de saber cuántos kilos comprar")
-![Jardín de una casa en el Estado de México con una mesa de fruta a la sombra de un árbol, vasos de fruta sobre charolas con hielo y, a varios metros al fondo, el inflable Barco Pirata con mástil, velas y tobogán sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/vasos-de-fruta-con-barco-inflable-al-fondo.avif "La fruta en frío y a la sombra, lejos de la salida del tobogán")
+![Jardín de una casa en el Estado de México con una mesa de fruta a la sombra de un árbol, vasos de fruta sobre charolas con hielo y, a varios metros al fondo, el inflable Barco Pirata con mástil, ancla y tobogán sobre el pasto, niños de espaldas fuera de foco, luz de tarde](/img/blog/mesa-de-fruta-para-fiesta-cuanta-fruta/vasos-de-fruta-con-barco-de-proa-morada-al-fondo.avif "La fruta en frío y a la sombra, lejos de la salida del tobogán")
 
 ## ¿Vasos de fruta, fruta picada en charola o charola de fruta entera?
 
@@ -152,7 +152,7 @@ Para ideas de cortes, alturas y decoración en dos colores, la guía de [mesa de
 
 **Horarios.** Abre la mesa con la llegada de los invitados y rellénala entre turnos. Durante la comida y el pastel, el inflable se cierra. Nadie entra a brincar con vasos de fruta, brochetas ni comida: los palillos son puntiagudos y brincar masticando es riesgo de atragantamiento. Un adulto en la entrada revisa manos y bocas antes de cada turno.
 
-**Quién lo usa.** Para niños de 3 a 12 años y grupos grandes, el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 m de base y 3.80 m de alto, con mástil, velas y tobogán. Si el grupo es de 3 a 8 años o el espacio es más justo, el [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 m de base y 2.50 m de alto. Los dos son solo para exterior: jardín, patio amplio o explanada.
+**Quién lo usa.** Para niños de 3 a 12 años y grupos grandes, el [inflable Barco Pirata](/inflables/barco-pirata/) mide 6 × 3.5 m de base y 3.80 m de alto, con mástil, ancla y tobogán. Si el grupo es de 3 a 8 años o el espacio es más justo, el [inflable Jungla](/inflables/mini-jungla/) mide 5 × 3 m de base y 2.50 m de alto. Los dos son solo para exterior: jardín, patio amplio o explanada.
 
 **Corriente.** El motor del inflable necesita un contacto de 110 V a menos de 20 m. Si sumas una fuente de chocolate o de chamoy, necesita su propio contacto. No compartas una extensión delgada entre el motor y la fuente.
 
