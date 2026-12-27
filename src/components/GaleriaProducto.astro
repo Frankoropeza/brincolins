@@ -12,16 +12,18 @@ interface GalleryImage {
 
 interface Props {
   images: GalleryImage[];
+  /** Todas las fotos del mismo tamaño, 3 por fila en escritorio. */
+  pareja?: boolean;
 }
 
-const { images } = Astro.props;
+const { images, pareja = false } = Astro.props;
 const total = images.length;
 ---
 
 <div class="gp" data-gp>
-  <ul class="gp__grid" role="list">
+  <ul class:list={["gp__grid", { "gp__grid--pareja": pareja }]} role="list">
     {images.map((img, i) => (
-      <li class:list={["gp__cell", { "gp__cell--hero": i === 0 }]}>
+      <li class:list={["gp__cell", { "gp__cell--hero": i === 0 && !pareja }]}>
         <button type="button" class="gp__open" data-gp-open={i} aria-label={`Ampliar foto ${i + 1} de ${total}: ${img.alt}`}>
           <img
             src={img.src}
@@ -363,5 +365,9 @@ const total = images.length;
   @media (prefers-reduced-motion: reduce) {
     .gp__open img,
     .gp__zoom { transition: none; }
+  }
+
+  @media (min-width: 768px) {
+    .gp__grid--pareja { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
 </style>

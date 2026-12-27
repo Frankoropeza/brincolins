@@ -134,6 +134,7 @@ const sidebarGrupos = [
 
 const sidebarIndice = [
   { href: "#galeria", label: "Galería" },
+  ...(page.segundoModelo ? [{ href: "#segundo-modelo", label: page.segundoModelo.titulo }] : []),
   { href: "#especificaciones", label: "Medidas y requisitos" },
   ...(detalle ? [{ href: "#para-quien", label: "Para quién es" }] : []),
   { href: "#precios", label: "Precios" },
@@ -219,6 +220,18 @@ const sidebarIndice = [
       <GaleriaProducto images={page.galleryImages} />
     </div>
   </section>
+
+  {page.segundoModelo && (
+    <section class="section section--alt" id="segundo-modelo">
+      <div class="container">
+        <SectionHeader badge="Otro modelo" title={page.segundoModelo.titulo} subtitle={page.segundoModelo.subtitulo} copy1={page.segundoModelo.copy1} copy2={page.segundoModelo.copy2} />
+        <GaleriaProducto images={page.segundoModelo.imagenes} pareja />
+        <p class="segundo-modelo__cta">
+          <a href={`https://wa.me/525531281706?text=${encodeURIComponent(page.segundoModelo.whatsapp)}`} class="btn btn-primary btn-lg" target="_blank" rel="nofollow noopener noreferrer">Cotizar mini castillo con pelotas</a>
+        </p>
+      </div>
+    </section>
+  )}
 
   <!-- Especificaciones y requisitos -->
   <section class="section" id="especificaciones">
@@ -466,6 +479,7 @@ const sidebarIndice = [
 </PageLayout>
 
 <style>
+  .segundo-modelo__cta { margin-top: 1.5rem; text-align: center; }
   .hero__uplink {
     margin: 1rem 0 0;
     font-size: 0.9375rem;

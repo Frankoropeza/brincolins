@@ -67,6 +67,8 @@ export interface ProductoPagina {
   precios: SectionCopy;
   relacionados: SectionCopy;
   galleryImages: GalleryImage[];
+  /** Segundo modelo que se renta en la misma categoría, con fotos propias. */
+  segundoModelo?: { titulo: string; subtitulo: string; copy1: string; copy2: string; whatsapp: string; imagenes: GalleryImage[] };
   pricingPackages: PricingPackage[];
   faqItems: FaqEntry[];
   cards: RelatedCard[];
@@ -640,6 +642,21 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       { src: "/img/inflables/mini-castillo/mini-castillo-cumpleanos-infantil.avif", alt: "Renta inflable Castillo Baby en CDMX - cumpleaños infantil" },
       { src: "/img/inflables/mini-castillo/mini-castillo-exterior.avif", alt: "Renta inflable Castillo Baby en CDMX - evento exterior" },
     ],
+    segundoModelo: {
+      titulo: "Mini castillo con pelotas",
+      subtitulo: "Cuatro torres de colores, malla en los cuatro lados y pelotas incluidas",
+      copy1: "Es otro modelo para los más pequeños: torres rectas en naranja, verde, amarillo y azul, sin rampa, con entrada al frente por un arco morado.",
+      copy2: "Las pelotas de colores van incluidas en la renta. El precio, las medidas y la disponibilidad de este modelo se confirman al cotizar.",
+      whatsapp: "Hola BRINCOLINS, me interesa rentar el mini castillo con pelotas (torres de colores, sin rampa).",
+      imagenes: [
+        { src: "/img/inflables/mini-castillo/brincolin-mini-castillo-con-pelotas-jardin.avif", alt: "Mini castillo inflable con pelotas, de frente en un jardín" },
+        { src: "/img/inflables/mini-castillo/brincolin-chico-para-bebes-jardin-cdmx.avif", alt: "Mini castillo inflable con pelotas visto desde la torre naranja" },
+        { src: "/img/inflables/mini-castillo/brincolin-para-bebes-entrada-arco-morado.avif", alt: "Entrada del mini castillo con arco morado y pelotas de colores adentro" },
+        { src: "/img/inflables/mini-castillo/brincolin-con-pelotas-costado-malla-jardin.avif", alt: "Costado del mini castillo con malla y pelotas de colores" },
+        { src: "/img/inflables/mini-castillo/renta-castillo-inflable-con-pelotas-vista-alta.avif", alt: "Mini castillo inflable con pelotas visto desde arriba" },
+        { src: "/img/inflables/mini-castillo/brincolin-mini-castillo-soplador-vista-trasera.avif", alt: "Parte trasera del mini castillo con el soplador conectado" },
+      ],
+    },
     pricingPackages: [
       {
         name: "Renta del Castillo Baby",
