@@ -40,6 +40,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 ---
 
 <aside class="sbe" aria-label="Enlaces relacionados">
+  <slot />
   {cta && (
     <div class="sbe__cta">
       <p class="sbe__cta-title">{cta.titulo}</p>

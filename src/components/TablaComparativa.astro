@@ -17,6 +17,13 @@ interface Props {
 }
 
 const { inflables, caption } = Astro.props;
+const pendiente = "Se confirma al cotizar";
+const mostrarEspacio = inflables.some(i => i.spaceRequired !== pendiente);
+const mostrarCapacidad = inflables.some(i => i.capacity !== pendiente);
+const porConfirmar = [
+  !mostrarEspacio && "el espacio libre",
+  !mostrarCapacidad && "la capacidad",
+].filter(Boolean).join(" y ");
 ---
 
 <div class="tabla-wrap">
@@ -27,10 +34,10 @@ const { inflables, caption } = Astro.props;
         <th scope="col">Modelo</th>
         <th scope="col">Desde</th>
         <th scope="col">Medidas</th>
-        <th scope="col">Espacio libre</th>
+        {mostrarEspacio && <th scope="col">Espacio libre</th>}
         <th scope="col">Altura libre</th>
         <th scope="col">Edades</th>
-        <th scope="col">Capacidad</th>
+        {mostrarCapacidad && <th scope="col">Capacidad</th>}
         <th scope="col">Interiores</th>
       </tr>
     </thead>
@@ -40,17 +47,17 @@ const { inflables, caption } = Astro.props;
           <th scope="row"><a href={`/inflables/${i.slug}/`}>{i.name}</a></th>
           <td>{i.price}</td>
           <td>{i.size}</td>
-          <td>{i.spaceRequired}</td>
+          {mostrarEspacio && <td>{i.spaceRequired}</td>}
           <td>{i.heightClearance}</td>
           <td>{i.ages}</td>
-          <td>{i.capacity}</td>
+          {mostrarCapacidad && <td>{i.capacity}</td>}
           <td>{interiorTexto(i, "tabla")}</td>
         </tr>
       ))}
     </tbody>
   </table>
 </div>
-<p class="tabla-comp__nota">Precios netos por evento, con entrega, instalación y recolección incluidas. {PRICE_NOTE}.</p>
+<p class="tabla-comp__nota">Precios netos por evento, con entrega, instalación y recolección incluidas. {PRICE_NOTE}. {porConfirmar && `Al cotizar confirmamos ${porConfirmar}.`}</p>
 
 <style>
   .tabla-wrap {

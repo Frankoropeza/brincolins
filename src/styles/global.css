@@ -34,7 +34,7 @@
 
   --c-canvas: #FBF8F3;
   --c-ink: #17152B;
-  --c-ink-60: #55536A;
+  --c-ink-60: #454357;
   --c-line: rgba(23, 21, 43, 0.09);
   --c-line-strong: rgba(23, 21, 43, 0.16);
   --c-ink-hover: #2A2745;       /* hover de botones tinta */
@@ -83,7 +83,7 @@
   /* ── Layout: ancho completo ── */
   --container-max: 100%;
   --container-px: clamp(1rem, 3vw, 2.5rem);
-  --section-py: clamp(3.5rem, 7vw, 6rem);
+  --section-py: clamp(2rem, 4vw, 3.5rem);
 
   /* Ondita de marca: separador y subrayado de titulares */
   --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='10' viewBox='0 0 56 10'%3E%3Cpath d='M2 6c4.5-4 9-4 13 0s8.5 4 13 0 9-4 13 0 8.5 4 13 0' fill='none' stroke='%23FF3D00' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
@@ -1411,7 +1411,7 @@ p, .hero__desc, .section-subtitle, .why-sc__desc {
 }
 
 .cat-card__desc {
-  font-size: 0.875rem;
+  font-size: 1rem;
   color: var(--c-text-muted);
   line-height: 1.55;
   margin: 0;
@@ -1532,7 +1532,7 @@ p, .hero__desc, .section-subtitle, .why-sc__desc {
   -webkit-box-orient: vertical;
   overflow: hidden;
   margin: 0;
-  font-size: 0.88rem;
+  font-size: 1rem;
   line-height: 1.5;
   color: var(--c-text-muted);
 }
@@ -1631,8 +1631,7 @@ p, .hero__desc, .section-subtitle, .why-sc__desc {
 }
 
 /* ── Why cards estilo ServiceCard: imagen 16:9 + body ──
-   Flex con wrap centrado: con 7 tarjetas la última fila queda al centro
-   en lugar de dejar un hueco a la derecha. */
+   Las tarjetas de cada fila se reparten el ancho disponible. */
 .why-sc-grid {
   display: flex;
   flex-wrap: wrap;
@@ -1640,7 +1639,7 @@ p, .hero__desc, .section-subtitle, .why-sc__desc {
   gap: 1.25rem;
 }
 .why-sc-grid > .why-sc {
-  flex: 0 1 calc((100% - 3 * 1.25rem) / 4);
+  flex: 1 1 calc((100% - 3 * 1.25rem) / 4);
 }
 
 .why-sc {
@@ -1684,7 +1683,7 @@ p, .hero__desc, .section-subtitle, .why-sc__desc {
 }
 
 .why-sc__desc {
-  font-size: 0.825rem;
+  font-size: 1rem;
   color: var(--c-text-muted);
   line-height: 1.55;
   margin: 0;
@@ -1694,9 +1693,12 @@ p, .hero__desc, .section-subtitle, .why-sc__desc {
   .why-sc-grid > .why-sc { flex-basis: calc((100% - 1.25rem) / 2); }
 }
 
-@media (max-width: 480px) {
+@media (min-width: 641px) and (max-width: 1024px) {
+  .why-sc-grid > .why-sc:nth-child(-n+3) { flex-basis: calc((100% - 2.5rem) / 3); }
+}
+@media (max-width: 640px) {
   .why-sc-grid { gap: 0.75rem; }
-  .why-sc-grid > .why-sc { flex-basis: calc((100% - 0.75rem) / 2); }
+  .why-sc-grid > .why-sc { flex-basis: 100%; }
 }
 
 /* ══════════════════════════════════════════════════════════════
@@ -2102,4 +2104,9 @@ p, .hero__desc, .section-subtitle, .why-sc__desc {
 .con-sidebar__main .section--alt { padding-inline: clamp(1.25rem, 3vw, 2.5rem); }
 @media (max-width: 1100px) {
   .con-sidebar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (min-width: 961px) and (max-width: 1100px) {
+  .con-carteles { grid-template-columns: minmax(0, 1fr) 16rem; }
+  .con-carteles > .sbe { display: flex; flex-direction: column; }
 }

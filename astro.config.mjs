@@ -28,6 +28,43 @@ async function scanImgs(dir) {
 try { await scanImgs(join(process.cwd(), "public/img/blog")); } catch { /* sin carpeta */ }
 try { await scanImgs(join(process.cwd(), "public/img/inflables")); } catch { /* sin carpeta */ }
 
+// Conserva el Markdown de los artículos y sus metadatos. Sólo traslada al pie
+// columnas de texto plano en las que cada fila tiene el mismo aviso.
+function notasDeCotizacion() {
+  const nombres = new Map([
+    ["Capacidad", "la capacidad"],
+    ["Capacidad simultánea", "la capacidad simultánea"],
+    ["Espacio libre", "el espacio libre"],
+    ["Capacidad y espacio libre", "la capacidad y el espacio libre"],
+  ]);
+  const textoPlano = celda => celda.children?.length === 1 && celda.children[0].type === "text"
+    ? celda.children[0].value.trim() : "";
+  return tree => {
+    for (const tabla of tree.children.filter(n => n.tagName === "table")) {
+      const filas = tabla.children.flatMap(seccion =>
+        (seccion.children ?? []).filter(n => n.tagName === "tr"));
+      const celdas = filas.map(fila => fila.children.filter(n => n.tagName === "th" || n.tagName === "td"));
+      if (celdas.length < 2 || celdas.some(fila => fila.length !== celdas[0].length)) continue;
+      const notas = [];
+      celdas[0].forEach((cabecera, indice) => {
+        const nombre = nombres.get(textoPlano(cabecera));
+        if (nombre && celdas.slice(1).every(fila => textoPlano(fila[indice]) === "Se confirma al cotizar")) {
+          notas.push(nombre);
+          filas.forEach((fila, i) => {
+            fila.children = fila.children.filter(n => n !== celdas[i][indice]);
+          });
+        }
+      });
+      if (notas.length) {
+        tree.children.splice(tree.children.indexOf(tabla) + 1, 0, {
+          type: "element", tagName: "p", properties: {},
+          children: [{ type: "text", value: `Al cotizar confirmamos ${notas.join(" y ")}.` }],
+        });
+      }
+    }
+  };
+}
+
 function bodyFigures() {
   const text = (n) => (n.type === "text" ? n.value : (n.children ?? []).map(text).join(""));
   return (tree) => {
@@ -83,7 +120,7 @@ export default defineConfig({
   compressHTML: true,
   site: "https://brincolins.com",
   markdown: {
-    rehypePlugins: [externalLinks, bodyFigures],
+    rehypePlugins: [externalLinks, bodyFigures, notasDeCotizacion],
   },
   /* Sin esto, `page.url.prev/next` de paginate() genera enlaces SIN barra
      final (/blog/2) mientras el resto del sitio y las canónicas SÍ la llevan.

@@ -1,4 +1,5 @@
 ---
+import CartelesInflables from "@/components/CartelesInflables.astro";
 /**
  * CategoriaInflables — BRINCOLINS
  * ──────────────────────────────────────────────────────────────
@@ -197,7 +198,7 @@ const schema = {
 
   <QuickNav />
 
-  <div class="container con-sidebar">
+  <div class="container con-sidebar con-carteles">
   <div class="con-sidebar__main">
 
   <!-- 4 · GRID DE PRODUCTOS -->
@@ -300,7 +301,9 @@ const schema = {
       label: `Cotizar ${cat.name.toLowerCase()}`,
       waHref: waUrl,
     }}
-  />
+  >
+    <CartelesInflables lateral modelos={items.map(i => i.slug)} />
+  </SidebarEnlaces>
   </div>
 
   <!-- 9 · CTA -->

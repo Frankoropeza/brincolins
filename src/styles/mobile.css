@@ -44,11 +44,11 @@ img, picture, video, svg, iframe { max-width: 100%; }
    2. SECTION PADDING — ritmo vertical compacto en móvil
    ────────────────────────────────────────────────────────────────── */
 @media (max-width: 768px) {
-  .section { padding-block: 3rem !important; }
+  .section { padding-block: 2.25rem !important; }
 }
 
 @media (max-width: 480px) {
-  .section { padding-block: 2.5rem !important; }
+  .section { padding-block: 2rem !important; }
 }
 
 
@@ -66,7 +66,7 @@ img, picture, video, svg, iframe { max-width: 100%; }
 @media (max-width: 640px) {
   .section-title { font-size: clamp(1.5rem, 6vw, 1.875rem) !important; line-height: 1.2 !important; }
   .section-subtitle { font-size: 0.9375rem !important; }
-  .sh__copy { font-size: 0.9rem !important; line-height: 1.65 !important; }
+  .sh__copy { font-size: 1rem !important; line-height: 1.65 !important; }
 }
 
 

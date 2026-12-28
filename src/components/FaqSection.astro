@@ -23,6 +23,7 @@ interface Props {
   servicio?: "inflable" | "mobiliario" | "iluminacion";
 }
 const { items, whatsapp = WHATSAPP, servicio = "inflable" } = Astro.props;
+const variasCategorias = new Set(items.map(item => item.tag).filter(Boolean)).size > 1;
 
 /* Fecha mínima del selector: el campo aceptaba fechas pasadas, así que se
    podía pedir un inflable para el mes anterior. Se fija en la fecha de
@@ -74,9 +75,9 @@ const COPY = {
       {items.map((item, i) => (
         <details class="pfaq__item">
           <summary class="pfaq__q">
-            <span class:list={["pfaq__num", { "pfaq__num--tag": item.tag }]}>
+            {(!item.tag || variasCategorias) && <span class:list={["pfaq__num", { "pfaq__num--tag": item.tag }]}>
               {item.tag ?? String(i + 1).padStart(2, '0')}
-            </span>
+            </span>}
             <span class="pfaq__qtext">{item.question}</span>
             <span class="pfaq__chevron" aria-hidden="true">
               <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18">

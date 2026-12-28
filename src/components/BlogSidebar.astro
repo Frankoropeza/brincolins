@@ -1,4 +1,5 @@
 ---
+import CartelesInflables from "@/components/CartelesInflables.astro";
 /**
  * BlogSidebar — BRINCOLINS
  * Sidebar del artículo del blog. Widgets, de arriba abajo:
@@ -58,6 +59,7 @@ const wa = buildWhatsAppUrl(`Hola, leí «${titulo}» en brincolins.com y quiero
 
 <aside class="bsb" aria-label="Inflables, guías y enlaces relacionados">
 
+  <CartelesInflables lateral modelos={[...enTarjeta]} limite={2} />
   <!-- 1 · Cotización -->
   <section class="bsb__cta">
     <p class="bsb__eyebrow bsb__eyebrow--light">Cotización sin compromiso</p>

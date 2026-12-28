@@ -35,7 +35,7 @@ const hasTag = (s: string) => /<[a-z][\s\S]*>/i.test(s);
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
     align-items: start;
-    margin-bottom: 3.5rem;
+    margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
   }
   .sh__left {
     text-align: left;
@@ -47,13 +47,13 @@ const hasTag = (s: string) => /<[a-z][\s\S]*>/i.test(s);
     padding-top: 0.5rem;
   }
   .sh__copy {
-    font-size: 0.95rem;
+    font-size: 1.0625rem;
     line-height: 1.75;
-    color: var(--c-text-muted);
+    color: var(--c-ink);
     margin: 0;
   }
   .sh__copy strong {
-    color: var(--c-primary);
+    color: var(--c-primary-text);
     font-weight: 700;
   }
   .sh .section-badge {

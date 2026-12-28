@@ -1,0 +1,47 @@
+---
+import { anchorInflable } from "@/data/anchors";
+
+const carteles = [
+  { slug: "dragones-rojos", arte: "dragones-2", frase: "Reino del brinco" },
+  { slug: "castillo-blanco", arte: "castillo-blanco-5", frase: "Blanco y brincón" },
+  { slug: "extremo", arte: "circuito-extremo-4", frase: "El más veloz gana" },
+  { slug: "barco-pirata", arte: "pirata-morado-2", frase: "Tesoro a la vista" },
+  { slug: "castillo-princesas", arte: "castillo-princesas-4", frase: "Érase una fiesta" },
+  { slug: "gusanitos", arte: "gusanitos-2", frase: "¡Risas sin freno!" },
+  { slug: "mini-castillo", arte: "mini-castillo-2", frase: "Peque en acción" },
+  { slug: "mini-jungla", arte: "mini-jungla-4", frase: "Modo aventura" },
+];
+
+interface Props {
+  lateral?: boolean;
+  excluir?: string;
+  modelos?: string[];
+  limite?: number;
+}
+
+const { lateral, excluir, modelos, limite = 4 } = Astro.props;
+const seleccion = carteles.filter(c => c.slug !== excluir && (!modelos || modelos.includes(c.slug))).slice(0, limite);
+---
+<div class:list={["carteles", { lateral }]}>
+  {seleccion.map(c => (
+    <div class="cartel">
+      <img src={`/img/carteles/${c.arte}.avif`} alt={`Cartel ilustrado: ${c.frase}`}
+        width="560" height="840" loading="lazy" decoding="async" />
+      <a href={`/inflables/${c.slug}/`}>{anchorInflable(c.slug).full}</a>
+    </div>
+  ))}
+</div>
+<style>
+  .carteles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .cartel { display: flex; flex-direction: column; position: relative; border: 1px solid var(--c-line-strong); border-radius: var(--r-tile); background: var(--c-mango); }
+  img { display: block; width: 100%; height: auto; border-radius: var(--r-tile) var(--r-tile) 0 0; }
+  a { display: grid; flex: 1; place-items: center; padding: .75rem; color: var(--c-ink); font: 700 1rem/1.25 var(--font-head); text-align: center; }
+  a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-tile); }
+  a:focus-visible::after { outline: 3px solid var(--c-ink); outline-offset: 2px; }
+  .lateral { grid-template-columns: minmax(0, 1fr); }
+  @media (max-width: 960px) { .carteles { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .cartel { transition: transform .18s ease; }
+    .cartel:hover { transform: translateY(-3px); }
+  }
+</style>

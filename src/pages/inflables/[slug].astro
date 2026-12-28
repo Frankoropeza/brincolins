@@ -1,4 +1,5 @@
 ---
+import CartelesInflables from "@/components/CartelesInflables.astro";
 /**
  * Página de producto — ruta dinámica (jul 2026)
  * ──────────────────────────────────────────────
@@ -210,7 +211,7 @@ const sidebarIndice = [
 
   <CtaBar items={ctaBarItems} />
 
-  <div class="container con-sidebar">
+  <div class="container con-sidebar con-carteles">
   <div class="con-sidebar__main">
 
   <!-- Gallery -->
@@ -465,7 +466,9 @@ const sidebarIndice = [
       label: page.cta,
       waHref: ctaBarItems[3].href,
     }}
-  />
+  >
+    <CartelesInflables lateral excluir={slug} limite={2} />
+  </SidebarEnlaces>
   </div>
 
   <CtaBanner

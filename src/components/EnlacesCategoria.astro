@@ -16,6 +16,7 @@ interface Item {
   href:   string;
   anchor: string;
   nota?:  string;
+  foto?: string;
 }
 
 interface Props {
@@ -53,6 +54,7 @@ const { titulo, intro, items, variante = "cards" } = Astro.props;
       {items.map((i) => (
         <li class="enl-cards__item">
           <a class="enl-cards__link" href={i.href}>
+            {i.foto && <img class="enl-cards__foto" src={i.foto} alt="" width="480" height="270" loading="lazy" />}
             <span class="enl-cards__anchor">{i.anchor}</span>
             {i.nota && <span class="enl-cards__nota">{i.nota}</span>}
           </a>
@@ -80,7 +82,7 @@ const { titulo, intro, items, variante = "cards" } = Astro.props;
   }
   .enl-inline__intro {
     margin: 0 0 .6rem;
-    font-size: .93rem;
+    font-size: 1rem;
     color: var(--c-ink);
     line-height: 1.6;
   }
@@ -104,6 +106,7 @@ const { titulo, intro, items, variante = "cards" } = Astro.props;
   .enl-inline__nota { color: var(--c-ink); }
 
   /* ── Variante cards (cobertura, home) ── */
+  .enl-cards__foto { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-tile); margin-bottom: .5rem; }
   .enl-cards__head { margin-bottom: 1.25rem; }
   .enl-cards__title {
     margin: 0 0 .35rem;
@@ -117,7 +120,7 @@ const { titulo, intro, items, variante = "cards" } = Astro.props;
   .enl-cards__intro {
     margin: 0;
     color: var(--c-ink-60);
-    font-size: .95rem;
+    font-size: 1rem;
   }
   .enl-cards__grid {
     list-style: none;
@@ -126,6 +129,13 @@ const { titulo, intro, items, variante = "cards" } = Astro.props;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 1rem;
+  }
+  .enl-cards__grid:has(.enl-cards__foto) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 900px) {
+    .enl-cards__grid:has(.enl-cards__foto) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 540px) {
+    .enl-cards__grid:has(.enl-cards__foto) { grid-template-columns: minmax(0, 1fr); }
   }
   .enl-cards__link {
     display: flex;
@@ -152,7 +162,7 @@ const { titulo, intro, items, variante = "cards" } = Astro.props;
      como título de tarjeta se muestra con mayúscula inicial. */
   .enl-cards__anchor::first-letter { text-transform: uppercase; }
   .enl-cards__nota {
-    font-size: .88rem;
+    font-size: 1rem;
     color: var(--c-ink-60);
     line-height: 1.5;
   }

@@ -1,4 +1,5 @@
 ---
+import CartelesInflables from "@/components/CartelesInflables.astro";
 import { anchorInflable, SERVICIO_ANCHORS, A } from "@/data/anchors";
 import PageLayout   from "@/layouts/PageLayout.astro";
 import ProductCard  from "@/components/ProductCard.astro";
@@ -20,17 +21,18 @@ const tramo = (label: string, cats: string[]) => {
   const items = INFLABLES_ACTIVOS.filter(i => cats.includes(i.category));
   const min = Math.min(...items.map(i => i.priceNumber));
   const max = Math.max(...items.map(i => i.priceNumber));
+  const edades = items.flatMap(i => (i.ages.match(/\d+/g) ?? []).map(Number));
   return {
     label,
     items,
     precio: min === max ? fmt(min) : `${fmt(min)} – ${fmt(max)}`,
-    edades: items[0].ages,
+    edades: `${Math.min(...edades)} a ${Math.max(...edades)} años`,
     espacio: items.reduce((a, b) =>
       parseFloat(a.spaceRequired) <= parseFloat(b.spaceRequired) ? a : b).spaceRequired,
   };
 };
 const RANGOS = [
-  { ...tramo("Chicos",   ["pequeño"]),            nota: "Bebés y niños pequeños. Únicos que caben bajo techo.",           destacado: false },
+  { ...tramo("Chicos",   ["pequeño"]),            nota: "Para bebés y niños pequeños. El Castillo Baby cabe bajo techo con 3.2 m de altura libre.",           destacado: false },
   { ...tramo("Medianos", ["mediano"]),            nota: "La medida más rentada para una fiesta infantil promedio.",       destacado: true  },
   { ...tramo("Grandes",  ["grande", "premium"]),  nota: "Con tobogán o circuito de obstáculos, para eventos numerosos.",   destacado: false },
 ];
@@ -41,12 +43,12 @@ const description = "Renta de inflables y brincolines desde $1,400 por evento de
 const productos = [
   { slug: "dragones-rojos", name: "Dragones Rojos", description: "El inflable más rentado en CDMX y Estado de México. Dos dragones gigantes con resbaladilla integrada y mallas de seguridad.", price: "$1,600", size: "5×3×2.80m", ages: "3-8 años", category: "Más popular", categoryColor: "castillo", image: "/img/inflables/dragones-rojos.avif" },
   { slug: "castillo-princesas", name: "Castillo de Princesas", description: "Castillo inflable rosa y turquesa con dos princesas decorativas y resbaladilla incluida. El favorito para fiestas de niñas.", price: "$1,800", size: "5×3.30×3m", ages: "2-10 años", category: "Princesas", categoryColor: "princesas", image: "/img/inflables/castillo-princesas.avif" },
-  { slug: "mini-jungla", name: "Jungla", description: "Inflable temático de safari con animales decorativos de 2 metros y palmeras tropicales. Ideal para exploradores y fiestas al aire libre.", price: "$1,600", size: "5×3×2.50m", ages: "3-8 años", category: "Aventura", categoryColor: "jungla", image: "/img/inflables/mini-jungla.avif" },
-  { slug: "gusanitos", name: "Gusanitos", description: "Inflable tropical con gusanitos decorativos y palmeras. Área de salto alargada de 5×3 m con colores vibrantes verde, morado, amarillo y azul.", price: "$1,600", size: "5×3×2.80m", ages: "2-8 años", category: "Tropical", categoryColor: "jungla", image: "/img/inflables/gusanitos.avif" },
+  { slug: "mini-jungla", name: "Jungla", description: "Inflable temático de safari de 2.50 m de alto, con dinosaurios y palmeras tropicales. Ideal para exploradores y fiestas al aire libre.", price: "$1,600", size: "5×3×2.50m", ages: "3-8 años", category: "Aventura", categoryColor: "jungla", image: "/img/inflables/mini-jungla.avif" },
+  { slug: "gusanitos", name: "Gusanitos", description: "Inflable tropical con gusanitos decorativos y palmeras. Modelo de 5×3 m con colores vibrantes verde, morado, amarillo y azul.", price: "$1,600", size: "5×3×2.80m", ages: "2-8 años", category: "Tropical", categoryColor: "jungla", image: "/img/inflables/gusanitos.avif" },
   { slug: "mini-castillo", name: "Castillo Baby", description: "Brincolín compacto diseñado para bebés y niños pequeños. Paredes suaves, fácil supervisión. Perfecto para interiores y espacios reducidos.", price: "$1,400", size: "2.5×2×2m", ages: "1-3 años", category: "Chico", categoryColor: "castillo", image: "/img/inflables/mini-castillo.avif" },
   { slug: "barco-pirata", name: "Barco Pirata", description: "Barco pirata con ancla en la proa, torre de popa con calavera y tobogán gigante.", price: "$2,300", size: "6×3.5×3.80m", ages: "3-12 años", category: "Grande", categoryColor: "pirata", image: "/img/inflables/barco-pirata-proa-morada.avif" },
   { slug: "extremo", name: "Extremo", description: "Circuito de obstáculos de 8 metros con muros para escalar, túneles y tobogán final. Doble carril para carreras simultáneas.", price: "$2,500", size: "8×4.5×3.50m", ages: "3-12 años", category: "Extremo", categoryColor: "extremo", image: "/img/inflables/extremo.avif" },
-  { slug: "castillo-blanco", name: "Castillo Blanco", description: "El inflable más elegante para bodas, XV años y eventos formales. Torres decorativas de 3 metros en blanco inmaculado.", price: "$2,600", size: "5×7×4m", ages: "3-12 años", category: "Bodas", categoryColor: "bodas", image: "/img/inflables/castillo-blanco.avif" },
+  { slug: "castillo-blanco", name: "Castillo Blanco", description: "El inflable más elegante para bodas, XV años y eventos formales. Mide 4 m de alto y tiene torres en blanco inmaculado.", price: "$2,600", size: "5×7×4m", ages: "3-12 años", category: "Bodas", categoryColor: "bodas", image: "/img/inflables/castillo-blanco.avif" },
 ];
 
 const testimonios = [
@@ -171,11 +173,18 @@ const eventos = [
    porque era la única página que Google veía para "inflables para
    niños", "castillo inflable" o "inflables para adultos". Estos cuatro
    enlaces con anchor exacto le dicen cuál es la página correcta. */
+const fotosCategoria: Record<string, string> = {
+  "para-ninos": "mini-castillo",
+  castillos: "castillo-princesas",
+  grandes: "barco-pirata-proa-morada",
+  "para-adultos": "extremo",
+};
 const categoriasHome = CATEGORIAS_P1.map((c) => {
   const n = inflablesDeCategoria(c).length;
   return {
     href:   `/inflables/${c.slug}/`,
     anchor: c.anchor,
+    foto: `/img/inflables/${fotosCategoria[c.slug]}-480w.avif`,
     nota:   `${n} ${n === 1 ? "modelo" : "modelos"} · ${c.guiaSub}`,
   };
 });
@@ -192,39 +201,39 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
   <!-- ═══════════════════════════════════════════════════════════
        HERO — H1 cubre las 3 KWs pilar + trust bar
   ═══════════════════════════════════════════════════════════ -->
-  <section class="hero hero--home">
-    <div class="container">
-      <div class="hero__grid">
-
-        <!-- Columna izquierda -->
-        <div>
-          <span class="hero__badge">+20 años de experiencia · CDMX y Edomex</span>
-          <h1 class="hero__title">
-            Renta de <span class="highlight">inflables</span> y <span class="highlight">brincolines</span> para <span class="highlight">fiestas</span> en CDMX
-          </h1>
-          <p class="hero__desc">
-            Brincolines, castillos inflables, barcos pirata y circuitos de obstáculos desde $1,400 por evento de 4 a 6 horas, para cumpleaños, kermeses y eventos de empresa. Entrega, instalación y recolección incluidas en las 16 alcaldías y 15 municipios del Edomex; el envío depende de tu zona.
-          </p>
-
-          <div class="hero__ctas">
-            <a href="https://wa.me/525531281706?text=Hola%20BRINCOLINS%2C%20quiero%20cotizar%20la%20renta%20de%20un%20inflable%20para%20mi%20fiesta." target="_blank" rel="nofollow noopener noreferrer" class="btn btn-wa btn-lg">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
-              Cotizar por WhatsApp
-            </a>
-            <a href="/inflables/" class="btn btn-outline btn-outline--white btn-lg">Catálogo de inflables</a>
-          </div>
-          <p class="hero__trust-line">
-            <span>+20 años · 8 modelos de $1,400 a $2,600 · instalación incluida</span>
-          </p>
-        </div>
-
-        <!-- Columna derecha — párrafos de densidad semántica controlada -->
-        <div class="hero__copy">
-          <p class="hero__copy-text"><strong>BRINCOLINS</strong> es la empresa de referencia en renta de inflables para fiestas infantiles en la <strong>Ciudad de México y Estado de México</strong>. Con más de dos décadas de operación continua, ofrecemos el catálogo más completo de brincolines e inflables: desde el <strong>Castillo Baby para bebés</strong> desde <strong>$1,400 MXN</strong> hasta el épico <strong>Barco Pirata de 6 metros</strong> y el circuito de obstáculos <strong>Extremo de 8 metros</strong>, todos fabricados con materiales de grado comercial, pensados para uso intensivo y con mallas de seguridad en cada acceso.</p>
-          <p class="hero__copy-text">Cada renta incluye <strong>instalación profesional, motor inflador silencioso y sanitización</strong>. La entrega sin costo adicional aplica solo en Roma, Polanco, Narvarte, Doctores, Santa María la Ribera, Reforma, algunas zonas de Iztapalapa y algunas zonas de Xochimilco; en el resto de CDMX y Estado de México se confirma el traslado según zona.</p>
-        </div>
-
+  <section class="portada">
+    <div class="portada__texto">
+      <span class="hero__badge">+20 años de experiencia · CDMX y Edomex</span>
+      <h1 class="hero__title">
+        Renta de inflables y brincolines para fiestas en CDMX
+      </h1>
+      <div class="hero__ctas">
+        <a href="https://wa.me/525531281706?text=Hola%20BRINCOLINS%2C%20quiero%20cotizar%20la%20renta%20de%20un%20inflable%20para%20mi%20fiesta." target="_blank" rel="nofollow noopener noreferrer" class="btn btn-wa btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+          Cotizar por WhatsApp
+        </a>
+        <a href="/inflables/" class="btn btn-outline portada__catalogo btn-lg">Catálogo de inflables</a>
       </div>
+    </div>
+    <picture>
+      <source media="(max-width: 760px)" srcset="/img/carteles/portada-brincolins-movil.avif" width="720" height="720" />
+      <img src="/img/carteles/portada-brincolins.avif" width="1440" height="960" fetchpriority="high"
+        alt="Ilustración de una fiesta en el jardín con Dragones Rojos y Gusanitos" />
+    </picture>
+  </section>
+
+  <section class="container seleccion">
+    <h2>Los inflables más rentados</h2>
+    <CartelesInflables />
+    <p class="hero__desc">
+      Brincolines, castillos inflables, barcos pirata y circuitos de obstáculos desde $1,400 por evento de 4 a 6 horas, para cumpleaños, kermeses y eventos de empresa. Entrega, instalación y recolección incluidas en las 16 alcaldías y 15 municipios del Edomex; el envío depende de tu zona.
+    </p>
+    <p class="hero__trust-line">
+      <span>+20 años · 8 modelos de $1,400 a $2,600 · instalación incluida</span>
+    </p>
+    <div class="hero__copy">
+      <p class="hero__copy-text"><strong>BRINCOLINS</strong> es la empresa de referencia en renta de inflables para fiestas infantiles en la <strong>Ciudad de México y Estado de México</strong>. Con más de dos décadas de operación continua, ofrecemos el catálogo más completo de brincolines e inflables: desde el <strong>Castillo Baby para bebés</strong> desde <strong>$1,400 MXN</strong> hasta el épico <strong>Barco Pirata de 6 metros</strong> y el circuito de obstáculos <strong>Extremo de 8 metros</strong>, todos fabricados con materiales de grado comercial, pensados para uso intensivo y con mallas de seguridad en cada acceso.</p>
+      <p class="hero__copy-text">Cada renta incluye <strong>instalación profesional, motor inflador silencioso y sanitización</strong>. La entrega sin costo adicional aplica solo en Roma, Polanco, Narvarte, Doctores, Santa María la Ribera, Reforma, algunas zonas de Iztapalapa y algunas zonas de Xochimilco; en el resto de CDMX y Estado de México se confirma el traslado según zona.</p>
     </div>
   </section>
 
@@ -284,7 +293,7 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
     <div class="container">
       <EnlacesCategoria
         titulo="Encuentra tu inflable por categoría"
-        intro="Cada categoría lista sólo los modelos que aplican, con su tabla comparativa de medidas, espacio libre necesario y capacidad."
+        intro="Cada categoría lista sólo los modelos que aplican, con sus medidas y edades. El espacio libre y la capacidad se confirman al cotizar."
         items={categoriasHome}
       />
     </div>
@@ -474,7 +483,7 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
           <p class="fiesta-card__ages">Niños de 1 a 3 años</p>
           <p class="fiesta-card__desc">El Castillo Baby fue diseñado especialmente para los más pequeños. Con paredes más bajas, suelo acolchado y apertura amplia para supervisión constante, es perfecto para interiores y espacios reducidos como departamentos.</p>
           <ul class="fiesta-card__list">
-            <li>Dimensiones compactas: solo 2×2 metros</li>
+            <li>Dimensiones compactas: 2.5 × 2 × 2 m</li>
             <li>Ideal para interiores y departamentos</li>
             <li>Precio más accesible: desde $1,400 MXN</li>
           </ul>
@@ -488,11 +497,11 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
           </div>
           <h3 class="fiesta-card__title">Inflables elegantes para bodas y XV años</h3>
           <p class="fiesta-card__ages">Niños de 3 a 12 años</p>
-          <p class="fiesta-card__desc">El Castillo Blanco es el inflable de lujo para celebraciones formales. Su diseño en blanco inmaculado con detalles dorados armoniza con decoraciones elegantes. Una experiencia diferente que sorprende a los invitados.</p>
+          <p class="fiesta-card__desc">El Castillo Blanco es el inflable de lujo para celebraciones formales. Su diseño en blanco inmaculado armoniza con decoraciones elegantes. Una experiencia diferente que sorprende a los invitados.</p>
           <ul class="fiesta-card__list">
-            <li>Diseño blanco elegante: 6×5×4 metros</li>
+            <li>Diseño blanco elegante: 5 × 7 × 4 m</li>
             <li>Adecuado para garden parties y eventos de noche</li>
-            <li>Precio desde $2,300 MXN</li>
+            <li>Precio desde $2,600 MXN</li>
           </ul>
           <a href="/inflables/castillo-blanco/" class="fiesta-card__cta">{anchorInflable("castillo-blanco").full} →</a>
         </div>
@@ -837,11 +846,11 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
       <div class="precio-tabla">
         <p class="precio-tabla__intro">
           Estos son los {MODELOS_COUNT} modelos que rentamos en CDMX y Estado de México, con el precio
-          y el espacio libre que necesita cada uno:
+          y las medidas de cada uno:
         </p>
         <TablaComparativa
           inflables={INFLABLES_ACTIVOS}
-          caption="Precios de renta de inflables en CDMX — medidas, espacio libre y capacidad por modelo"
+          caption="Precios de renta de inflables en CDMX — medidas, altura libre y edades por modelo"
         />
       </div>
 
@@ -873,6 +882,23 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
 
 
 <style>
+  .portada { display: grid; grid-template-columns: 34% 1fr; align-items: center; background: var(--c-canvas); isolation: isolate; }
+  .portada picture { grid-area: 1 / 1 / 2 / -1; z-index: -1; }
+  .portada img { display: block; width: 100%; height: auto; }
+  .portada__texto { grid-area: 1 / 1; padding: clamp(1rem, 3vw, 3.5rem); }
+  .portada h1 { font-size: clamp(2rem, 3.6vw, 4.3rem); color: var(--c-ink); }
+  .portada__catalogo { background: var(--c-canvas); color: var(--c-ink); border-color: var(--c-ink); }
+  .seleccion { padding-block: var(--section-py); }
+  .seleccion h2 { margin-bottom: 1.5rem; }
+  .seleccion .hero__desc { margin: 2rem 0 1rem; }
+  .seleccion .hero__copy { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+  @media (max-width: 760px) {
+    .portada { display: flex; flex-direction: column; }
+    .portada__texto { text-align: center; padding: 1.5rem 1rem; }
+    .portada picture { width: 100%; }
+    .portada .hero__ctas { margin-bottom: 0; }
+  }
+
   /* ═══ PRECIOS — respuesta directa ═══════════════════════════════
      Sistema «Patio de aire»: tarjetas planas con borde var(--c-line),
      el tramo destacado con borde tinta de 2px y la nota final con el
@@ -946,7 +972,7 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
   .precio-tramo__nota {
     margin: 0 0 1.1rem;
     min-height: 2.8em;
-    font-size: 0.9rem;
+    font-size: 1rem;
     line-height: 1.55;
     color: var(--c-ink-60);
   }
@@ -1014,7 +1040,7 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
   .precio-tabla { margin-bottom: 1.5rem; }
   .precio-tabla__intro {
     margin: 0 0 1rem;
-    font-size: 0.95rem;
+    font-size: 1rem;
     line-height: 1.65;
     color: var(--c-ink-60);
   }
@@ -1267,7 +1293,7 @@ const categoriasHome = CATEGORIAS_P1.map((c) => {
     margin: 0;
   }
   .fiesta-card__desc {
-    font-size: .9rem;
+    font-size: 1rem;
     color: var(--c-ink-60);
     line-height: 1.6;
     margin: 0;
