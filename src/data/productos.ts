@@ -77,7 +77,7 @@ export interface ProductoPagina {
   relacionados: SectionCopy;
   galleryImages: GalleryImage[];
   /** Segundo modelo que se renta en la misma categoría, con fotos propias. */
-  segundoModelo?: { titulo: string; subtitulo: string; copy1: string; copy2: string; whatsapp: string; imagenes: GalleryImage[] };
+  segundoModelo?: { titulo: string; subtitulo: string; copy1: string; copy2: string; whatsapp: string; cta: string; imagenes: GalleryImage[] };
   pricingPackages: PricingPackage[];
   faqItems: FaqEntry[];
   cards: RelatedCard[];
@@ -298,6 +298,21 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       { src: "/img/inflables/castillo-princesas/castillo-princesas-detalle-torres.avif", alt: "Detalle de torres, almenas y puerta del Castillo de Princesas inflable" },
       { src: "/img/inflables/castillo-princesas/castillo-princesas-renta-cdmx.avif", alt: "Renta de Castillo de Princesas inflable en CDMX" },
     ],
+    segundoModelo: {
+      titulo: "Castillo de Princesas de torres azules",
+      subtitulo: "Torres azul turquesa con punta rosa, rampa de entrada y resbaladilla ancha",
+      copy1: "Es otro castillo que también puedes rentar: las torres son azul turquesa, las puntas son rosas y la resbaladilla baja en franjas azules y rosas.",
+      copy2: "Mide 5×3.30×3 m, es para niños de 2 a 10 años y se renta en $1,800 MXN. Dinos por WhatsApp cuál de los dos castillos quieres. La capacidad se confirma al cotizar.",
+      whatsapp: "Hola BRINCOLINS, me interesa rentar el Castillo de Princesas de torres azules.",
+      cta: "Cotizar castillo de torres azules",
+      imagenes: [
+        { src: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-en-jardin.avif", alt: "Castillo de torres azules sobre el pasto, con resbaladilla celeste y rosa", srcset: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-en-jardin-400.avif 400w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-en-jardin.avif 675w", width: 675, height: 900 },
+        { src: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-torres-resbaladilla.avif", alt: "Torres y resbaladilla del castillo de torres azules en un jardín", srcset: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-torres-resbaladilla-400.avif 400w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-torres-resbaladilla.avif 590w", width: 590, height: 738 },
+        { src: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-jacarandas-frente.avif", alt: "Castillo de torres azules de frente en un área verde con jacarandas", srcset: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-jacarandas-frente-400.avif 400w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-jacarandas-frente-800.avif 800w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-jacarandas-frente.avif 1536w", width: 1536, height: 1024, pie: "Imagen ilustrativa" },
+        { src: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-area-verde.avif", alt: "Castillo de torres azules con resbaladilla a la izquierda y lona lisa a la derecha", srcset: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-area-verde-400.avif 400w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-area-verde-800.avif 800w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-area-verde.avif 1536w", width: 1536, height: 1024, pie: "Imagen ilustrativa" },
+        { src: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-rampa-de-acceso.avif", alt: "Rampa de acceso y torre colgante del castillo de torres azules", srcset: "/img/inflables/castillo-princesas/brincolin-castillo-princesas-rampa-de-acceso-400.avif 400w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-rampa-de-acceso-800.avif 800w, /img/inflables/castillo-princesas/brincolin-castillo-princesas-rampa-de-acceso.avif 1536w", width: 1536, height: 1024, pie: "Imagen ilustrativa" },
+      ],
+    },
     pricingPackages: [
       {
         name: "Renta del Castillo de Princesas",
@@ -678,6 +693,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       copy1: "Es otro modelo para los más pequeños: torres rectas en naranja, verde, amarillo y azul, sin rampa, con entrada al frente por un arco morado.",
       copy2: "Mide 2.5×2×2 m, es para niños de 1 a 3 años y se renta en $1,400 MXN con las pelotas incluidas. También se puede instalar en interiores. La capacidad y el espacio libre se confirman al cotizar.",
       whatsapp: "Hola BRINCOLINS, me interesa rentar el mini castillo con pelotas (torres de colores, sin rampa).",
+      cta: "Cotizar mini castillo con pelotas",
       imagenes: [
         { src: "/img/inflables/mini-castillo/brincolin-mini-castillo-con-pelotas-jardin.avif", alt: "Mini castillo inflable con pelotas, de frente en un jardín" },
         { src: "/img/inflables/mini-castillo/brincolin-chico-para-bebes-jardin-cdmx.avif", alt: "Mini castillo inflable con pelotas visto desde la torre naranja" },
