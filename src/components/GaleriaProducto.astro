@@ -28,11 +28,13 @@ const total = images.length;
             sizes={img.srcset && "(max-width: 700px) 85vw, (max-width: 1024px) 33vw, 25vw"}
             style={img.encuadre && { objectPosition: img.encuadre }}
             alt={img.alt}
+            data-pie={img.pie}
             width={img.width ?? 1200}
             height={img.height ?? 675}
             loading="lazy"
             decoding="async"
           />
+          {img.pie && <span class="gp__pie">{img.pie}</span>}
           <span class="gp__zoom" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
           </span>
@@ -98,7 +100,8 @@ const total = images.length;
       else stageImg.removeAttribute("srcset");
       stageImg.src = src;
       stageImg.alt = alt;
-      cap.textContent = alt;
+      const pie = sources[current].dataset.pie;
+      cap.textContent = pie ? `${alt}. ${pie}` : alt;
       num.textContent = String(current + 1);
       thumbs.forEach((t, k) => t.setAttribute("aria-current", k === current ? "true" : "false"));
       thumbs[current]?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
@@ -184,6 +187,18 @@ const total = images.length;
     background: linear-gradient(to top, rgba(23, 21, 43, 0.28), transparent 45%);
     opacity: 0;
     transition: opacity 0.3s;
+  }
+  .gp__pie {
+    position: absolute;
+    left: 0.6rem;
+    bottom: 0.6rem;
+    z-index: 1;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--c-ink);
+    font-size: 0.75rem;
+    line-height: 1.4;
   }
   .gp__zoom {
     position: absolute;

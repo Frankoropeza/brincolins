@@ -20,6 +20,8 @@ export interface GalleryImage {
   width?: number;
   height?: number;
   encuadre?: "bottom" | "top";
+  /** Leyenda visible, p. ej. «Imagen ilustrativa». */
+  pie?: string;
 }
 export interface PricingFeature { text: string; included: boolean; }
 export interface PricingPackage {
@@ -554,7 +556,7 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
     badge: "El más colorido y tropical",
     cta: "Cotizar Gusanitos",
     galeria: {
-      copy1: "Estas son imágenes reales del inflable Gusanitos en fiestas infantiles y eventos familiares en CDMX y Edomex. Sus colores vibrantes en verde, morado, amarillo y azul lo convierten en el centro de atención y la atracción más fotografiada.",
+      copy1: "El inflable Gusanitos en calles, patios, jardines y salones. Las tomas marcadas como imagen ilustrativa muestran el mismo modelo en otros lugares. Sus colores vibrantes en verde, morado, amarillo y azul lo convierten en el centro de atención y la atracción más fotografiada.",
       copy2: "El Gusanitos luce espectacular en jardines, patios y terrazas al aire libre. Nuestro equipo se encarga de la instalación completa para que el inflable quede perfectamente colocado y seguro para los niños.",
     },
     precios: {
@@ -575,6 +577,12 @@ export const PRODUCTOS_PAGINAS: Record<string, ProductoPagina> = {
       { src: "/img/inflables/gusanitos/gusanitos-cochera-privada.avif", alt: "Inflable Gusanitos en cochera de casa en privada" },
       { src: "/img/inflables/gusanitos/gusanitos-vista-general.avif", alt: "Vista general del inflable Gusanitos con colores vibrantes" },
       { src: "/img/inflables/gusanitos/gusanitos-exterior-jardin.avif", alt: "Inflable Gusanitos en jardín exterior para fiesta" },
+      { src: "/img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-frente.avif", alt: "Brincolín Gusanitos instalado en la calle, con los dos gusanos de frente", srcset: "/img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-frente-400.avif 400w, /img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-frente-800.avif 800w, /img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-frente.avif 984w", width: 984, height: 738 },
+      { src: "/img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-costado.avif", alt: "Brincolín Gusanitos en la calle: túnel, arco morado y resbaladilla", srcset: "/img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-costado-400.avif 400w, /img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-costado-800.avif 800w, /img/inflables/gusanitos/brincolin-gusanitos-en-la-calle-costado.avif 1002w", width: 1002, height: 738 },
+      { src: "/img/inflables/gusanitos/brincolin-gusanitos-tunel-verde-costado.avif", alt: "Costado del túnel verde del brincolín Gusanitos", srcset: "/img/inflables/gusanitos/brincolin-gusanitos-tunel-verde-costado-400.avif 400w, /img/inflables/gusanitos/brincolin-gusanitos-tunel-verde-costado.avif 460w", width: 460, height: 614 },
+      { src: "/img/inflables/gusanitos/brincolin-gusanitos-area-verde-unidad.avif", alt: "Brincolín Gusanitos en el área verde de una unidad habitacional", srcset: "/img/inflables/gusanitos/brincolin-gusanitos-area-verde-unidad-400.avif 400w, /img/inflables/gusanitos/brincolin-gusanitos-area-verde-unidad-800.avif 800w, /img/inflables/gusanitos/brincolin-gusanitos-area-verde-unidad.avif 1536w", width: 1536, height: 1024, pie: "Imagen ilustrativa" },
+      { src: "/img/inflables/gusanitos/brincolin-gusanitos-parte-trasera-malla.avif", alt: "Brincolín Gusanitos por atrás: arco celeste, malla y soplador verde", srcset: "/img/inflables/gusanitos/brincolin-gusanitos-parte-trasera-malla-400.avif 400w, /img/inflables/gusanitos/brincolin-gusanitos-parte-trasera-malla-800.avif 800w, /img/inflables/gusanitos/brincolin-gusanitos-parte-trasera-malla.avif 1536w", width: 1536, height: 1024, pie: "Imagen ilustrativa" },
+      { src: "/img/inflables/gusanitos/brincolin-gusanitos-entrada-tunel-verde.avif", alt: "Entrada del brincolín Gusanitos por el túnel verde, con el arco morado detrás", srcset: "/img/inflables/gusanitos/brincolin-gusanitos-entrada-tunel-verde-400.avif 400w, /img/inflables/gusanitos/brincolin-gusanitos-entrada-tunel-verde-800.avif 800w, /img/inflables/gusanitos/brincolin-gusanitos-entrada-tunel-verde.avif 1536w", width: 1536, height: 1024, pie: "Imagen ilustrativa" },
     ],
     pricingPackages: [
       {
