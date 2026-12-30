@@ -41,7 +41,7 @@ Los tres castillos inflables del catálogo resuelven fiestas distintas. El [Cast
 **Puntos clave**
 
 - Decide en este orden: edad de los niños, lugar y, al final, estilo.
-- Bajo techo solo entra el Castillo Baby (3.2 m de altura libre).
+- Bajo techo solo entra el Castillo Baby (2.5 m de altura libre).
 - El de Princesas pide 4.2 m libres; el Blanco, 4.7 m y un jardín amplio.
 - Si vienen bebés y niños de primaria, combina un castillo grande con el Baby.
 - Los tres incluyen instalación, recolección, equipo sanitizado y motor todo el evento.
@@ -65,7 +65,7 @@ Esta tabla compara los tres castillos con todos los datos del catálogo. La conc
 | Dato | Castillo de Princesas | Castillo Blanco | Castillo Baby |
 |---|---|---|---|
 | Medidas (largo × ancho × alto) | 5 × 3.30 × 3 m | 5 × 7 × 4 m | 2.5 × 2 × 2 m |
-| Altura libre necesaria | 4.2 m | 4.7 m | 3.2 m |
+| Altura libre necesaria | 4.2 m | 4.7 m | 2.5 m |
 | ¿Interiores? | No, solo exterior | No, solo exterior | Sí |
 | Edades | 2 a 10 años | 3 a 12 años | 1 a 3 años |
 | Instalación | 20 min | 30 min | 15 min |
@@ -108,7 +108,7 @@ Esta tabla cruza cada tipo de evento con el castillo sugerido y lo que conviene 
 | Bautizo en jardín | Castillo Blanco | Evento formal con niños invitados de 3 a 12 años | Si casi todos son bebés: Castillo Baby |
 | Bautizo en salón techado | Castillo Baby | Es el único castillo para interiores | Niños mayores: buscar área descubierta |
 | XV años | Castillo Blanco | Para hermanos y primos de 3 a 12 años | Bebés: sumar Castillo Baby |
-| Fiesta en casa o departamento | Castillo Baby | Pide 3.2 m de altura libre y entra bajo techo | Niños mayores: buscar un área exterior |
+| Fiesta en casa o departamento | Castillo Baby | Pide 2.5 m de altura libre y entra bajo techo | Niños mayores: buscar un área exterior |
 
 Si el estilo pide Castillo Blanco y la mayoría de tus invitados tiene 2 años, el Blanco no es tu respuesta aunque combine con la boda.
 
@@ -157,7 +157,7 @@ Es el castillo más grande del catálogo, así que mide antes. Revisa que tu jar
 
 ## ¿Cuándo el Castillo Baby es el único que funciona?
 
-Cuando tu fiesta es bajo techo o cuando los niños tienen entre 1 y 3 años. Es compacto, pensado para bebés, y si necesitas meterlo a la sala, es el único de los tres que se instala en interiores, terrazas y espacios reducidos, con **3.2 m de altura libre**.
+Cuando tu fiesta es bajo techo o cuando los niños tienen entre 1 y 3 años. Es compacto, pensado para bebés, y si necesitas meterlo a la sala, es el único de los tres que se instala en interiores, terrazas y espacios reducidos, con **2.5 m de altura libre**.
 
 ### Primer año y fiestas de bebés
 
@@ -180,7 +180,7 @@ El tipo de vivienda cambia más la elección que la decoración. No hay una regl
 
 | Tipo de lugar | Dónde es común | Castillo que suele encajar | Qué medir antes |
 |---|---|---|---|
-| Departamento, salón de usos múltiples o terraza techada | Narvarte, Del Valle, Portales, Nápoles | Castillo Baby | Altura al punto más bajo (3.2 m) y ruta de elevador |
+| Departamento, salón de usos múltiples o terraza techada | Narvarte, Del Valle, Portales, Nápoles | Castillo Baby | Altura al punto más bajo (2.5 m) y ruta de elevador |
 | Patio o jardín de casa | Colonias de casas en el centro y sur de la ciudad | Castillo de Princesas | 4.2 m libres sin ramas ni cables |
 | Jardín de eventos o quinta | Metepec, Toluca y municipios del Valle de Toluca | Castillo Blanco | 4.7 m libres, permiso de proveedores externos y acceso del vehículo |
 

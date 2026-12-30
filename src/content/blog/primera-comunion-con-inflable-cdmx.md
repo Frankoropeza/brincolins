@@ -26,7 +26,7 @@ faqs:
   - question: "¿Cuánto cuesta rentar un inflable para una primera comunión en CDMX?"
     answer: "El Castillo Blanco cuesta $2,600 netos por evento, con instalación y recolección incluidas. Si necesitas factura se agrega 16% de IVA, y el traslado se cobra según la zona de la recepción. Para hermanitos de 1 a 3 años, el Castillo Baby cuesta $1,400 y puede ir en un rincón aparte."
   - question: "¿Se puede instalar el Castillo Blanco en una terraza techada o bajo una carpa?"
-    answer: "No. El Castillo Blanco se instala solo en exterior, a cielo abierto, y necesita 4.7 m de altura libre sin ramas, cables, toldos ni pérgolas encima. Si tu recepción es en un espacio techado, el Castillo Baby sí entra en interiores con 3.2 m de altura libre, aunque es para niños de 1 a 3 años."
+    answer: "No. El Castillo Blanco se instala solo en exterior, a cielo abierto, y necesita 4.7 m de altura libre sin ramas, cables, toldos ni pérgolas encima. Si tu recepción es en un espacio techado, el Castillo Baby sí entra en interiores con 2.5 m de altura libre, aunque es para niños de 1 a 3 años."
   - question: "¿Con cuánta anticipación conviene apartar el inflable para la comunión?"
     answer: "En cuanto la parroquia confirme la fecha y tengas el lugar de la recepción. Los fines de semana se llenan y la fecha se aparta con 50% de anticipo. Atendemos de lunes a domingo de 8:00 a 20:00 por WhatsApp al 55 3128 1706, y ahí confirmamos disponibilidad para tu día."
   - question: "¿Quién cuida a los niños mientras brincan durante la recepción?"
@@ -68,7 +68,7 @@ Esta tabla pone lado a lado los castillos que puedes considerar para una recepci
 | Dato | Castillo Blanco | Castillo de Princesas | Castillo Baby |
 |---|---|---|---|
 | Medidas (largo × ancho × alto) | 5 × 7 × 4 m | 5 × 3.30 × 3 m | 2.5 × 2 × 2 m |
-| Altura libre necesaria | 4.7 m | 4.2 m | 3.2 m |
+| Altura libre necesaria | 4.7 m | 4.2 m | 2.5 m |
 | Edades | 3 a 12 años | 2 a 10 años | 1 a 3 años |
 | ¿Interiores? | No, solo exterior | No, solo exterior | Sí |
 | Instalación | 30 min | 20 min | 15 min |

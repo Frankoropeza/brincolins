@@ -149,7 +149,7 @@ En un bautizo hay dos públicos que quieren jugar: los bebés y niños de 1 a 3 
 
 **Quién lo usa.**
 
-- Para bebés y niños de 1 a 3 años, el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y se puede instalar en interiores, terrazas o salones con techo de al menos 3.2 m de altura libre.
+- Para bebés y niños de 1 a 3 años, el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y se puede instalar en interiores, terrazas o salones con techo de al menos 2.5 m de altura libre.
 - Para los primos de 3 a 12 años, el [inflable Castillo Blanco](/inflables/castillo-blanco/) mide 5 × 7 × 4 m. Va solo en exterior: necesita 4.7 m de altura libre. Su diseño blanco combina con la decoración de un bautizo.
 
 En ambos casos, un adulto supervisa todo el tiempo y los niños pequeños brincan separados de los grandes.

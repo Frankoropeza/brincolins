@@ -28,7 +28,7 @@ faqs:
   - question: "¿Qué pintura fluorescente es segura para niños?"
     answer: "La que está hecha para piel: pintura facial o corporal cosmética, con etiqueta que lo indique, lista de ingredientes y lote. No uses pintura acrílica de manualidades, de pared ni de tela en la piel. Prueba antes en una zona pequeña del brazo y evita el contorno de los ojos."
   - question: "¿Para qué edades es una fiesta neón?"
-    answer: "Funciona mejor de 8 a 15 años. Para niños de 8 a 12, cualquier inflable de exterior del catálogo según su edad. Para adolescentes de 13 a 15, solo Extremo, Barco Pirata o Castillo Blanco, en turno aparte de los niños más pequeños."
+    answer: "Funciona mejor de 8 a 15 años. Para niños de 8 a 12, cualquier inflable de exterior del catálogo según su edad. Para adolescentes de 13 a 15, solo Extremo o Castillo Blanco, con confirmación al cotizar y en turno aparte de los niños más pequeños."
   - question: "¿A qué hora conviene hacer una fiesta neón?"
     answer: "Empezar 3 a 4 horas antes de que oscurezca. Así hay tiempo de inflable con luz natural, comida y pastel, y la parte glow arranca cuando cae el sol. El inflable se renta por evento de 4 a 6 horas, así que la recolección se acuerda al cotizar."
   - question: "¿BRINCOLINS renta iluminación para la fiesta?"
@@ -42,7 +42,7 @@ Una fiesta neón infantil se organiza en dos partes: el inflable de día, con lu
 - El inflable se usa de día y al anochecer con luz general; nunca a oscuras ni solo con luz negra.
 - Pulseras, collares y varitas luminosas se quitan en la entrada del inflable, igual que los zapatos.
 - La pintura fluorescente debe ser cosmética para piel, no de manualidades.
-- Adolescentes de 13 a 15 años: Extremo, Barco Pirata o Castillo Blanco, en turno aparte de los niños.
+- Adolescentes de 13 a 15 años: Extremo o Castillo Blanco, se confirma al cotizar y en turno aparte de los niños.
 
 ## ¿Qué es una fiesta neón infantil y por qué gusta tanto?
 
@@ -76,9 +76,9 @@ Depende de las edades y del espacio. Todos los modelos de esta tabla son de exte
 
 | Modelo | Edades | Medidas | Altura libre | Precio | Para qué sirve en la fiesta |
 |---|---|---|---|---|---|
-| Extremo | 3 a 12 años; adolescentes en turno aparte | 8 × 4.5 × 3.50 m | 4.5 m | $2,500 | Carreras por parejas, reto de velocidad |
-| Barco Pirata | 3 a 12 años; adolescentes en turno aparte | 6 × 3.5 × 3.80 m | 5.2 m | $2,300 | Tobogán alto, fotos al atardecer |
-| Castillo Blanco | 3 a 12 años; adolescentes en turno aparte | 5 × 7 × 4 m | 4.7 m | $2,600 | Base blanca que contrasta con la decoración neón |
+| Extremo | 3 a 12 años; adolescentes, se confirma al cotizar | 8 × 4.5 × 3.50 m | 4.5 m | $2,500 | Carreras por parejas, reto de velocidad |
+| Barco Pirata | 3 a 12 años | 6 × 3.5 × 3.80 m | 5.2 m | $2,300 | Tobogán alto, fotos al atardecer |
+| Castillo Blanco | 3 a 12 años; adolescentes, se confirma al cotizar | 5 × 7 × 4 m | 4.7 m | $2,600 | Base blanca que contrasta con la decoración neón |
 | Dragones Rojos | 3 a 8 años | 5 × 3 × 2.80 m | 4.5 m | $1,600 | Hermanos menores, en su propio turno |
 
 Para un grupo de 8 a 12 años, el [circuito Extremo para carreras por parejas](/inflables/extremo/) da competencia, que es lo que más buscan a esa edad. El [Castillo Blanco con lona blanca](/inflables/castillo-blanco/) tiene un detalle práctico: su color neutro hace que la decoración neón alrededor resalte en las fotos.
@@ -90,7 +90,7 @@ Los precios son netos por evento de 4 a 6 horas, con entrega, instalación, moto
 
 ### Fiesta neón para adolescentes de 13 a 15 años
 
-Los adolescentes solo usan Extremo, Barco Pirata o Castillo Blanco, y en turno aparte de los niños. Nunca se mezclan en el mismo inflable con niños pequeños. La categoría de [inflables para adolescentes y adultos](/inflables/para-adultos/) explica cómo funcionan esos turnos. Si la fiesta es de 13, 14 o 15 años, la guía de [ideas para una fiesta de adolescentes de 13 a 15 años](/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/) tiene retos, música y reglas de convivencia para esa edad.
+Los adolescentes solo usan Extremo o Castillo Blanco, con confirmación al cotizar y en turno aparte de los niños. Nunca se mezclan en el mismo inflable con niños pequeños. La categoría de [inflables para adolescentes y adultos](/inflables/para-adultos/) explica cómo funcionan esos turnos. Si la fiesta es de 13, 14 o 15 años, la guía de [ideas para una fiesta de adolescentes de 13 a 15 años](/blog/fiesta-de-13-a-15-anos-adolescentes-ideas/) tiene retos, música y reglas de convivencia para esa edad.
 
 ## ¿Cómo iluminar el inflable cuando oscurece?
 

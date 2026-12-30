@@ -141,7 +141,7 @@ Los estándares parten de una premisa simple: el inflable debe ir sobre un terre
 - **Plano.** Una pendiente hace que los niños se acumulen en un lado y que el anclaje trabaje de más.
 - **Despejado.** Sin vidrio, piedras, ramas, clavos ni objetos punzantes que puedan perforar la base.
 - **Con margen alrededor.** Espacio libre a los lados para que nadie caiga contra una barda, una maceta o un poste.
-- **Altura libre.** Sin cables, ramas ni techos por encima. Cada modelo tiene su altura libre requerida; el Castillo Baby, por ejemplo, necesita 3.2 m y el Barco Pirata 5.2 m.
+- **Altura libre.** Sin cables, ramas ni techos por encima. Cada modelo tiene su altura libre requerida; el Castillo Baby, por ejemplo, necesita 2.5 m y el Barco Pirata 5.2 m.
 
 Si tu espacio es interior o techado, revisa los [inflables para interiores](/inflables/para-interiores/), que son los modelos que caben con la altura de un salón o una terraza cubierta.
 

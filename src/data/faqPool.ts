@@ -99,7 +99,7 @@ export const FAQ_UNIVERSAL: Faq[] = [
   {
     tag: "Instalación",
     question: "¿Se puede instalar un inflable en pasto, cemento o dentro de un salón?",
-    answer: "Instalamos sobre pasto, tierra firme, concreto, adoquín y pisos de salón. En superficies duras anclamos con pesos y en pasto o tierra con estacas. No instalamos sobre grava suelta, pendientes pronunciadas ni superficies con vidrio u objetos punzantes. Para interiores, el Castillo Baby cabe bajo techo con 3.2 m de altura libre; en Gusanitos la instalación bajo techo se confirma al cotizar según la altura libre del lugar.",
+    answer: "Instalamos sobre pasto, tierra firme, concreto, adoquín y pisos de salón. En superficies duras anclamos con pesos y en pasto o tierra con estacas. No instalamos sobre grava suelta, pendientes pronunciadas ni superficies con vidrio u objetos punzantes. Para interiores, el Castillo Baby cabe bajo techo con 2.5 m de altura libre; en Gusanitos la instalación bajo techo se confirma al cotizar según la altura libre del lugar.",
   },
   {
     tag: "Seguridad",
@@ -109,7 +109,7 @@ export const FAQ_UNIVERSAL: Faq[] = [
   {
     tag: "Modelos",
     question: "¿Hay inflables para adultos o sólo para niños?",
-    answer: "También para adultos. El Circuito Extremo de 8 metros está pensado para competencias entre adolescentes y adultos, y el Castillo Blanco se renta para bodas, XV años y eventos de empresa. Son los modelos que más se piden para team building y family days. La única condición es respetar la capacidad indicada de cada uno.",
+    answer: "El catálogo es para niños, y dos modelos admiten también adolescentes y adultos, lo que se confirma al cotizar: el Circuito Extremo de 8 metros, para competencias, y el Castillo Blanco, que se renta para bodas, XV años y eventos de empresa. Son los modelos que más se piden para team building y family days. La única condición es respetar la capacidad indicada de cada uno.",
   },
   {
     tag: "Requisitos",

@@ -28,7 +28,7 @@ faqs:
   - question: "¿Cuánto cuesta una zona infantil con inflable para un bautizo?"
     answer: "El Castillo Baby cuesta $1,400 y el Castillo Blanco $2,600, precio neto por evento con instalación y recolección incluidas. Si necesitas factura se agrega 16% de IVA, y el traslado se cobra según la zona de la recepción."
   - question: "¿Se puede poner un inflable en la recepción de un bautizo en salón?"
-    answer: "El Castillo Baby sí, si el salón tiene 3.2 m de altura libre, piso plano y una toma de 110 V a menos de 20 m. El Castillo Blanco se instala solo en exterior. Pregunta al encargado del salón si permite inflables antes de apartar."
+    answer: "El Castillo Baby sí, si el salón tiene 2.5 m de altura libre, piso plano y una toma de 110 V a menos de 20 m. El Castillo Blanco se instala solo en exterior. Pregunta al encargado del salón si permite inflables antes de apartar."
   - question: "¿Qué ropa conviene para los niños en un bautizo con inflable?"
     answer: "La de la ceremonia sirve, siempre que entren sin zapatos, sin broches ni adornos duros y sin nada en las manos. Pide en la invitación una muda cómoda para los más inquietos y deja un zapatero junto a la entrada del inflable."
   - question: "¿Se puede rentar mesa infantil para la recepción del bautizo?"
@@ -142,13 +142,13 @@ Tu piso tiene que estar parejo, sin piedras, sin pendiente y sin agua. Si tienes
 
 ### En salón o bajo techo
 
-El Castillo Baby pide 3.2 m de altura libre, medidos hasta el punto más bajo, incluidas lámparas y trabes. Si vas a hacer la recepción en casa, la guía [Inflable para departamento en CDMX: cómo saber si cabe según la altura de tu techo](/blog/inflable-para-departamento-altura-techo-cdmx/) explica dónde medir y qué hacer si no alcanza. ¿Tu salón es rentado? Pregunta al encargado si permite inflables antes de pagar el lugar.
+El Castillo Baby pide 2.5 m de altura libre, medidos hasta el punto más bajo, incluidas lámparas y trabes. Si vas a hacer la recepción en casa, la guía [Inflable para departamento en CDMX: cómo saber si cabe según la altura de tu techo](/blog/inflable-para-departamento-altura-techo-cdmx/) explica dónde medir y qué hacer si no alcanza. ¿Tu salón es rentado? Pregunta al encargado si permite inflables antes de pagar el lugar.
 
 ## ¿Y si llueve o hace frío el día del bautizo?
 
 Los bautizos se reparten todo el año, así que el clima cambia el plan según la fecha. De junio a septiembre llueve casi todas las tardes en el Valle de México, y muchas recepciones empiezan justo después de mediodía. En diciembre y enero el problema es otro: mañanas frías y el pasto húmedo hasta tarde.
 
-- **Temporada de lluvias.** Ten un plan B techado: cochera, terraza o salón con 3.2 m de altura libre para el Castillo Baby. El Castillo Blanco no tiene versión techada, así que con lluvia fuerte se cierra hasta que deje de llover y se seque. Las opciones están en [inflable bajo techo en temporada de lluvias](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/).
+- **Temporada de lluvias.** Ten un plan B techado: cochera, terraza o salón con 2.5 m de altura libre para el Castillo Baby. El Castillo Blanco no tiene versión techada, así que con lluvia fuerte se cierra hasta que deje de llover y se seque. Las opciones están en [inflable bajo techo en temporada de lluvias](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/).
 - **Meses fríos.** Abre la zona infantil a mediodía, cuando calienta el sol, y pide que cada familia traiga un suéter para después de brincar.
 - **Inflable mojado.** Nadie entra con la lona húmeda: resbala. Ten toallas para secar la entrada antes de reabrir.
 
@@ -177,7 +177,7 @@ Esta tabla compara los dos modelos que suelen convivir en una recepción de baut
 |---|---|---|
 | Medidas (largo × ancho × alto) | 2.5 × 2 × 2 m | 5 × 7 × 4 m |
 | Edades | 1 a 3 años | 3 a 12 años |
-| Altura libre necesaria | 3.2 m | 4.7 m |
+| Altura libre necesaria | 2.5 m | 4.7 m |
 | ¿Interiores? | Sí | No, solo exterior |
 | Instalación | 15 min | 30 min |
 | Precio neto por evento | $1,400 | $2,600 |

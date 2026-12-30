@@ -29,7 +29,7 @@ faqs:
   - question: "¿A qué hora se abre la mesa de dulces en una boda civil?"
     answer: "Lo más práctico es tenerla montada y cerrada desde la llegada de los invitados, para las fotos, y abrirla después de la comida y el corte del pastel. Así nadie llena el plato de dulces antes de comer y la mesa luce completa durante la ceremonia y el brindis."
   - question: "¿Se puede poner un inflable en una boda civil en restaurante?"
-    answer: "Solo si el restaurante lo permite y tiene el espacio. Bajo techo funciona el Castillo Baby, de 2.5 × 2 × 2 m, para niños de 1 a 3 años, con 3.2 m de altura libre. El Castillo Blanco mide 5 × 7 × 4 m y va solo en exterior, en jardín o terraza descubierta."
+    answer: "Solo si el restaurante lo permite y tiene el espacio. Bajo techo funciona el Castillo Baby, de 2.5 × 2 × 2 m, para niños de 1 a 3 años, con 2.5 m de altura libre. El Castillo Blanco mide 5 × 7 × 4 m y va solo en exterior, en jardín o terraza descubierta."
   - question: "¿Quién monta la mesa de dulces y quién el inflable?"
     answer: "La mesa la monta y la opera MEDEDUL, nuestro aliado, dos horas antes del coctel. El inflable lo instala BRINCOLINS por su lado, en 15 a 30 minutos según el modelo. Tú tratas con un solo contacto y recibes una sola cotización por WhatsApp."
 ---
@@ -159,7 +159,7 @@ Un adulto de la familia en la entrada del inflable, revisando manos y bocas, res
 ### ¿Qué inflable elegir según la edad de los niños?
 
 - **Niños de 3 a 12 años, en jardín:** el [inflable Castillo Blanco](/inflables/castillo-blanco/) mide 5 × 7 × 4 m y es blanco, así que no rompe la estética de la boda. Va solo en exterior: necesita 4.7 m de altura libre y no se instala bajo techo.
-- **Bebés y niños de 1 a 3 años, en casa o restaurante:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y sí entra bajo techo, siempre que haya 3.2 m de altura libre y el lugar lo permita.
+- **Bebés y niños de 1 a 3 años, en casa o restaurante:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y sí entra bajo techo, siempre que haya 2.5 m de altura libre y el lugar lo permita.
 - **Si van niños de todas las edades:** los dos juntos, el Castillo Baby cerca de los papás y el Castillo Blanco en el jardín.
 
 La guía de [inflables para eventos formales](/blog/inflables-eventos-formales-cdmx/) explica cómo resolver el ruido del motor y qué preguntar al lugar antes de dejar anticipo.

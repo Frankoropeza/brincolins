@@ -24,7 +24,7 @@ faqs:
   - question: "¿Para qué edades funciona una fiesta de granja?"
     answer: "Funciona mejor de 1 a 5 años. Los bebés de 1 y 2 años disfrutan los colores, los peluches y los sonidos de animales; los de 3 a 5 ya juegan a buscar huevos, a alimentar animales de cartón y a imitar sonidos por equipos. Después de los 6 años suelen preferir temáticas de aventura."
   - question: "¿Qué inflable conviene para una fiesta de granja de 1 año?"
-    answer: "El Castillo Baby, pensado para niños de 1 a 3 años. Mide 2.5 × 2 × 2 m, pide 3.2 m de altura libre y es apto para interiores, así que cabe en terrazas, salones y departamentos con techo suficiente. Cuesta $1,400 por evento de 4 a 6 horas."
+    answer: "El Castillo Baby, pensado para niños de 1 a 3 años. Mide 2.5 × 2 × 2 m, pide 2.5 m de altura libre y es apto para interiores, así que cabe en terrazas, salones y departamentos con techo suficiente. Cuesta $1,400 por evento de 4 a 6 horas."
   - question: "¿Y para niños de kínder de 3 a 5 años?"
     answer: "Gusanitos, para 2 a 8 años, tiene túnel de entrada, zona de brinco y resbaladilla doble, y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar). Jungla, para 3 a 8 años, tiene palmeras y dinosaurios y va al aire libre. Ambos cuestan $1,600 por evento. Si en la fiesta hay bebés y niños de kínder, Gusanitos cubre mejor el rango."
   - question: "¿Puedo llevar animales vivos a la fiesta de granja?"
@@ -63,7 +63,7 @@ La temática de granja no necesita un inflable con vacas pintadas: la decoració
 
 | Modelo | Edades | Medidas | Altura libre | Interiores | Precio por evento |
 |---|---|---|---|---|---|
-| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 3.2 m | Sí | $1,400 |
+| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 2.5 m | Sí | $1,400 |
 | Gusanitos | 2 a 8 años | 5 × 3 × 2.80 m | Se confirma al cotizar | Sí | $1,600 |
 | Jungla | 3 a 8 años | 5 × 3 × 2.50 m | 4.2 m | No | $1,600 |
 
@@ -201,7 +201,7 @@ Una checklist corta para no olvidar nada:
 
 1. Área del inflable plana, sin vidrio, piedras ni objetos punzantes.
 2. Contacto de 110 V a menos de 20 m del área.
-3. Altura libre suficiente si la fiesta es bajo techo: 3.2 m para Castillo Baby; para Gusanitos se confirma según la altura del lugar al cotizar.
+3. Altura libre suficiente si la fiesta es bajo techo: 2.5 m para Castillo Baby; para Gusanitos se confirma según la altura del lugar al cotizar.
 4. Adulto asignado al inflable durante toda la fiesta; con bebés, un adulto dentro del área.
 5. Turnos separados por estatura: bebés con bebés, kínder con kínder.
 6. Comida cortada en trozos pequeños y lejos del inflable.

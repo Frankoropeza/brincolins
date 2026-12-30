@@ -191,7 +191,7 @@ El lugar define casi todo lo demás. Si todavía no decides, empieza por [salón
 | Patio pequeño | Medidas y espacio libre alrededor | [Inflable para patio pequeño](/blog/fiesta-en-patio-pequeno-con-inflable/) |
 | Jardín | Pendiente, aspersores, sombra | [Fiesta en jardín con inflable](/blog/fiesta-jardin-exterior-inflable-mobiliario-cdmx/) |
 | Azotea | Acceso, pretil, impermeabilizante | [Inflable en azotea](/blog/inflable-en-azotea-que-revisar-cdmx/) |
-| Departamento | Techo de 3.2 m libres | [Inflable para departamento](/blog/inflable-para-departamento-altura-techo-cdmx/) |
+| Departamento | Techo de 2.5 m libres | [Inflable para departamento](/blog/inflable-para-departamento-altura-techo-cdmx/) |
 | Condominio o privada | Permiso, horario, contacto | [Fiesta en condominio](/blog/fiesta-infantil-en-privada-o-condominio-cdmx/) |
 | Salón de fiestas | Proveedores externos y altura | [Inflable en salón: qué preguntar](/blog/inflable-en-salon-de-fiestas-que-preguntar/) |
 | Quinta o jardín de eventos | Reglas del lugar, horario | [Fiesta en quinta](/blog/fiesta-en-quinta-o-jardin-de-eventos-edomex/) |

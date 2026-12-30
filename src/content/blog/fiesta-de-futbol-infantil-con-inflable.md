@@ -26,7 +26,7 @@ faqs:
   - question: "¿Qué espacio necesito para una fiesta de futbol con inflable?"
     answer: "Necesitas dos áreas separadas: una mini cancha y el área del inflable. Los medianos como Dragones Rojos ocupan 5 × 3 m de base y el Extremo 8 × 4.5 m; a eso súmale espacio alrededor para circular. La cancha no debe quedar junto al inflable para que los balones no golpeen a quien está brincando."
   - question: "¿Qué inflable conviene para una fiesta de futbol?"
-    answer: "Para grupos grandes o niños de hasta 12 años, el circuito Extremo ($2,500) funciona como reto de velocidad entre partidos. Para niños de 3 a 8 años, Dragones Rojos o Jungla ($1,600) son buena zona de descanso activo. Si también hay adultos que quieren jugar, el Extremo es uno de los modelos que admite adultos."
+    answer: "Para grupos grandes o niños de hasta 12 años, el circuito Extremo ($2,500) funciona como reto de velocidad entre partidos. Para niños de 3 a 8 años, Dragones Rojos o Jungla ($1,600) son buena zona de descanso activo. Si también hay adultos que quieren jugar, el Extremo es uno de los dos modelos que admiten adultos; se confirma al cotizar."
   - question: "¿Se puede hacer la fiesta de futbol en una cancha o explanada?"
     answer: "Sí, siempre que haya una toma de 110 V a menos de 20 m del inflable, superficie plana y permiso del lugar. Las canchas de fraccionamiento y explanadas son buena opción para el Extremo por su tamaño. Conviene confirmar horarios de acceso para proveedores con la administración."
   - question: "¿Cuánto dura una fiesta de futbol infantil?"

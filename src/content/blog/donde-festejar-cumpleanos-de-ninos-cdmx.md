@@ -166,7 +166,7 @@ Un inflable necesita tres cosas, sin importar el lugar:
 
 - **Superficie plana**, sin vidrio, piedras sueltas ni objetos punzantes. Pasto, cemento, loseta o tierra compactada sirven; el anclaje cambia según el piso.
 - **Contacto de 110 V a menos de 20 m.** La extensión la llevamos nosotros.
-- **Altura libre suficiente.** Va de 3.2 m en los modelos pequeños a 5.2 m en el Barco Pirata.
+- **Altura libre suficiente.** Va de 2.5 m en los modelos pequeños a 5.2 m en el Barco Pirata.
 
 Y una cuarta: **supervisión adulta todo el evento.** Asigna a una persona que solo cuide la entrada del inflable.
 
@@ -175,7 +175,7 @@ Y una cuarta: **supervisión adulta todo el evento.** Asigna a una persona que s
 | Patio chico o azotea | Castillo Baby (2.5 × 2 m), Gusanitos (5 × 3 m) | Acceso, pretiles, contacto |
 | Jardín mediano o área común | Dragones Rojos, Jungla, Castillo de Princesas (5 × 3 m a 5 × 3.30 m) | Permiso, piso plano, cables aéreos |
 | Quinta o jardín grande | Barco Pirata, Extremo, Castillo Blanco | Acceso de la camioneta, árboles, horario |
-| Salón techado | Castillo Baby, Gusanitos | Altura libre (3.2 m el Castillo Baby; Gusanitos al cotizar) |
+| Salón techado | Castillo Baby, Gusanitos | Altura libre (2.5 m el Castillo Baby; Gusanitos al cotizar) |
 
 Si el lugar es techado, el [inflable Gusanitos para interiores](/inflables/gusanitos/) es el modelo mediano apto para interiores; se confirma según la altura del lugar al cotizar. La categoría de [inflables para interiores](/inflables/para-interiores/) muestra las dos opciones aptas bajo techo. El espacio libre alrededor de cada modelo y la capacidad se confirman al cotizar con tus medidas.
 

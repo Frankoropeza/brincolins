@@ -160,7 +160,7 @@ El momento del pastel es el único en que todos los niños dejan el inflable al 
 
 ### Quién lo usa
 
-- Para bebés y niños de 1 a 3 años, el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y es apto para interiores con 3.2 m de altura libre, así que cabe en salón, terraza techada o sala amplia junto a la mesa del pastel. Se instala en unos 15 minutos.
+- Para bebés y niños de 1 a 3 años, el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y es apto para interiores con 2.5 m de altura libre, así que cabe en salón, terraza techada o sala amplia junto a la mesa del pastel. Se instala en unos 15 minutos.
 - Para niños de 3 a 8 años, el [inflable Dragones Rojos](/inflables/dragones-rojos/) mide 5 × 3 × 2.80 m, con dos dragones rojos, resbaladilla integrada y mallas laterales. Va solo en exterior y se instala en unos 20 minutos.
 
 ### Corriente

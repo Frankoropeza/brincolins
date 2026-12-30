@@ -107,7 +107,7 @@ Más de los que parece. Antes de medir, haz una lista de todo lo que no se mueve
 - Cuartos de servicio, jaulas de tendido y bodegas.
 - Macetas grandes y jardineras.
 
-Mide de obstáculo a obstáculo, no de barda a barda. Y mide también hacia arriba: un tendedero o un cable que cruza a dos metros y medio descarta la instalación de casi cualquier modelo. El Castillo Baby pide 3.2 m de altura libre y los de exterior, entre 4.2 y 5.2 m; en el Gusanitos se confirma al cotizar.
+Mide de obstáculo a obstáculo, no de barda a barda. Y mide también hacia arriba: un tendedero o un cable que cruza a poco más de dos metros descarta la instalación de cualquier modelo. El Castillo Baby pide 2.5 m de altura libre y los de exterior, entre 4.2 y 5.2 m; en el Gusanitos se confirma al cotizar.
 
 ## ¿Qué inflable cabe mejor en una azotea?
 
@@ -115,7 +115,7 @@ Los de huella más chica, por dos razones: ocupan menos piso y son más fáciles
 
 | Modelo | Huella | Altura libre | Edades | Precio neto |
 |---|---|---|---|---|
-| Castillo Baby | 2.5 × 2 m | 3.2 m | 1 a 3 años | $1,400 |
+| Castillo Baby | 2.5 × 2 m | 2.5 m | 1 a 3 años | $1,400 |
 | Gusanitos | 5 × 3 m | Se confirma al cotizar | 2 a 8 años | $1,600 |
 | Jungla | 5 × 3 m | 4.2 m | 3 a 8 años | $1,600 |
 | Dragones Rojos | 5 × 3 m | 4.5 m | 3 a 8 años | $1,600 |

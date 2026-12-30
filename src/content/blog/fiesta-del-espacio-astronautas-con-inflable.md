@@ -26,7 +26,7 @@ faqs:
   - question: "¿Qué inflable combina con una fiesta del espacio?"
     answer: "BRINCOLINS no tiene un inflable con forma de nave, pero Gusanitos, con su túnel de entrada, funciona como acceso a la estación espacial y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar). Para niños de 1 a 3 años, el Castillo Baby también va bajo techo. Para niños mayores en exterior, el circuito Extremo se presta para un entrenamiento de astronautas por turnos."
   - question: "¿Puedo hacer la fiesta del espacio con inflable en un salón?"
-    answer: "Sí, con un modelo apto para interiores. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar. Antes de reservar, mide del piso al obstáculo más bajo del salón, incluidas lámparas y vigas, y confirma que haya un contacto de 110 V a menos de 20 m."
+    answer: "Sí, con un modelo apto para interiores. El Castillo Baby pide 2.5 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar. Antes de reservar, mide del piso al obstáculo más bajo del salón, incluidas lámparas y vigas, y confirma que haya un contacto de 110 V a menos de 20 m."
   - question: "¿Qué colores usar en la decoración de una fiesta del espacio?"
     answer: "La paleta más usada es azul marino, negro, plateado y blanco, con acentos en naranja o amarillo para el fuego del cohete y los planetas. Si quieres algo más alegre para niños pequeños, suma morado y turquesa en los planetas."
   - question: "¿Cuánto cuesta el inflable para una fiesta del espacio?"
@@ -41,7 +41,7 @@ Una fiesta del espacio se arma como una misión de astronautas: los invitados re
 
 - La temática no depende de personajes con licencia: planetas, cohetes y estrellas se hacen con papel, globos y luces.
 - La misión de astronautas en cinco etapas ocupa a los niños y le da historia al inflable.
-- Para salón o departamento, Gusanitos ($1,600) y Castillo Baby ($1,400) son aptos para interiores; el Castillo Baby pide 3.2 m y en el Gusanitos la altura se confirma al cotizar.
+- Para salón o departamento, Gusanitos ($1,600) y Castillo Baby ($1,400) son aptos para interiores; el Castillo Baby pide 2.5 m y en el Gusanitos la altura se confirma al cotizar.
 - En exterior y con niños de 6 a 12 años, el circuito Extremo ($2,500) se vuelve el entrenamiento de astronautas.
 
 ## ¿Por qué una fiesta del espacio funciona tan bien con niños?
@@ -77,7 +77,7 @@ La decoración de una fiesta del espacio se divide en tres zonas: el cielo (lo q
 6. **Globos plateados y azul marino.** En racimos a los lados del inflable, sin invadir su área ni la entrada.
 
 ![Salón de fiestas en CDMX decorado con planetas de distintos tamaños colgados del techo, globos azul marino y plateados en racimos y estrellas de papel metálico en la pared, sin personas, luz cálida](/img/blog/fiesta-del-espacio-astronautas-con-inflable/salon-de-fiestas-con-planetas-colgantes-y-estrellas.avif "Planetas colgados a distintas alturas y una pared estrellada transforman cualquier salón sin gastar de más")
-![Terraza techada de un departamento en CDMX con un inflable de túneles de colores, estrellas de papel en la pared y una serie de luces blancas, sin personas, luz tenue de tarde](/img/blog/fiesta-del-espacio-astronautas-con-inflable/tuneles-inflables-en-terraza-con-cohete-y-estrellas.avif "Con un modelo apto para interiores, la estación espacial cabe en una terraza techada con 3.2 m libres")
+![Terraza techada de un departamento en CDMX con un inflable de túneles de colores, estrellas de papel en la pared y una serie de luces blancas, sin personas, luz tenue de tarde](/img/blog/fiesta-del-espacio-astronautas-con-inflable/tuneles-inflables-en-terraza-con-cohete-y-estrellas.avif "Con un modelo apto para interiores, la estación espacial cabe en una terraza techada con 2.5 m libres")
 
 ## ¿Cómo organizar la misión de astronautas?
 
@@ -130,7 +130,7 @@ No hay un inflable con forma de nave en el catálogo, pero tres modelos se adapt
 | Modelo | Edades | Medidas | Altura libre | Interiores | Precio | Uso en la misión |
 |---|---|---|---|---|---|---|
 | Gusanitos | 2 a 8 años | 5 × 3 × 2.80 m | Se confirma al cotizar | Sí | $1,600 | Túnel de acceso a la estación espacial |
-| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 3.2 m | Sí | $1,400 | Módulo de los astronautas más pequeños |
+| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 2.5 m | Sí | $1,400 | Módulo de los astronautas más pequeños |
 | Extremo | 3 a 12 años | 8 × 4.5 × 3.50 m | 4.5 m | No | $2,500 | Entrenamiento de astronautas con obstáculos |
 
 Precios netos por evento de 4 a 6 horas, con entrega, instalación, motor, sanitización y recolección incluidas. Con factura se agrega 16% de IVA.
@@ -157,7 +157,7 @@ Para niños de 6 a 12 años y una fiesta en jardín, explanada o patio amplio, e
 
 La fiesta del espacio es de las pocas temáticas que lucen más bajo techo: con luces bajas, las estrellas y los planetas se ven mejor. Para hacerla en salón, terraza techada o departamento, revisa esto antes de reservar:
 
-1. **Altura libre.** Mide del piso al obstáculo más bajo: techo, viga, lámpara o ventilador. El Castillo Baby pide 3.2 m; en el Gusanitos se confirma según la altura del lugar al cotizar. La guía de [altura de techo para un inflable en departamento](/blog/inflable-para-departamento-altura-techo-cdmx/) explica cómo medir.
+1. **Altura libre.** Mide del piso al obstáculo más bajo: techo, viga, lámpara o ventilador. El Castillo Baby pide 2.5 m; en el Gusanitos se confirma según la altura del lugar al cotizar. La guía de [altura de techo para un inflable en departamento](/blog/inflable-para-departamento-altura-techo-cdmx/) explica cómo medir.
 2. **Planetas colgantes lejos del inflable.** Nada debe colgar sobre el área del inflable; cuélgalos sobre la mesa y las paredes.
 3. **Piso despejado.** Superficie plana, sin vidrio ni objetos punzantes. Retira muebles bajos del área.
 4. **Contacto de 110 V a menos de 20 m.** La extensión la llevamos nosotros.
@@ -195,7 +195,7 @@ Cronograma para una fiesta de 3.5 a 4 horas, que cabe en el evento de 4 a 6 hora
 2. **Elegir un modelo de exterior para un salón.** Solo Gusanitos y Castillo Baby pueden ir en interiores, y en Gusanitos se confirma al cotizar según la altura libre del lugar.
 3. **Apagar todas las luces.** Las luces bajas ambientan, pero el área del inflable debe estar bien iluminada para supervisar.
 4. **Hacer etapas largas.** De 8 a 10 minutos por etapa es suficiente.
-5. **No medir el techo.** Una lámpara colgante a 3 m deja fuera a cualquier inflable que pida 3.2 m.
+5. **No medir el techo.** Una lámpara colgante a 2.3 m deja fuera a cualquier inflable que pida 2.5 m.
 
 ## ¿Qué otras ideas combinan con la fiesta del espacio?
 

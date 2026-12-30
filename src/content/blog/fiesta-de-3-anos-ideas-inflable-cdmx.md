@@ -24,7 +24,7 @@ faqs:
   - question: "¿Un niño de 2 años puede subirse al Castillo de Princesas?"
     answer: "Sí. El Castillo de Princesas está recomendado para niños de 2 a 10 años, así que un invitado de 2 años puede brincar. Lo indicado es darle un turno con niños de su edad, separado de los primos de primaria, y que una persona adulta supervise la entrada durante todo el evento."
   - question: "¿Se puede instalar el Castillo de Princesas dentro de la casa?"
-    answer: "No. El Castillo de Princesas es sólo para exterior y pide 4.2 m de altura libre, así que va en jardín, patio o explanada. Si tu fiesta es en la sala, en una terraza techada o en un salón cerrado, el modelo indicado es el Castillo Baby, que sí entra en interiores con 3.2 m de altura libre."
+    answer: "No. El Castillo de Princesas es sólo para exterior y pide 4.2 m de altura libre, así que va en jardín, patio o explanada. Si tu fiesta es en la sala, en una terraza techada o en un salón cerrado, el modelo indicado es el Castillo Baby, que sí entra en interiores con 2.5 m de altura libre."
   - question: "¿Cuánto cuesta rentar un castillo inflable para un cumpleaños de 3 años?"
     answer: "El Castillo de Princesas cuesta $1,800 netos por evento y el Castillo Baby $1,400, los dos con instalación y recolección incluidas. El traslado se cobra según la zona y, si necesitas factura, se agrega 16% de IVA. La fecha se aparta con 50% de anticipo."
   - question: "¿Con cuánta anticipación conviene apartar el inflable?"
@@ -43,7 +43,7 @@ Para una fiesta de 3 años en jardín o patio, el Castillo de Princesas (2 a 10 
 - Prepara estaciones cortas sin reglas: burbujas, colorear, estatuas musicales.
 - Parte el pastel a la mitad de la fiesta, justo después de comer.
 - El inflable se usa por turnos de edad y se cierra durante la comida.
-- El Castillo de Princesas pide exterior y 4.2 m de altura libre; el Baby entra bajo techo con 3.2 m.
+- El Castillo de Princesas pide exterior y 4.2 m de altura libre; el Baby entra bajo techo con 2.5 m.
 
 El pastel ya está en el refri, la invitación ya salió y tu hijo sigue sin dormir la siesta a la hora que tenías planeada. Así es una fiesta de 3 años: la que más depende del humor del festejado. Aquí tienes a qué hora empezar, qué juegos aguantan, cómo repartir la tarde y qué inflable rentar en jardines y patios de la CDMX y el Estado de México.
 
@@ -115,7 +115,7 @@ Cuando la fiesta es bajo techo o cuando casi todos los invitados tienen menos de
 
 ### Fiesta en la sala, una terraza techada o un salón cerrado
 
-El Castillo de Princesas va sólo en exterior. El Baby pide **3.2 m de altura libre** y entra en espacios reducidos; también puedes revisar otros [inflables que sí se instalan bajo techo](/inflables/para-interiores/). Si vas a usar un salón, lee antes [las preguntas que conviene hacerle al salón](/blog/inflable-en-salon-de-fiestas-que-preguntar/): techo, horario y contacto eléctrico.
+El Castillo de Princesas va sólo en exterior. El Baby pide **2.5 m de altura libre** y entra en espacios reducidos; también puedes revisar otros [inflables que sí se instalan bajo techo](/inflables/para-interiores/). Si vas a usar un salón, lee antes [las preguntas que conviene hacerle al salón](/blog/inflable-en-salon-de-fiestas-que-preguntar/): techo, horario y contacto eléctrico.
 
 ### Una lista de invitados llena de bebés
 
@@ -130,7 +130,7 @@ Esta tabla pone frente a frente los dos castillos que tienen sentido a los 3 añ
 | Dato | Castillo de Princesas | Castillo Baby |
 |---|---|---|
 | Medidas (largo × ancho × alto) | 5 × 3.30 × 3 m | 2.5 × 2 × 2 m |
-| Altura libre necesaria | 4.2 m | 3.2 m |
+| Altura libre necesaria | 4.2 m | 2.5 m |
 | ¿Interiores? | No, sólo exterior | Sí |
 | Edades | 2 a 10 años | 1 a 3 años |
 | Instalación | 20 min | 15 min |
@@ -209,7 +209,7 @@ El mismo cumpleaños de 3 años se resuelve distinto según dónde vivas. En la 
 
 ### En departamento, terraza o roof garden
 
-En la Roma, la Condesa o la Juárez, y en los edificios de Polanco, lo común es festejar en la sala, en una terraza techada o en el roof garden del edificio. Ahí el Castillo de Princesas casi siempre queda fuera, porque pide exterior y 4.2 m de altura libre. El Castillo Baby, con 3.2 m, es el que suele caber.
+En la Roma, la Condesa o la Juárez, y en los edificios de Polanco, lo común es festejar en la sala, en una terraza techada o en el roof garden del edificio. Ahí el Castillo de Princesas casi siempre queda fuera, porque pide exterior y 4.2 m de altura libre. El Castillo Baby, con 2.5 m, es el que suele caber.
 
 Antes de cotizar en un edificio, revisa tres cosas:
 
@@ -227,7 +227,7 @@ En colonias de jardines amplios, como San Jerónimo o El Rosal, el Castillo de P
 
 | Tu espacio | Modelo que suele funcionar | Lo que confirmas al cotizar |
 |---|---|---|
-| Sala o terraza techada con 3.2 m o más | Castillo Baby | Altura medida y acceso |
+| Sala o terraza techada con 2.5 m o más | Castillo Baby | Altura medida y acceso |
 | Roof garden descubierto | Castillo Baby o Castillo de Princesas | Reglamento del edificio y altura libre de toldos |
 | Jardín amplio sin ramas bajas | Castillo de Princesas | Altura libre y distancia al contacto |
 | Jardín con bebés y primos grandes | Los dos castillos | Que el espacio dé para ambos |

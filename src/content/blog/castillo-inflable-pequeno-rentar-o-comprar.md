@@ -33,14 +33,14 @@ faqs:
   - question: "¿Un inflable pequeño comprado cabe guardado en un departamento?"
     answer: "Depende del modelo que compres y de cómo se pliegue, por lo que debes verificarlo con su fabricante. Antes de comprar, define un sitio seco, limpio y fuera del paso; no basta con que quepa debajo de una cama. Considera también dónde se guardarán el motor, extensiones y accesorios sin estorbar ni mojarse."
   - question: "¿Puedo usar un castillo inflable pequeño dentro de mi casa?"
-    answer: "Solo si el modelo y el lugar cumplen las condiciones de instalación. Para el Castillo Baby se requieren 3.2 metros de altura libre, una toma de 110 V a menos de 20 metros y un piso plano sin objetos punzantes. Lámparas, ventiladores, vigas y pasillos estrechos deben revisarse antes de programar el montaje."
+    answer: "Solo si el modelo y el lugar cumplen las condiciones de instalación. Para el Castillo Baby se requieren 2.5 metros de altura libre, una toma de 110 V a menos de 20 metros y un piso plano sin objetos punzantes. Lámparas, ventiladores, vigas y pasillos estrechos deben revisarse antes de programar el montaje."
   - question: "¿Qué edad puede usar el Castillo Baby?"
     answer: "El Castillo Baby está destinado a niñas y niños de 1 a 3 años. No se debe convertir en un juego compartido con primos mayores solo porque sea una reunión familiar. Separar el uso por edades, retirar objetos duros y mantener a una persona adulta pendiente ayuda a que el juego sea más ordenado."
   - question: "¿Qué traslado aplica para un inflable pequeño en CDMX?"
     answer: "En Narvarte, Roma, Polanco, Doctores, Santa María la Ribera, Reforma y algunas zonas de Iztapalapa y Xochimilco no hay cargo adicional. En el resto de la ciudad se confirma por colonia; por ejemplo, Iztapalapa y Xochimilco tienen rangos de $100 a $150. Pide tu total con ubicación exacta antes de apartar."
 ---
 
-Para un cumpleaños o una reunión con fecha concreta, conviene rentar un **castillo inflable pequeño para casa**: evitas guardarlo, darle mantenimiento y retirarlo. El [Castillo Baby para niños de 1 a 3 años](/inflables/mini-castillo/) cuesta $1,400 netos por evento, mide 2.5 × 2 × 2 m y va bajo techo con 3.2 m libres. Comprar solo conviene con uso frecuente y lugar de guardado.
+Para un cumpleaños o una reunión con fecha concreta, conviene rentar un **castillo inflable pequeño para casa**: evitas guardarlo, darle mantenimiento y retirarlo. El [Castillo Baby para niños de 1 a 3 años](/inflables/mini-castillo/) cuesta $1,400 netos por evento, mide 2.5 × 2 × 2 m y va bajo techo con 2.5 m libres. Comprar solo conviene con uso frecuente y lugar de guardado.
 
 ![Inflable Castillo Baby instalado en el jardín de una casa en CDMX](/img/inflables/mini-castillo/mini-castillo-jardin-casa.avif "Castillo Baby en el jardín de una casa")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")
@@ -107,7 +107,7 @@ La compra puede convenir si estas respuestas están resueltas antes de pagar, no
 
 ## ¿Qué espacio necesita un castillo inflable pequeño para casa?
 
-El tamaño anunciado del producto es solo el primer filtro. Para el Castillo Baby, el inflable mide 2.5 × 2 × 2 m y la altura libre requerida es de 3.2 m. El área de instalación se confirma al cotizar; no se asume a partir de una sala despejada ni de un patio medido de memoria.
+El tamaño anunciado del producto es solo el primer filtro. Para el Castillo Baby, el inflable mide 2.5 × 2 × 2 m y la altura libre requerida es de 2.5 m. El área de instalación se confirma al cotizar; no se asume a partir de una sala despejada ni de un patio medido de memoria.
 
 En un departamento, mide desde el piso hasta el obstáculo más bajo, no hasta el punto más alto de la losa. Una lámpara colgante, ventilador, viga o toldo puede cambiar por completo la viabilidad. Revisa también el recorrido desde la entrada: el área puede pasar la prueba, pero no el pasillo, el elevador o la escalera.
 
@@ -129,7 +129,7 @@ No es justo ni útil declarar que cualquier castillo comprado es mejor o peor qu
 |---|---|---|
 | ¿Para qué edades está planteado? | De 1 a 3 años | Verifica la indicación específica del fabricante |
 | ¿Qué mide? | 2.5 × 2 × 2 m | Confirma medidas inflado y plegado del modelo elegido |
-| ¿Puede ir bajo techo? | Sí, con 3.2 m de altura libre | Depende de sus indicaciones y de tu techo real |
+| ¿Puede ir bajo techo? | Sí, con 2.5 m de altura libre | Depende de sus indicaciones y de tu techo real |
 | ¿Quién retira y guarda? | El servicio al final del evento | La persona propietaria |
 | ¿Cómo se define el uso simultáneo? | Se confirma al cotizar | Debe seguirse la capacidad que marque el fabricante |
 | ¿Qué se valida antes? | Espacio, acceso y requisitos del evento | Área, conexión, estado del equipo y manual del producto |
@@ -170,7 +170,7 @@ Lo que sí conviene revisar con calma es la logística del edificio, porque un c
 |---|---|---|
 | Elevador o escalera | ¿Se puede subir equipo de proveedor y en qué horario? | El inflable y el motor llegan plegados, pero ocupan espacio en el traslado |
 | Recepción o portería | ¿Hay que registrar al proveedor con nombre y hora? | Evita que el montaje empiece tarde por un trámite en la entrada |
-| Salón o roof garden | ¿Qué altura libre tiene y dónde está el contacto más cercano? | El Castillo Baby pide 3.2 m libres y toma de 110 V a menos de 20 m |
+| Salón o roof garden | ¿Qué altura libre tiene y dónde está el contacto más cercano? | El Castillo Baby pide 2.5 m libres y toma de 110 V a menos de 20 m |
 | Reglamento interno | ¿Hay horario de ruido o de uso de áreas comunes? | Define a qué hora conviene programar el montaje y el retiro |
 
 En Cuauhtémoc, Roma, Doctores, Santa María la Ribera y Reforma no hay cargo de traslado; en Condesa, Juárez o el Centro Histórico se confirma por colonia. Para ver colonias y condiciones, consulta el [servicio de inflables a domicilio en Cuauhtémoc](/cobertura/cuauhtemoc/). En Miguel Hidalgo, Polanco tampoco paga traslado, mientras que Lomas de Chapultepec o Anzures se cotizan según la dirección; la [guía de cobertura para Miguel Hidalgo](/cobertura/miguel-hidalgo/) reúne esos casos.
@@ -179,7 +179,7 @@ Si la fiesta va en la azotea del edificio y no en el salón, hay detalles distin
 
 ## ¿Qué pasa si quieres el inflable solo para un cumpleaños de bebé?
 
-Para un solo cumpleaños, comprar rara vez se justifica solo por evitar una renta, porque el objeto seguirá demandando espacio y atención cuando la fiesta termine. En cambio, puedes concentrarte en confirmar que el Castillo Baby corresponde a la edad, que el área tiene 3.2 m libres y que la ruta de acceso es posible.
+Para un solo cumpleaños, comprar rara vez se justifica solo por evitar una renta, porque el objeto seguirá demandando espacio y atención cuando la fiesta termine. En cambio, puedes concentrarte en confirmar que el Castillo Baby corresponde a la edad, que el área tiene 2.5 m libres y que la ruta de acceso es posible.
 
 También vale la pena decidir cuánto quieres coordinar por separado. Si necesitas un montaje pequeño con mesa y actividad, el [paquete fiesta bebés con Castillo Baby](/servicios/paquetes-de-fiesta/) reúne el inflable, una mesa con cuatro sillitas y pintacaritas para cuatro niños por $2,100 netos. Si ya tienes esas partes resueltas, la renta del inflable solo puede ser suficiente.
 

@@ -26,7 +26,7 @@ faqs:
   - question: "¿Un niño de 2 años puede entrar al Castillo de Princesas?"
     answer: "Sí, el Castillo de Princesas es para niños de 2 a 10 años. Lo importante es organizar turnos por edad para que no brinque al mismo tiempo que niños mucho más grandes, y que una persona adulta supervise la entrada durante todo el evento."
   - question: "¿Cuál es el inflable más pequeño para bebés en CDMX?"
-    answer: "El Castillo Baby, que mide 2.5 × 2 × 2 m y pide 3.2 m de altura libre. Es el modelo compacto del catálogo, pensado para interiores, terrazas y espacios reducidos, y cuesta $1,400 netos por evento con instalación y recolección incluidas."
+    answer: "El Castillo Baby, que mide 2.5 × 2 × 2 m y pide 2.5 m de altura libre. Es el modelo compacto del catálogo, pensado para interiores, terrazas y espacios reducidos, y cuesta $1,400 netos por evento con instalación y recolección incluidas."
   - question: "¿Se pueden rentar dos inflables para la misma fiesta?"
     answer: "Sí. Es lo indicado cuando tu lista mezcla bebés de 1 a 3 años con niños mayores. Cada inflable va separado del otro, con su propia toma de corriente cerca y una persona adulta supervisando su entrada todo el evento."
   - question: "¿El Gusanitos sirve para una fiesta bajo techo?"
@@ -35,13 +35,13 @@ faqs:
     answer: "Depende de con quién brinque. Si sus invitados tienen de 1 a 3 años, el Castillo Baby sigue funcionando; si la mayoría ya pasó los 3, conviene el Gusanitos bajo techo (si la altura libre lo permite) o el Castillo de Princesas en exterior, con turnos por edad."
 ---
 
-El mejor inflable para niños de 1 a 3 años es el [Castillo Baby, el único que empieza al año](/inflables/mini-castillo/): mide 2.5 × 2 × 2 m, es apto para interiores con 3.2 m de altura libre y cuesta $1,400 netos por evento. Si tu hijo ya tiene 2 o 3, también entran el Gusanitos ($1,600, de 2 a 8 años) y el Castillo de Princesas ($1,800, de 2 a 10, solo exterior).
+El mejor inflable para niños de 1 a 3 años es el [Castillo Baby, el único que empieza al año](/inflables/mini-castillo/): mide 2.5 × 2 × 2 m, es apto para interiores con 2.5 m de altura libre y cuesta $1,400 netos por evento. Si tu hijo ya tiene 2 o 3, también entran el Gusanitos ($1,600, de 2 a 8 años) y el Castillo de Princesas ($1,800, de 2 a 10, solo exterior).
 
 **Puntos clave**
 
 - Entre 1 y 2 años solo aplica el Castillo Baby: el rango de edad no se redondea.
 - De 2 a 3 años los tres modelos son válidos; decides por espacio y por quién más va a brincar.
-- Bajo techo solo entran Castillo Baby (3.2 m libres) y Gusanitos (altura a confirmar al cotizar); el Castillo de Princesas es de exterior.
+- Bajo techo solo entran Castillo Baby (2.5 m libres) y Gusanitos (altura a confirmar al cotizar); el Castillo de Princesas es de exterior.
 - Si la lista mezcla bebés con niños de 5 a 10 años, lo indicado son dos inflables separados.
 - El paquete fiesta bebés de $2,100 incluye Castillo Baby, mesa con 4 sillitas y pintacaritas para 4 niños.
 
@@ -63,7 +63,7 @@ En casi todo, salvo en que los tres aceptan niños de 2 años. El Castillo Baby 
 |---|---|---|---|
 | Medidas (largo × ancho × alto) | 2.5 × 2 × 2 m | 5 × 3 × 2.80 m | 5 × 3.30 × 3 m |
 | Edades | 1 a 3 años | 2 a 8 años | 2 a 10 años |
-| Altura libre necesaria | 3.2 m | Se confirma al cotizar | 4.2 m |
+| Altura libre necesaria | 2.5 m | Se confirma al cotizar | 4.2 m |
 | ¿Interiores? | Sí | Sí | No, sólo exterior |
 | Instalación | 15 min | 20 min | 20 min |
 | Precio neto por evento | $1,400 | $1,600 | $1,800 |
@@ -119,7 +119,7 @@ Aquí los tres funcionan. Decides con dos preguntas: dónde es la fiesta y quié
 
 #### Cuando el espacio decide
 
-Bajo techo, sólo el Castillo Baby, con 3.2 m de altura libre, y el Gusanitos, cuya altura se confirma al cotizar. Si tu sala es justa, el Castillo Baby; si tienes un salón amplio, cualquiera de los dos. En exterior, los tres.
+Bajo techo, sólo el Castillo Baby, con 2.5 m de altura libre, y el Gusanitos, cuya altura se confirma al cotizar. Si tu sala es justa, el Castillo Baby; si tienes un salón amplio, cualquiera de los dos. En exterior, los tres.
 
 #### Cuando el grupo decide
 
@@ -143,7 +143,7 @@ No elijas pensando en la fiesta del año siguiente. Cada fiesta se resuelve con 
 
 ## ¿Cuál de los tres modelos cabe en tu casa o salón?
 
-La altura libre descarta antes que el piso. El Castillo Baby pide 3.2 m; el Castillo de Princesas, 4.2 m y sólo en exterior; en el Gusanitos, que mide 2.80 m de alto, se confirma al cotizar. En un departamento típico de la Ciudad de México, con techo de 2.3 a 2.7 m, ninguno se instala adentro. Tu fiesta tendría que moverse a la azotea, al patio o a un salón con más altura.
+La altura libre descarta antes que el piso. El Castillo Baby pide 2.5 m; el Castillo de Princesas, 4.2 m y sólo en exterior; en el Gusanitos, que mide 2.80 m de alto, se confirma al cotizar. En un departamento típico de la Ciudad de México, con techo de 2.3 a 2.7 m, ninguno se instala adentro. Tu fiesta tendría que moverse a la azotea, al patio o a un salón con más altura.
 
 Además de la altura, los tres necesitan lo mismo: superficie plana y despejada, sin vidrio ni objetos punzantes, y una toma de 110 V a menos de 20 m del área. ¿El espacio libre exacto y la capacidad? Se confirman al cotizar.
 
@@ -219,7 +219,7 @@ En elegir por foto y no por edad, y casi todos los demás errores salen de ahí.
 
 - **Elegir por foto y no por edad.** El modelo más vistoso no siempre corresponde a tu festejado; primero la edad, luego el gusto.
 - **Redondear el rango de edad.** Un niño de 1 año no entra a un modelo que empieza a los 2, aunque «casi» los tenga.
-- **Olvidar la altura libre.** En interiores el Castillo Baby pide 3.2 m y en el Gusanitos se confirma al cotizar; el Castillo de Princesas no va bajo techo.
+- **Olvidar la altura libre.** En interiores el Castillo Baby pide 2.5 m y en el Gusanitos se confirma al cotizar; el Castillo de Princesas no va bajo techo.
 - **Un solo inflable para bebés y niños de 9.** Si tu lista mezcla los dos grupos, lo indicado son dos modelos separados.
 - **Dejar la supervisión al aire.** Una persona adulta en la entrada durante todo el evento, con relevos.
 - **Asumir la capacidad.** El número de niños por turno se confirma al cotizar, no se calcula al ojo.

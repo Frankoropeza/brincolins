@@ -179,7 +179,7 @@ Lo práctico es nombrar a dos o tres adultos de la familia que se turnen en la e
 ### ¿Qué inflable para qué edades?
 
 - **Niños de 3 a 12 años, en jardín:** el [inflable Castillo Blanco](/inflables/castillo-blanco/), de 5 × 7 × 4 m, es blanco y se ve bien con la decoración de la boda. Va solo en exterior.
-- **Bebés de 1 a 3 años, en salón o bajo techo:** el [inflable Castillo Baby](/inflables/mini-castillo/), de 2.5 × 2 × 2 m, entra en interiores con 3.2 m de altura libre. Es la opción más económica del catálogo.
+- **Bebés de 1 a 3 años, en salón o bajo techo:** el [inflable Castillo Baby](/inflables/mini-castillo/), de 2.5 × 2 × 2 m, entra en interiores con 2.5 m de altura libre. Es la opción más económica del catálogo.
 
 La guía de [inflables para eventos formales](/blog/inflables-eventos-formales-cdmx/) explica cómo resolver el ruido del motor y qué preguntar al salón antes de reservar.
 

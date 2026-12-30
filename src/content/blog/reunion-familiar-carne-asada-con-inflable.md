@@ -30,9 +30,9 @@ faqs:
   - question: "¿Se puede usar el inflable mientras se come?"
     answer: "Es mejor cerrarlo durante la comida. Los niños comen sentados, la persona que supervisa también come y se evita que entren con comida en la boca o en las manos. Además, ningún alimento ni bebida debe entrar al inflable en ningún momento."
   - question: "¿Qué pasa si llueve el día de la reunión?"
-    answer: "Si la lluvia impide el evento, la fecha se reprograma sin costo. Si empieza a llover durante la reunión, se suspende el uso del inflable hasta que pare y la superficie esté seca. Los modelos aptos para interiores son el Castillo Baby, con 3.2 m de altura libre, y Gusanitos, cuya altura se confirma según el lugar al cotizar, por si tienes un espacio techado amplio."
+    answer: "Si la lluvia impide el evento, la fecha se reprograma sin costo. Si empieza a llover durante la reunión, se suspende el uso del inflable hasta que pare y la superficie esté seca. Los modelos aptos para interiores son el Castillo Baby, con 2.5 m de altura libre, y Gusanitos, cuya altura se confirma según el lugar al cotizar, por si tienes un espacio techado amplio."
   - question: "¿Los adultos pueden subirse al inflable en la reunión?"
-    answer: "Sólo en los tres modelos que lo permiten: Extremo, Barco Pirata y Castillo Blanco, con turnos aparte y sin mezclar con niños pequeños. El número de personas por turno se confirma al cotizar. En los demás modelos, el inflable es sólo para niños."
+    answer: "Sólo en los dos modelos que lo permiten, Extremo y Castillo Blanco, con confirmación al cotizar, turnos aparte y sin mezclar con niños pequeños. El número de personas por turno se confirma al cotizar. En los demás modelos, el inflable es sólo para niños."
 howto:
   name: "Cómo organizar una carne asada familiar con inflable"
   totalTime: "PT1H"
@@ -120,7 +120,7 @@ En una reunión familiar casi nunca hay un grupo homogéneo. Puede haber un beb�
 
 | Si la mayoría de los primos tiene... | Modelo | Precio | Medidas | Altura libre |
 |---|---|---|---|---|
-| 1 a 3 años | Castillo Baby | $1,400 | 2.5 × 2 × 2 m | 3.2 m |
+| 1 a 3 años | Castillo Baby | $1,400 | 2.5 × 2 × 2 m | 2.5 m |
 | 2 a 8 años, edades mezcladas | Gusanitos | $1,600 | 5 × 3 × 2.80 m | Se confirma al cotizar |
 | 3 a 8 años | Dragones Rojos | $1,600 | 5 × 3 × 2.80 m | 4.5 m |
 | 3 a 8 años | Jungla | $1,600 | 5 × 3 × 2.50 m | 4.2 m |
@@ -128,7 +128,7 @@ En una reunión familiar casi nunca hay un grupo homogéneo. Puede haber un beb�
 | 3 a 12 años, jardín amplio | Barco Pirata | $2,300 | 6 × 3.5 × 3.80 m | 5.2 m |
 | 3 a 12 años, con ganas de competir | Extremo | $2,500 | 8 × 4.5 × 3.50 m | 4.5 m |
 
-Para una carne asada típica con primos de 3 a 8 años, el [inflable Dragones Rojos para jardín](/inflables/dragones-rojos/) o cualquiera de los [inflables medianos de $1,600](/inflables/medianos/) cubren bien al grupo en un jardín de casa. Si la reunión es grande y hay muchos de 8 a 12, el [circuito Extremo con doble carril](/inflables/extremo/) convierte la tarde en carreras entre primos y permite turnos aparte para adultos que quieran entrar, ya que es uno de los tres modelos que lo admiten.
+Para una carne asada típica con primos de 3 a 8 años, el [inflable Dragones Rojos para jardín](/inflables/dragones-rojos/) o cualquiera de los [inflables medianos de $1,600](/inflables/medianos/) cubren bien al grupo en un jardín de casa. Si la reunión es grande y hay muchos de 8 a 12, el [circuito Extremo con doble carril](/inflables/extremo/) convierte la tarde en carreras entre primos y permite turnos aparte para adultos que quieran entrar, ya que es uno de los dos modelos que lo admiten; confírmalo al cotizar.
 
 ![Inflable Dragones Rojos instalado sobre lona en el patio de cemento de una casa](/img/inflables/dragones-rojos/dragones-rojos-patio-cochera.avif "Dragones Rojos en un patio de cemento, sobre lona")
 ![Inflable Dragones Rojos instalado en el patio de una escuela para la kermés](/img/inflables/dragones-rojos/dragones-rojos-kermes-escolar.avif "Dragones Rojos en una kermés escolar")

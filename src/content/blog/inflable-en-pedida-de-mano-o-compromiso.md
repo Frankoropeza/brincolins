@@ -148,7 +148,7 @@ La página de [renta de inflables en Polanco, Lomas y Santa Fe](/cobertura/polan
 
 En las pedidas es común que haya sobrinos de todas las edades. El Castillo Blanco es para 3 a 12 años, así que los bebés no deben entrar ahí, ni siquiera con un adulto. Tienes dos caminos:
 
-- **Un segundo espacio para los más chicos.** El [Castillo Baby](/inflables/mini-castillo/) ($1,400) es para 1 a 3 años, mide 2.5 × 2 × 2 m y está marcado como apto para interiores (necesita 3.2 m de altura libre). Puede ir en una terraza techada o en un rincón del salón, separado del castillo grande, con su propio adulto a cargo.
+- **Un segundo espacio para los más chicos.** El [Castillo Baby](/inflables/mini-castillo/) ($1,400) es para 1 a 3 años, mide 2.5 × 2 × 2 m y está marcado como apto para interiores (necesita 2.5 m de altura libre). Puede ir en una terraza techada o en un rincón del salón, separado del castillo grande, con su propio adulto a cargo.
 - **Una zona sin inflable.** Tapetes, juguetes de bloques y una mesita, cerca de donde están los papás. Para bebés de meses suele ser suficiente y no requiere instalación.
 
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")

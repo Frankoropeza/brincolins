@@ -12,7 +12,7 @@ En Benito Juárez la mayoría de las fiestas se hacen en casa, pero "casa" casi 
 
 ### Tipos de espacio y qué modelo encaja
 
-**Departamento sin terraza.** Es el caso más común y el más limitado. Dentro de un departamento con techo estándar casi nunca hay altura suficiente: el Castillo Baby pide 3.2 m de altura libre. Antes de descartarlo, lee nuestra guía de [inflables para departamento y altura de techo](/blog/inflable-para-departamento-altura-techo-cdmx/). Si no da, la alternativa realista es la azotea o el área común.
+**Departamento sin terraza.** Es el caso más común y el más limitado. Dentro de un departamento con techo estándar la altura queda muy justa: el Castillo Baby pide 2.5 m de altura libre. Antes de descartarlo, lee nuestra guía de [inflables para departamento y altura de techo](/blog/inflable-para-departamento-altura-techo-cdmx/). Si no da, la alternativa realista es la azotea o el área común.
 
 **Azotea compartida o roof garden.** Muy frecuente en edificios de Del Valle y Narvarte. Funciona bien con [inflables chicos](/inflables/chicos/) y, si el área es amplia, con un modelo mediano. Revisa barandales, tinacos, tendederos e impermeabilizante; está todo en [qué revisar antes de instalar en azotea](/blog/inflable-en-azotea-que-revisar-cdmx/).
 
@@ -24,7 +24,7 @@ En Benito Juárez la mayoría de las fiestas se hacen en casa, pero "casa" casi 
 
 | Espacio | Lo que más pesa | Punto de partida |
 |---|---|---|
-| Departamento | Altura de techo | Castillo Baby, solo si hay 3.2 m libres |
+| Departamento | Altura de techo | Castillo Baby, solo si hay 2.5 m libres |
 | Azotea | Barandal y obstáculos | Castillo Baby o Gusanitos |
 | Estacionamiento | Mover autos y permiso | Castillo de Princesas o Dragones Rojos |
 | Jardín de casa | Desniveles y árboles | Cualquier mediano o grande que quepa |

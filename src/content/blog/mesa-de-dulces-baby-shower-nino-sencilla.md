@@ -164,7 +164,7 @@ Si van hermanos, primos o hijos de las amigas, una zona infantil con inflable lo
 
 ### ¿Qué inflable según la edad?
 
-- **De 1 a 3 años:** el [inflable Castillo Baby](/inflables/mini-castillo/), de 2.5 × 2 × 2 m, va en interiores con 3.2 m de altura libre. Es el adecuado para bebés y niños que apenas caminan.
+- **De 1 a 3 años:** el [inflable Castillo Baby](/inflables/mini-castillo/), de 2.5 × 2 × 2 m, va en interiores con 2.5 m de altura libre. Es el adecuado para bebés y niños que apenas caminan.
 - **De 2 a 8 años o edades mezcladas:** el [inflable Gusanitos](/inflables/gusanitos/), de 5 × 3 × 2.80 m: entran por un túnel verde, brincan bajo los arcos y bajan por una resbaladilla doble con dos gusanos. Está marcado como apto para interiores; confirma al cotizar la altura libre de tu salón o terraza.
 
 En la guía de [baby shower con inflable para niños invitados](/blog/baby-shower-con-inflable-para-ninos-invitados/) hay más escenarios de espacio y edad.

@@ -33,20 +33,20 @@ faqs:
   - question: "¿Dónde conviene poner el fondo para las fotos si hay un inflable?"
     answer: "Colócalo en una pared o zona distinta al acceso del Castillo Baby. Así puedes hacer las fotos de familia sin detener los turnos de juego ni poner globos, bases, cables o mesas cerca de la entrada. Mantén una franja libre entre el fondo, la mesa de alimentos y el inflable para que un adulto pueda circular y supervisar."
   - question: "¿El Castillo Baby sirve para una fiesta de primer cumpleaños?"
-    answer: "Sí, está diseñado para niñas y niños de 1 a 3 años. Mide 2.5 × 2 × 2 metros, requiere 3.2 metros de altura libre y puede instalarse en interiores si el lugar cumple las condiciones. El espacio, acceso y capacidad se confirman al cotizar; una persona adulta debe supervisar durante el uso."
+    answer: "Sí, está diseñado para niñas y niños de 1 a 3 años. Mide 2.5 × 2 × 2 metros, requiere 2.5 metros de altura libre y puede instalarse en interiores si el lugar cumple las condiciones. El espacio, acceso y capacidad se confirman al cotizar; una persona adulta debe supervisar durante el uso."
   - question: "¿Pueden usar el inflable hermanos mayores durante la fiesta?"
     answer: "No como juego compartido. El rango del Castillo Baby es de 1 a 3 años y mezclarlo con niñas o niños mayores cambia el ritmo y el rebote. Para quienes ya rebasan esa edad, prepara una actividad aparte o consulta un modelo que corresponda a su grupo."
   - question: "¿A qué hora conviene hacer una fiesta de un año?"
     answer: "Entre las 11:00 y las 13:00, después de la siesta de la mañana y antes de la de la tarde. Dos horas de fiesta suelen ser suficientes para un bebé de un año, y conviene partir el pastel a los 45 o 60 minutos, cuando todavía está de buen humor."
 ---
 
-Para un primer cumpleaños con inflable, elige un tema visual sencillo, dos o tres colores y un fondo de fotos separado del área de juego. El Castillo Baby mide 2.5 × 2 × 2 m, es para niñas y niños de 1 a 3 años y puede instalarse bajo techo con 3.2 m de altura libre.
+Para un primer cumpleaños con inflable, elige un tema visual sencillo, dos o tres colores y un fondo de fotos separado del área de juego. El Castillo Baby mide 2.5 × 2 × 2 m, es para niñas y niños de 1 a 3 años y puede instalarse bajo techo con 2.5 m de altura libre.
 
 **Puntos clave**
 
 - Asigna una zona a cada función: fondo de fotos, mesa del pastel y área de juego con la entrada libre.
 - Ocho temas sin licencias funcionan con papel, tela y globos ligeros fuera del perímetro del inflable.
-- Mide el techo antes de decorar: el [Castillo Baby para 1 a 3 años](/inflables/mini-castillo/) pide 3.2 m de altura libre.
+- Mide el techo antes de decorar: el [Castillo Baby para 1 a 3 años](/inflables/mini-castillo/) pide 2.5 m de altura libre.
 - Dos horas de fiesta y pastel a los 45 o 60 minutos: un bebé de un año se cansa antes de lo que parece.
 - Los hermanos mayores no comparten el castillo; prepárales otra actividad.
 
@@ -119,7 +119,7 @@ La misma lógica de horario aparece en la guía de [fiesta de princesas con infl
 
 El Castillo Baby funciona como una estación de juego para el grupo de 1 a 3 años. La decoración debe rodear la fiesta, no colocar a los pequeños entre bases de globos, regalos o mesas. Conserva una franja despejada en la entrada y deja al adulto responsable cerca, con una vista directa hacia el interior.
 
-Su medida es de 2.5 × 2 × 2 m; necesita 3.2 m de altura libre si irá bajo techo, una superficie plana y despejada, y una toma de 110 V a menos de 20 m. Los datos de instalación van antes que el arco de globos: una viga baja, una lámpara o una maceta mal ubicada no se resuelven cambiando el tema.
+Su medida es de 2.5 × 2 × 2 m; necesita 2.5 m de altura libre si irá bajo techo, una superficie plana y despejada, y una toma de 110 V a menos de 20 m. Los datos de instalación van antes que el arco de globos: una viga baja, una lámpara o una maceta mal ubicada no se resuelven cambiando el tema.
 
 Para una reunión de pocos niños, el [paquete fiesta bebés con Castillo Baby](/servicios/paquetes-de-fiesta/) puede simplificar la mesa infantil y la actividad: incluye el inflable, una mesa con cuatro sillitas y pintacaritas para cuatro niños. Confirma al cotizar qué corresponde a tu fecha; la decoración temática sigue siendo una decisión que puedes coordinar a tu gusto.
 
@@ -136,7 +136,7 @@ En ambos casos el traslado se cobra según la zona y, si necesitas factura, se a
 
 ## ¿Cabe el Castillo Baby en un departamento?
 
-Es la duda más común cuando la fiesta de un año se hace en casa, y la respuesta depende sobre todo del techo. El Castillo Baby mide 2 m de alto, pero necesita **3.2 m de altura libre** en toda el área donde se coloca. Muchos departamentos no llegan a esa altura dentro de la sala, así que mide antes de imaginar el montaje.
+Es la duda más común cuando la fiesta de un año se hace en casa, y la respuesta depende sobre todo del techo. El Castillo Baby mide 2 m de alto, pero necesita **2.5 m de altura libre** en toda el área donde se coloca. Muchos departamentos no llegan a esa altura dentro de la sala, así que mide antes de imaginar el montaje.
 
 Revisa en este orden:
 
@@ -194,7 +194,7 @@ Lo que sí rinde: el inflable, comida decente para los adultos, música ambienta
 
 Haz esta revisión la víspera, cuando todavía puedes mover muebles sin prisa. Te permitirá saber qué decoración cabe de verdad y qué vale la pena dejar fuera.
 
-- Mide el techo hasta su punto más bajo si el juego irá bajo cubierta; se requieren 3.2 m libres.
+- Mide el techo hasta su punto más bajo si el juego irá bajo cubierta; se requieren 2.5 m libres.
 - Define el lugar del Castillo Baby antes de llevar mesa, pastel, fondo y regalos.
 - Separa globos, bases, velas, mobiliario y objetos rígidos del perímetro del inflable.
 - Revisa que el contacto de 110 V y el trayecto del cable no queden en un paso de invitados.

@@ -28,19 +28,19 @@ faqs:
   - question: "¿Cuánto cuesta rentar un circuito inflable en CDMX?"
     answer: "El circuito Extremo cuesta $2,500 netos por evento; los brincolines Gusanitos, Dragones Rojos y Jungla cuestan $1,600. Instalación y recolección están incluidas; el traslado se cobra según zona y, si requieres factura, se agrega 16% de IVA. La fecha se aparta con el 50% de anticipo."
   - question: "¿Qué diferencia hay entre el Gusanitos y el Extremo?"
-    answer: "El Extremo es un circuito de obstáculos de 8 × 4.5 × 3.50 m, con muros, túneles, tobogán doble al final y doble carril para competir; su ficha dice de 3 a 12 años, es ideal desde 6, va solo al aire libre y cuesta $2,500. El Gusanitos es un brincolín de 5 × 3 × 2.80 m con túnel de entrada, zona de brinco y resbaladilla doble, para 2 a 8 años, a $1,600, y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar)."
+    answer: "El Extremo es un circuito de obstáculos de 8 × 4.5 × 3.50 m, con muros, túneles, tobogán doble al final y doble carril para competir; es para niños de 3 a 12 años, va solo al aire libre y cuesta $2,500. El Gusanitos es un brincolín de 5 × 3 × 2.80 m con túnel de entrada, zona de brinco y resbaladilla doble, para 2 a 8 años, a $1,600, y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar)."
   - question: "¿Se puede rentar un circuito y un brincolín para la misma fiesta?"
     answer: "Sí. Cada modelo se cotiza por separado y el espacio libre para los dos se confirma al cotizar con tus medidas. Es una buena salida cuando el grupo es grande o las edades están muy repartidas, porque cada niño elige el tipo de juego que prefiere."
   - question: "¿El brincolín Dragones Rojos se puede instalar bajo techo?"
-    answer: "No. Los Dragones Rojos son solo para exterior y piden 4.5 m de altura libre; la Jungla pide 4.2 m y también va al aire libre. Si tu fiesta va bajo techo, el Gusanitos es apto para interiores (la altura del lugar se confirma al cotizar) y el Castillo Baby también, con 3.2 m de altura libre."
+    answer: "No. Los Dragones Rojos son solo para exterior y piden 4.5 m de altura libre; la Jungla pide 4.2 m y también va al aire libre. Si tu fiesta va bajo techo, el Gusanitos es apto para interiores (la altura del lugar se confirma al cotizar) y el Castillo Baby también, con 2.5 m de altura libre."
 ---
 
-Un circuito inflable, como el [circuito Extremo con pista de obstáculos](/inflables/extremo/), se recorre de inicio a fin entre muros y túneles, mide 8 m, es ideal desde 6 años y va solo al aire libre por $2,500. Un brincolín clásico, como Dragones Rojos o Jungla, se brinca en una cámara, es para niños de 3 a 8 años y también va al aire libre por $1,600. En medio está el [inflable Gusanitos con túnel y resbaladilla](/inflables/gusanitos/): entrada por un túnel, brinco y resbaladilla doble, para 2 a 8 años, también a $1,600, y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar).
+Un circuito inflable, como el [circuito Extremo con pista de obstáculos](/inflables/extremo/), se recorre de inicio a fin entre muros y túneles, mide 8 m, es para niños de 3 a 12 años y va solo al aire libre por $2,500. Un brincolín clásico, como Dragones Rojos o Jungla, se brinca en una cámara, es para niños de 3 a 8 años y también va al aire libre por $1,600. En medio está el [inflable Gusanitos con túnel y resbaladilla](/inflables/gusanitos/): entrada por un túnel, brinco y resbaladilla doble, para 2 a 8 años, también a $1,600, y puede ir en interior si la altura libre del lugar lo permite (se confirma al cotizar).
 
 **Puntos clave**
 
 - El circuito reparte a los niños a lo largo de una pista; el brincolín los concentra en una cámara.
-- El circuito Extremo es para niños más grandes (ideal desde 6 años) y pide 8 × 4.5 m al aire libre.
+- El circuito Extremo es para niños de 3 a 12 años y mide 8 × 4.5 m al aire libre.
 - Con niños de 2 años o edades mezcladas de 2 a 8, el Gusanitos, con túnel, brinco y resbaladilla, acomoda mejor al grupo.
 - En el circuito, el adulto vigila la salida de la pista y el tobogán; en el brincolín, la entrada y la cámara.
 - Si el grupo es grande, un circuito y un brincolín juntos reparten a los niños por tipo de juego.
@@ -79,8 +79,8 @@ Esta tabla compara los cinco modelos por tipo, medidas, altura libre, edades y p
 | Gusanitos | Brincolín con túnel de entrada y resbaladilla doble | 5 × 3 × 2.80 m | Se confirma al cotizar | Sí | 2 a 8 años | $1,600 |
 | Dragones Rojos | Brincolín con resbaladilla | 5 × 3 × 2.80 m | 4.5 m | No, solo exterior | 3 a 8 años | $1,600 |
 | Jungla | Brincolín temático de selva | 5 × 3 × 2.50 m | 4.2 m | No, solo exterior | 3 a 8 años | $1,600 |
-| Extremo | Circuito de obstáculos | 8 × 4.5 × 3.50 m | 4.5 m | No, solo exterior | 3 a 12 años (ideal desde 6) | $2,500 |
-| Castillo Baby | Compacto para bebés | 2.5 × 2 × 2 m | 3.2 m | Sí | 1 a 3 años | $1,400 |
+| Extremo | Circuito de obstáculos | 8 × 4.5 × 3.50 m | 4.5 m | No, solo exterior | 3 a 12 años | $2,500 |
+| Castillo Baby | Compacto para bebés | 2.5 × 2 × 2 m | 2.5 m | Sí | 1 a 3 años | $1,400 |
 
 Tres lecturas rápidas para ti. El único circuito del catálogo es el Extremo, y va solo al aire libre: mide 8 m, lleva muros, túneles, tobogán doble al final y doble carril para competencias, y aunque su ficha dice de 3 a 12 años, se disfruta más desde los 6. Bajo techo solo pueden ir el Gusanitos y el Castillo Baby; en el Gusanitos se confirma al cotizar según la altura libre del lugar. Y el Gusanitos es el único de los brincolines medianos que recibe niños desde 2 años.
 
@@ -102,7 +102,7 @@ Esta segunda tabla compara los tres por criterio práctico. La conclusión: el c
 |---|---|---|---|
 | Tipo de juego | Recorrer la pista, trepar muros y cruzar túneles | Entrar por el túnel, brincar y bajar por la resbaladilla | Brincar en una cámara cerrada |
 | Flujo de niños | Arrancan por el inicio y salen por el tobogán, de dos en dos por carril | Entran por el túnel y salen por la resbaladilla | Por turnos, con una zona de entrada |
-| Edades | 3 a 12 años en ficha, ideal desde 6 | 2 a 8 años, buen alcance para edades mezcladas | 3 a 8 años, conviene agrupar por edad |
+| Edades | 3 a 12 años | 2 a 8 años, buen alcance para edades mezcladas | 3 a 8 años, conviene agrupar por edad |
 | Supervisión | Un adulto en el arranque y otro al pie del tobogán | Un adulto en el túnel de entrada y otro al pie de la resbaladilla | Un adulto en la entrada que vea la cámara |
 | Espacio | 8 × 4.5 m, solo exterior, 4.5 m libres | 5 × 3 m, apto para interiores (altura se confirma al cotizar) | 5 × 3 m, solo exterior, 4.2 a 4.5 m libres |
 | Ritmo de la fiesta | Carreras cortas con salida y meta | Recorridos cortos y constantes | Turnos con inicio y fin claros |
@@ -129,7 +129,7 @@ Para edades mezcladas de niños chicos, el que mejor acomoda al grupo es el Gusa
 
 En un brincolín clásico, todos comparten la misma superficie de salto. La diferencia de tamaño entre un niño de 3 y uno de 8 se nota, por eso conviene agrupar por edad, con los chicos primero. En el Gusanitos el grupo se reparte, aunque la regla de no mezclar edades muy distintas en el mismo turno sigue valiendo.
 
-¿Y el circuito? El Extremo cubre de 3 a 12 años en ficha, pero es ideal desde 6: conviene cuando la mayoría son niños de primaria o adolescentes que quieren competir. ¿Tienes primos de 2 a 8 años, hermanos y compañeros de salón? El Gusanitos es el candidato natural. Y si hay bebés de 1 año, ninguno es para ellos: el modelo es el [Castillo Baby para menores de 3 años](/inflables/mini-castillo/).
+¿Y el circuito? El Extremo es para niños de 3 a 12 años: conviene cuando la mayoría va en primaria y quiere competir. ¿Tienes primos de 2 a 8 años, hermanos y compañeros de salón? El Gusanitos es el candidato natural. Y si hay bebés de 1 año, ninguno es para ellos: el modelo es el [Castillo Baby para menores de 3 años](/inflables/mini-castillo/).
 
 Un truco práctico: cuenta cuántos invitados quedan fuera del rango de cada modelo. Si con el brincolín clásico se quedan fuera los de 2 años y con el Gusanitos no queda nadie, ya tienes respuesta. Si casi todos tienen de 6 a 12, el circuito Extremo es el que más los va a retar.
 
@@ -195,7 +195,7 @@ El traslado se calcula por municipio: Coacalco y Tultitlán van de $200 a $300, 
 
 ## ¿Para qué grupo conviene el circuito y para cuál el brincolín?
 
-El circuito conviene a niños más grandes, desde 6 años, que quieren competir al aire libre y con espacio de sobra; el brincolín clásico, a grupos parejos de 3 a 8 años que quieren brincar al aire libre; y el Gusanitos, a grupos mezclados de 2 a 8 años o fiestas bajo techo con altura libre suficiente. No hay un ganador general: hay uno para tu grupo, y con estos datos puedes elegirlo.
+El circuito, para niños de 3 a 12 años, conviene a los que quieren competir al aire libre y con espacio de sobra; el brincolín clásico, a grupos parejos de 3 a 8 años que quieren brincar al aire libre; y el Gusanitos, a grupos mezclados de 2 a 8 años o fiestas bajo techo con altura libre suficiente. No hay un ganador general: hay uno para tu grupo, y con estos datos puedes elegirlo.
 
 ### Cuándo elegir el circuito de obstáculos
 

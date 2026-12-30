@@ -25,7 +25,7 @@ faqs:
   - question: "¿Un brincolín entretiene a los niños toda la fiesta?"
     answer: "Sí, y es su principal ventaja: los niños entran y salen durante todo el evento sin coordinar horarios. Un show dura 1 o 2 horas; el inflable trabaja las 4 a 6 horas de la fiesta, incluidos los ratos muertos antes de la comida y del pastel."
   - question: "¿Qué conviene para un espacio pequeño o departamento?"
-    answer: "Para interiores y espacios reducidos hay dos modelos: el Castillo Baby de 2.5 × 2 × 2 m ($1,400 MXN), que pide 3.2 m de altura libre, y el Gusanitos de 5 × 3 × 2.80 m ($1,600 MXN), cuya altura libre se confirma según el lugar. La instalación en interiores se confirma al cotizar. Si ni así cabe, la alternativa realista es un show o una mesa de actividades."
+    answer: "Para interiores y espacios reducidos hay dos modelos: el Castillo Baby de 2.5 × 2 × 2 m ($1,400 MXN), que pide 2.5 m de altura libre, y el Gusanitos de 5 × 3 × 2.80 m ($1,600 MXN), cuya altura libre se confirma según el lugar. La instalación en interiores se confirma al cotizar. Si ni así cabe, la alternativa realista es un show o una mesa de actividades."
   - question: "¿Se puede combinar inflable con show o payaso?"
     answer: "Es la fórmula más común en fiestas de CDMX. El inflable mantiene a los niños activos toda la tarde y el show concentra la atención una hora alrededor del pastel, así que no compiten entre sí."
   - question: "¿Cuánto cuesta el traslado del inflable en el oriente de la CDMX?"
@@ -34,7 +34,7 @@ faqs:
     answer: "Un área plana y despejada con el espacio que pide el modelo, una toma de 110 V a menos de 20 m y una persona adulta que supervise durante todo el evento. La instalación toma de 15 a 30 minutos y atendemos por WhatsApp de lunes a domingo, de 8:00 a 20:00."
 ---
 
-Si tienes jardín, patio o un techo de más de 3.2 m, el brincolín suele ser la opción con mejor costo por hora: entre $1,400 y $2,600 por un evento de 4 a 6 horas. Un show cubre solo 1 o 2 horas, la cama elástica recibe a pocos niños a la vez y el salón conviene cuando no tienes espacio propio.
+Si tienes jardín, patio o un techo de más de 2.5 m, el brincolín suele ser la opción con mejor costo por hora: entre $1,400 y $2,600 por un evento de 4 a 6 horas. Un show cubre solo 1 o 2 horas, la cama elástica recibe a pocos niños a la vez y el salón conviene cuando no tienes espacio propio.
 
 **Puntos clave**
 
@@ -105,7 +105,7 @@ Si el presupuesto es el límite principal, revisa la guía de [fiesta infantil c
 
 Contesta estas preguntas antes de cotizar cualquier cosa. Te ahorran comparar opciones que no te sirven.
 
-1. **¿Tienes un espacio al aire libre o un techo de más de 3.2 m?** Si no, el inflable queda casi descartado y la decisión es entre show y salón.
+1. **¿Tienes un espacio al aire libre o un techo de más de 2.5 m?** Si no, el inflable queda casi descartado y la decisión es entre show y salón.
 2. **¿Qué edad tiene la mayoría de los niños?** Con menores de 3 años, un show largo los cansa y una cama elástica no es para ellos; el Castillo Baby sí.
 3. **¿Cuántas horas durará la fiesta?** Si son más de dos, un show solo no alcanza. Para repartir los tiempos, revisa [cuántas horas dura la renta y cómo organizar el horario](/blog/horario-fiesta-infantil-cuantas-horas-inflable/).
 4. **¿Quién va a supervisar?** El inflable necesita una persona adulta en la entrada todo el evento. El show y el salón traen su propio personal.
@@ -117,7 +117,7 @@ Contesta estas preguntas antes de cotizar cualquier cosa. Te ahorran comparar op
 - **Patio de cemento o cochera:** se ancla con sacos; revisa que el piso esté parejo y sin desniveles.
 - **Azotea:** posible con modelos compactos si el acceso y el pretil lo permiten; aquí está [qué revisar antes de subir un inflable a la azotea](/blog/inflable-en-azotea-que-revisar-cdmx/).
 - **Área común de unidad habitacional:** pide permiso a la administración antes de apartar fecha.
-- **Departamento:** solo Castillo Baby o Gusanitos, con la altura libre que pide cada uno (3.2 m el Castillo Baby; la del Gusanitos se confirma según la altura del lugar al cotizar).
+- **Departamento:** solo Castillo Baby o Gusanitos, con la altura libre que pide cada uno (2.5 m el Castillo Baby; la del Gusanitos se confirma según la altura del lugar al cotizar).
 
 ## Fiestas en el oriente de la ciudad: qué opción rinde más
 

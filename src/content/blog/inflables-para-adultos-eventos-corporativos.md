@@ -21,7 +21,7 @@ faqs:
   - question: "¿Qué inflables tiene BRINCOLINS para un evento corporativo?"
     answer: "El catálogo son 8 modelos: Castillo Baby, Dragones Rojos, Castillo de Princesas, Jungla, Gusanitos, Castillo Blanco, Barco Pirata y Extremo. Para eventos de empresa el más solicitado es el Extremo ($2,500 MXN), un circuito de obstáculos de doble carril para 3 a 12 años. En un family day lo habitual es combinarlo con un modelo para los más pequeños."
   - question: "¿Los colaboradores adultos pueden usar los inflables?"
-    answer: "Solo en tres modelos: el Circuito Extremo, el Barco Pirata y el Castillo Blanco, hechos con lona reforzada para peso y altura de adolescente o adulto. El resto del catálogo es infantil. Si en tu evento van a participar adultos, avísanos al cotizar para asignar el modelo y organizar turnos separados de los niños."
+    answer: "Solo en dos modelos, el Circuito Extremo y el Castillo Blanco, y se confirma al cotizar según tu grupo. El resto del catálogo es infantil. Si en tu evento van a participar adultos, avísanos al cotizar para asignar el modelo y organizar turnos separados de los niños."
   - question: "¿Cuánto cuesta rentar inflables para un evento de empresa en CDMX?"
     answer: "El precio es por inflable y va de $1,400 a $2,600 MXN por evento de 4 a 6 horas, con instalación, sanitización y recolección incluidas. El traslado se cobra según la zona. Si rentas dos o más inflables, manda el número de niños y las medidas del espacio por WhatsApp para armar la cotización."
   - question: "¿Emiten factura para eventos corporativos?"
@@ -37,7 +37,7 @@ Los inflables para eventos corporativos funcionan como zona para los hijos de lo
 
 **Puntos clave**
 
-- Solo el Extremo, el Barco Pirata y el Castillo Blanco admiten adultos; el resto del catálogo es infantil y los adultos arbitran desde fuera.
+- Solo el Extremo y el Castillo Blanco admiten adultos, con confirmación al cotizar; el resto del catálogo es infantil y los adultos arbitran desde fuera.
 - Un family day típico combina el Extremo con un modelo para los más pequeños.
 - Cada inflable necesita una toma de 110 V a menos de 20 m y su propio contacto.
 - El alta de proveedor, la orden de compra y el anticipo del 50% se resuelven antes de la fecha.
@@ -203,7 +203,7 @@ Los inflables están diseñados para niños, así que en un evento de empresa la
 - Anclaje con estacas o contrapesos según la superficie.
 - Supervisión de una persona adulta durante todo el uso.
 - Turnos por edades: no mezclar a los más pequeños con los grandes en el mismo inflable.
-- Ningún adulto dentro del inflable, aunque sea "solo para la foto".
+- Ningún adulto dentro del inflable mientras hay niños, aunque sea "solo para la foto".
 
 ## ¿Cómo cambia la logística en corporativos y parques industriales?
 

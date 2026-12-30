@@ -62,7 +62,7 @@ export const INFLABLES: Inflable[] = [
     priceNumber: 1400,
     size:        "2.5×2×2m",
     spaceRequired:   "Se confirma al cotizar",
-    heightClearance: "3.2 m",
+    heightClearance: "2.5 m",
     indoor:      true,
     ages:        "1 a 3 años",
     capacity:    "Se confirma al cotizar",
@@ -107,8 +107,8 @@ export const INFLABLES: Inflable[] = [
     ages:        "2 a 10 años",
     capacity:    "Se confirma al cotizar",
     installTime: "20 minutos",
-    image:       "/img/inflables/castillo-princesas.avif",
-    description: "El Castillo de Princesas es el inflable favorito para fiestas temáticas. Diseño en rosa y azul turquesa con torres decorativas, resbaladilla y mallas de seguridad.",
+    image:       "/img/inflables/castillo-princesas-resbaladilla-al-frente.avif",
+    description: "El Castillo de Princesas es el inflable favorito para fiestas temáticas. Torres azul turquesa con punta rosa, rampa de entrada, resbaladilla ancha y mallas de seguridad.",
     category:    "mediano",
     active:      true,
     gallery: [
@@ -225,7 +225,7 @@ export const INFLABLES: Inflable[] = [
     capacity:    "Se confirma al cotizar",
     installTime: "30 minutos",
     image:       "/img/inflables/extremo.avif",
-    description: "El circuito Extremo es el inflable de carreras del catálogo. Con 8 metros de largo, pista de obstáculos, tobogán doble y doble carril para competencias. Ideal para eventos corporativos, kermeses y adolescentes.",
+    description: "El circuito Extremo es el inflable de carreras del catálogo. Con 8 metros de largo, pista de obstáculos, tobogán doble y doble carril para competencias. Ideal para eventos corporativos y kermeses.",
     category:    "grande",
     active:      true,
     gallery: [

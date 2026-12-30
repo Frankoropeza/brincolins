@@ -34,7 +34,7 @@ faqs:
   - question: "¿Se puede hacer una fiesta ninja en un lugar cerrado?"
     answer: "Las estaciones de entrenamiento sí pueden ir bajo techo, pero el Extremo no: es sólo para exterior y necesita 4.5 m de altura libre. Lo práctico es poner las estaciones donde tengas techo y el circuito en el jardín, el patio, la explanada o la cancha."
   - question: "¿Los papás pueden hacer el circuito ninja con los niños?"
-    answer: "Con los niños no, pero sí en su propio turno. El Extremo admite adultos, igual que el Barco Pirata y el Castillo Blanco, siempre sin mezclarlos con los niños para evitar choques por diferencia de peso. Mientras corren los pequeños ninjas, los papás son los senseis: dan la salida, cronometran, cuidan la fila y entregan las cintas."
+    answer: "Con los niños no. En su propio turno se confirma al cotizar: el Extremo admite adultos, igual que el Castillo Blanco, siempre sin mezclarlos con los niños para evitar choques por diferencia de peso. Mientras corren los pequeños ninjas, los papás son los senseis: dan la salida, cronometran, cuidan la fila y entregan las cintas."
 ---
 
 Una fiesta ninja se arma como un entrenamiento: cuatro estaciones (equilibrio, puntería, sigilo y agilidad), una cinta de color por cada estación superada y una prueba final en un circuito de obstáculos inflable. Funciona de 3 a 12 años si separas los turnos por edad, y se cierra con diplomas y la entrega de la cinta negra.

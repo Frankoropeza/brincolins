@@ -24,11 +24,11 @@ tags:
   - "castillo baby"
 faqs:
   - question: "¿Qué inflable conviene para un baby shower con niños pequeños?"
-    answer: "Si los niños invitados tienen de 1 a 3 años, el Castillo Baby es el modelo adecuado: mide 2.5 × 2 × 2 m, entra en interiores con 3.2 m de altura libre y cuesta $1,400 netos por evento. Para niños de 3 a 12 años, el Castillo Blanco combina mejor con una decoración neutra."
+    answer: "Si los niños invitados tienen de 1 a 3 años, el Castillo Baby es el modelo adecuado: mide 2.5 × 2 × 2 m, entra en interiores con 2.5 m de altura libre y cuesta $1,400 netos por evento. Para niños de 3 a 12 años, el Castillo Blanco combina mejor con una decoración neutra."
   - question: "¿Cuánto cuesta un área infantil con inflable para un baby shower?"
     answer: "El Castillo Baby cuesta $1,400 y el Castillo Blanco $2,600, netos por evento con instalación y recolección incluidas. El paquete fiesta bebés cuesta $2,100 e incluye Castillo Baby, mesa con 4 sillitas y pintacaritas para 4 niños. El traslado se cobra según zona y con factura se agrega 16% de IVA."
   - question: "¿Se puede poner un inflable en un baby shower dentro de casa?"
-    answer: "Sí, si es el Castillo Baby. Se instala en interiores con 3.2 m de altura libre, una superficie plana y despejada y una toma de 110 V a menos de 20 m. El Castillo Blanco no, porque se instala solo en exterior, a cielo abierto y con 4.7 m de altura libre."
+    answer: "Sí, si es el Castillo Baby. Se instala en interiores con 2.5 m de altura libre, una superficie plana y despejada y una toma de 110 V a menos de 20 m. El Castillo Blanco no, porque se instala solo en exterior, a cielo abierto y con 4.7 m de altura libre."
   - question: "¿El traslado a Polanco tiene costo para un baby shower?"
     answer: "No. Polanco está entre las zonas con entrega sin cargo adicional, junto con Roma, Narvarte, Doctores, Santa María la Ribera, Reforma y algunas zonas de Iztapalapa y Xochimilco. En Lomas, Santa Fe y el resto de las zonas, el traslado se confirma al cotizar según la colonia."
   - question: "¿Los niños pueden usar el inflable mientras se abren los regalos?"
@@ -114,7 +114,7 @@ La misma lógica de ubicación, ruido y supervisión que se usa en la zona infan
 
 ## ¿Qué opciones hay si el baby shower es en departamento o espacio cerrado?
 
-El Castillo Baby es tu opción. Entra en interiores con 3.2 m de altura libre, cabe en una sala despejada y es para niños de 1 a 3 años. El Castillo Blanco queda fuera, porque se instala solo en exterior. Mide antes de cotizar y te ahorras sorpresas.
+El Castillo Baby es tu opción. Entra en interiores con 2.5 m de altura libre, cabe en una sala despejada y es para niños de 1 a 3 años. El Castillo Blanco queda fuera, porque se instala solo en exterior. Mide antes de cotizar y te ahorras sorpresas.
 
 Imagina un departamento con sala amplia y techo alto. Mueves la mesa de centro, despejas un rincón y ahí va el castillo pequeño. Listo. Necesitas una toma de 110 V a menos de 20 m y piso plano, sin vidrio ni objetos punzantes.
 
@@ -186,7 +186,7 @@ Si vienen varios niños de 1 a 6 años, el [mobiliario infantil a juego](/servic
 
 Espacio, corriente, supervisión y reglas. Si tienes esos cuatro puntos claros una semana antes, el día solo te toca disfrutar. Revisa esta lista con quien te ayude a organizar y corrige lo que falte.
 
-- **Espacio medido.** El Castillo Blanco necesita cielo abierto y 4.7 m de altura libre; el Castillo Baby, 3.2 m.
+- **Espacio medido.** El Castillo Blanco necesita cielo abierto y 4.7 m de altura libre; el Castillo Baby, 2.5 m.
 - **Toma de 110 V a menos de 20 m.** Sin ella, el inflable no se puede colocar donde querías.
 - **Superficie plana y despejada.** Sin vidrio ni objetos punzantes, para que nadie se lastime.
 - **Persona supervisora con nombre.** Una por castillo, durante todo el evento, distinta a ti.
@@ -216,7 +216,7 @@ Muchos baby showers del poniente se hacen en casas con jardín o terraza, o en e
 | Tipo de espacio | Qué revisar | Modelo que suele funcionar |
 |---|---|---|
 | Jardín a cielo abierto | Pasto parejo, sin ramas bajas | Castillo Blanco (4.7 m de altura libre) |
-| Terraza techada o con pérgola | Altura real bajo la pérgola | Castillo Baby (3.2 m de altura libre) |
+| Terraza techada o con pérgola | Altura real bajo la pérgola | Castillo Baby (2.5 m de altura libre) |
 | Salón de usos múltiples | Reglamento y horario del fraccionamiento | Castillo Baby |
 | Departamento | Sala despejada y toma de 110 V | Castillo Baby o paquete fiesta bebés |
 

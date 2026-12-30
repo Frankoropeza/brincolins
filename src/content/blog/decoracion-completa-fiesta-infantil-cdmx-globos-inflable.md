@@ -183,7 +183,7 @@ La misma decoración no funciona igual en todos lados. Antes de cotizar globos y
 
 ### Departamentos y terrazas en Miguel Hidalgo
 
-En colonias como Polanco, Anzures o Lomas de Chapultepec muchas fiestas se hacen en salones de edificio, terrazas o roof gardens. Ahí el primer dato es la altura libre: el Castillo Baby pide 3.2 m y se instala en interiores; los modelos grandes como el Castillo Blanco piden 4.7 m. Si vas a subir el inflable a una azotea, lee antes [qué revisar para instalar un inflable en azotea](/blog/inflable-en-azotea-que-revisar-cdmx/). Las colonias con entrega están en [la cobertura de Miguel Hidalgo](/cobertura/miguel-hidalgo/).
+En colonias como Polanco, Anzures o Lomas de Chapultepec muchas fiestas se hacen en salones de edificio, terrazas o roof gardens. Ahí el primer dato es la altura libre: el Castillo Baby pide 2.5 m y se instala en interiores; los modelos grandes como el Castillo Blanco piden 4.7 m. Si vas a subir el inflable a una azotea, lee antes [qué revisar para instalar un inflable en azotea](/blog/inflable-en-azotea-que-revisar-cdmx/). Las colonias con entrega están en [la cobertura de Miguel Hidalgo](/cobertura/miguel-hidalgo/).
 
 ### Jardines en Cuajimalpa y Huixquilucan
 

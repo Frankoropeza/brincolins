@@ -22,7 +22,7 @@ tags:
   - "gusanitos"
 faqs:
   - question: "¿Qué inflable se puede poner dentro de una casa?"
-    answer: "Sólo dos modelos del catálogo pueden ir en interiores: el Gusanitos, para niños de 2 a 8 años y según la altura libre del lugar, y el Castillo Baby, para niños de 1 a 3 años. El Castillo Baby pide 3.2 m de altura libre en toda el área de instalación; en el Gusanitos se confirma según la altura del lugar al cotizar. Los otros seis modelos se instalan únicamente al aire libre."
+    answer: "Sólo dos modelos del catálogo pueden ir en interiores: el Gusanitos, para niños de 2 a 8 años y según la altura libre del lugar, y el Castillo Baby, para niños de 1 a 3 años. El Castillo Baby pide 2.5 m de altura libre en toda el área de instalación; en el Gusanitos se confirma según la altura del lugar al cotizar. Los otros seis modelos se instalan únicamente al aire libre."
   - question: "¿Se puede instalar un inflable dentro de una carpa?"
     answer: "Sí, siempre que la carpa deje la altura libre del modelo en las orillas y bajo los travesaños, no sólo en el pico central. La carpa se renta con otro proveedor; pídele esa medida y compártela al cotizar para confirmar que el inflable entra sin rozar la lona."
   - question: "¿Cuándo es la temporada de lluvias en la Ciudad de México?"
@@ -35,11 +35,11 @@ faqs:
     answer: "Sí, cuando el espacio lo permite. El Gusanitos (según la altura libre) y el Castillo Baby son los dos que pueden ir en interiores, así que pueden compartir techo y cubrir juntos de 1 a 8 años. La altura y el espacio libre que necesita cada uno se confirman al cotizar con tus medidas."
 ---
 
-Para la temporada de lluvias en CDMX, el inflable bajo techo indicado es el Gusanitos (2 a 8 años, $1,600, si la altura libre alcanza) o el Castillo Baby (1 a 3 años, $1,400). Los dos piden una toma de 110 V a menos de 20 m y piso plano; el Castillo Baby necesita 3.2 m de altura libre medidos en el punto más bajo del techo, y en el Gusanitos la altura se confirma según el lugar al cotizar. Los otros seis modelos son solo para exterior.
+Para la temporada de lluvias en CDMX, el inflable bajo techo indicado es el Gusanitos (2 a 8 años, $1,600, si la altura libre alcanza) o el Castillo Baby (1 a 3 años, $1,400). Los dos piden una toma de 110 V a menos de 20 m y piso plano; el Castillo Baby necesita 2.5 m de altura libre medidos en el punto más bajo del techo, y en el Gusanitos la altura se confirma según el lugar al cotizar. Los otros seis modelos son solo para exterior.
 
 **Puntos clave**
 
-- Solo el Gusanitos y el Castillo Baby se instalan bajo techo; el Castillo Baby pide 3.2 m de altura libre y en el Gusanitos se confirma al cotizar.
+- Solo el Gusanitos y el Castillo Baby se instalan bajo techo; el Castillo Baby pide 2.5 m de altura libre y en el Gusanitos se confirma al cotizar.
 - La altura se mide debajo de vigas, candiles y travesaños, no en el centro del cuarto.
 - Terraza, carpa, garage o salón funcionan si cumplen altura, piso parejo y corriente cerca.
 - Si llueve con un modelo de exterior instalado: niños fuera, motor apagado si truena y lona seca antes de reabrir.
@@ -57,13 +57,13 @@ El problema no es sólo mojarse. Un inflable de exterior con lluvia se pone resb
 
 ## ¿Qué inflable bajo techo puedes rentar y cuál descartar?
 
-Puedes rentar dos modelos bajo techo: el Gusanitos, si la altura libre del lugar lo permite, y el Castillo Baby. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos, la altura se confirma según tu espacio al cotizar. Los otros seis son sólo para exterior, aunque algunos parezcan bajos. Lo que manda es la altura libre que pide cada modelo y la indicación del catálogo, no sólo su alto.
+Puedes rentar dos modelos bajo techo: el Gusanitos, si la altura libre del lugar lo permite, y el Castillo Baby. El Castillo Baby pide 2.5 m de altura libre; en el Gusanitos, la altura se confirma según tu espacio al cotizar. Los otros seis son sólo para exterior, aunque algunos parezcan bajos. Lo que manda es la altura libre que pide cada modelo y la indicación del catálogo, no sólo su alto.
 
-Esta tabla compara los ocho modelos por medidas, altura libre y uso en interiores. La conclusión práctica: si tu techo no da 3.2 m libres, el Castillo Baby no entra, y para el Gusanitos la altura se confirma según tu espacio al cotizar.
+Esta tabla compara los ocho modelos por medidas, altura libre y uso en interiores. La conclusión práctica: si tu techo no da 2.5 m libres, el Castillo Baby no entra, y para el Gusanitos la altura se confirma según tu espacio al cotizar.
 
 | Modelo | Medidas (largo × ancho × alto) | Altura libre necesaria | ¿Interiores? | Edades | Precio neto |
 |---|---|---|---|---|---|
-| Castillo Baby | 2.5 × 2 × 2 m | 3.2 m | Sí | 1 a 3 años | $1,400 |
+| Castillo Baby | 2.5 × 2 × 2 m | 2.5 m | Sí | 1 a 3 años | $1,400 |
 | Gusanitos | 5 × 3 × 2.80 m | Se confirma al cotizar | Sí | 2 a 8 años | $1,600 |
 | Jungla | 5 × 3 × 2.50 m | 4.2 m | No, sólo exterior | 3 a 8 años | $1,600 |
 | Dragones Rojos | 5 × 3 × 2.80 m | 4.5 m | No, sólo exterior | 3 a 8 años | $1,600 |
@@ -85,7 +85,7 @@ También funciona con grupos de edades mezcladas, que es justo lo que junta una 
 
 ### Castillo Baby: el plan para bebés y espacios chicos
 
-Si la fiesta es de bebés o tu espacio techado es reducido, mira el [Castillo Baby, de 1 a 3 años](/inflables/mini-castillo/). Mide 2.5 × 2 × 2 m, pide 3.2 m de altura libre, se instala en 15 minutos y cuesta $1,400. Es compacto y está pensado para interiores, terrazas y espacios reducidos.
+Si la fiesta es de bebés o tu espacio techado es reducido, mira el [Castillo Baby, de 1 a 3 años](/inflables/mini-castillo/). Mide 2.5 × 2 × 2 m, pide 2.5 m de altura libre, se instala en 15 minutos y cuesta $1,400. Es compacto y está pensado para interiores, terrazas y espacios reducidos.
 
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")
@@ -94,7 +94,7 @@ Los dos pueden compartir techo. Así cubres de 1 a 8 años y nadie se queda mira
 
 ## ¿Cuánta altura libre necesita un inflable para interiores?
 
-El Castillo Baby necesita 3.2 m de altura libre, medidos en el punto más bajo del techo sobre toda el área donde va el inflable; en el Gusanitos, la altura se confirma según tu espacio al cotizar. Dentro de una casa, el error típico no está en el piso: está arriba, en la viga que nadie vio.
+El Castillo Baby necesita 2.5 m de altura libre, medidos en el punto más bajo del techo sobre toda el área donde va el inflable; en el Gusanitos, la altura se confirma según tu espacio al cotizar. Dentro de una casa, el error típico no está en el piso: está arriba, en la viga que nadie vio.
 
 No basta con medir el centro del cuarto, porque la viga, el candil o el ventilador que cuelga en una esquina es lo que de verdad decide si el inflable cabe ahí o si hay que buscar otro lugar. Mide con cinta, no al ojo. Anota cada dato y mándalo con una foto cuando cotices. Te toma cinco minutos. Te ahorra un mal rato.
 
@@ -102,7 +102,7 @@ No basta con medir el centro del cuarto, porque la viga, el candil o el ventilad
 
 #### Vigas, trabes y lámparas colgantes
 
-Una viga que cruza a 3 m descarta la instalación, aunque el resto del techo esté más alto. Lo mismo pasa con candiles, ductos y ventiladores de techo. Mide debajo de cada uno.
+Una viga que cruza a 2.4 m descarta la instalación, aunque el resto del techo esté más alto. Lo mismo pasa con candiles, ductos y ventiladores de techo. Mide debajo de cada uno.
 
 #### Techos inclinados, lonas y toldos
 
@@ -137,7 +137,7 @@ Con carpa sobre pasto, el terreno debe estar parejo y sin charcos. Para preparar
 
 ### Garage o cochera
 
-Es de los espacios más prácticos: concreto plano y contacto cerca. Saca los coches desde la víspera y barre a fondo. Mide el techo, porque muchas cocheras son bajas. ¿Tu garage da menos de 3.2 m? Entonces no entra el Castillo Baby; para el Gusanitos, mándanos la medida y lo confirmamos al cotizar.
+Es de los espacios más prácticos: concreto plano y contacto cerca. Saca los coches desde la víspera y barre a fondo. Mide el techo, porque muchas cocheras son bajas. ¿Tu garage da menos de 2.5 m? Entonces no entra el Castillo Baby; para el Gusanitos, mándanos la medida y lo confirmamos al cotizar.
 
 ### Salón de fiestas
 

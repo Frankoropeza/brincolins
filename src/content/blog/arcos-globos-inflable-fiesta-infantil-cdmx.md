@@ -26,7 +26,7 @@ faqs:
   - question: "¿Los globos de látex se dañan si están cerca del inflable encendido?"
     answer: "No, si se instalan correctamente. El motor soplador genera algo de calor, pero no lo suficiente para afectar globos colocados a una distancia normal. Lo que sí debe evitarse es pegar globos sobre la superficie del inflable mientras los niños juegan."
   - question: "¿Puedo poner guirnaldas de globos colgadas encima del inflable en un salón?"
-    answer: "Solo si sobra altura. Cada modelo pide una altura libre mínima (por ejemplo, 3.2 m el Castillo Baby y 4.2 m el Castillo de Princesas) y lo que cuelgue del techo resta espacio. Si el techo queda justo, cuelga las guirnaldas sobre las mesas de adultos."
+    answer: "Solo si sobra altura. Cada modelo pide una altura libre mínima (por ejemplo, 2.5 m el Castillo Baby y 4.2 m el Castillo de Princesas) y lo que cuelgue del techo resta espacio. Si el techo queda justo, cuelga las guirnaldas sobre las mesas de adultos."
   - question: "¿Qué inflable combina mejor con un arco pequeño en un patio angosto?"
     answer: "Los compactos: Castillo Baby (2.5 × 2 m, de 1 a 3 años) o Gusanitos (5 × 3 m, de 2 a 8 años). Así el arco puede ir en la puerta sin estorbar la salida del inflable. El espacio exacto se confirma al cotizar."
 ---
@@ -143,7 +143,7 @@ En salón, cochera techada o terraza con lona, el límite es el techo. Cada infl
 
 | Inflable | Alto del inflable | Altura libre requerida |
 |---|---|---|
-| Castillo Baby | 2 m | 3.2 m |
+| Castillo Baby | 2 m | 2.5 m |
 | Gusanitos | 2.80 m | Se confirma al cotizar |
 | Castillo de Princesas | 3 m | 4.2 m |
 | Castillo Blanco | 4 m | 4.7 m |

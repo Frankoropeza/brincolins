@@ -27,7 +27,7 @@ faqs:
   - question: "¿Pueden coordinar la instalación con mi wedding planner?"
     answer: "Sí. Podemos hablar directamente con el organizador o con el coordinador del venue para acordar ventana de montaje, ubicación y hora de retiro. Comparte su contacto al cotizar para que los tiempos queden claros desde el principio."
   - question: "¿El inflable puede instalarse dentro de un salón de hotel?"
-    answer: "Solo el Castillo Baby, de los tres modelos recomendados para eventos formales, es apto para interiores, y pide 3.2 m de altura libre hasta el candil más bajo. El Castillo Blanco y el Castillo de Princesas son solo para exterior, así que necesitan jardín o terraza descubierta."
+    answer: "Solo el Castillo Baby, de los tres modelos recomendados para eventos formales, es apto para interiores, y pide 2.5 m de altura libre hasta el candil más bajo. El Castillo Blanco y el Castillo de Princesas son solo para exterior, así que necesitan jardín o terraza descubierta."
   - question: "¿Qué pasa si llueve durante mi evento al aire libre?"
     answer: "El inflable no se usa mojado ni con tormenta eléctrica: si empieza a llover, se saca a los niños y se pausa la zona. Si la lluvia impide el evento, la renta se reprograma sin costo a otra fecha disponible. En temporada de lluvias conviene tener un espacio techado como plan B."
 ---
@@ -43,7 +43,7 @@ Sí puedes incluir un inflable en una boda, unos XV años o un bautizo sin rompe
 - La ubicación ideal es visible pero lateral, lejos de la ceremonia, la mesa principal y la pista.
 - El motor trabaja todo el evento, así que el ruido se resuelve con distancia y horario.
 - La supervisión es del anfitrión: una cuidadora contratada o un rol asignado por escrito.
-- Bajo techo solo entra el Castillo Baby, con 3.2 m libres; el Castillo Blanco es de exterior.
+- Bajo techo solo entra el Castillo Baby, con 2.5 m libres; el Castillo Blanco es de exterior.
 
 ## ¿Por qué un inflable sí puede funcionar en un evento elegante?
 
@@ -90,7 +90,7 @@ Si tu evento tiene una **temática de cuento de hadas** o de realeza, el [Castil
 
 ### Castillo Baby: para espacios reducidos y bebés
 
-Cuando el venue es compacto o los invitados más chicos tienen entre 1 y 3 años, el [Castillo Baby para niños de 1 a 3 años](/inflables/mini-castillo/) es la opción correcta: 2.5 × 2 × 2 m y **$1,400 MXN**. Es apto para interiores con 3.2 m de altura libre.
+Cuando el venue es compacto o los invitados más chicos tienen entre 1 y 3 años, el [Castillo Baby para niños de 1 a 3 años](/inflables/mini-castillo/) es la opción correcta: 2.5 × 2 × 2 m y **$1,400 MXN**. Es apto para interiores con 2.5 m de altura libre.
 
 > **Recomendación:** si no sabes qué modelo elegir, envíanos por WhatsApp fotos de tu venue y cuéntanos el tipo de evento. Te orientamos antes de que pagues nada.
 
@@ -169,9 +169,9 @@ En un evento formal el lugar decide antes que la estética. Un salón de hotel t
 |---|---|---|---|---|
 | Castillo Blanco | 5 × 7 × 4 m | 4.7 m | No, solo exterior | 3 a 12 años |
 | Castillo de Princesas | 5 × 3.30 × 3 m | 4.2 m | No, solo exterior | 2 a 10 años |
-| Castillo Baby | 2.5 × 2 × 2 m | 3.2 m | Sí | 1 a 3 años |
+| Castillo Baby | 2.5 × 2 × 2 m | 2.5 m | Sí | 1 a 3 años |
 
-La lectura práctica: si la recepción es en un salón cerrado, el Castillo Blanco no es opción aunque el techo se vea alto. Para un salón de hotel la alternativa es el Castillo Baby, siempre que haya 3.2 m libres hasta el candil más bajo y el hotel permita el montaje. Si prefieres el Castillo Blanco, pregunta si hay terraza o jardín descubierto cerca del salón.
+La lectura práctica: si la recepción es en un salón cerrado, el Castillo Blanco no es opción aunque el techo se vea alto. Para un salón de hotel la alternativa es el Castillo Baby, siempre que haya 2.5 m libres hasta el candil más bajo y el hotel permita el montaje. Si prefieres el Castillo Blanco, pregunta si hay terraza o jardín descubierto cerca del salón.
 
 ### ¿Qué conviene preguntar al lugar del evento?
 

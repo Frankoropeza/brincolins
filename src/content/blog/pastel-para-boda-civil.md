@@ -154,7 +154,7 @@ En una boda civil suele haber pocos niños, pero los que hay se aburren en una c
 **Quién lo usa.**
 
 - El [inflable Castillo Blanco](/inflables/castillo-blanco/) mide 5 × 7 × 4 m y es para niños de 3 a 12 años. Su diseño blanco se integra con la decoración de una boda. Va solo en exterior: necesita jardín y 4.7 m de altura libre.
-- El [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y es para niños de 1 a 3 años. Se puede instalar en interiores, terrazas o salones con al menos 3.2 m de altura libre, así que es la opción si la boda es en una terraza techada o en un salón privado que lo permita.
+- El [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y es para niños de 1 a 3 años. Se puede instalar en interiores, terrazas o salones con al menos 2.5 m de altura libre, así que es la opción si la boda es en una terraza techada o en un salón privado que lo permita.
 
 **Corriente.** El motor del inflable necesita un contacto de 110 V a menos de 20 m; el stand con iluminación necesita el suyo. No compartan una extensión delgada.
 

@@ -27,7 +27,7 @@ Tlalnepantla tiene muchas unidades habitacionales con edificios de departamentos
 1. **¿De dónde sale la corriente?** Si no hay contacto en el área común, la extensión tiene que bajar desde un departamento de planta baja. El máximo es 20 m.
 2. **¿Por dónde pasa el equipo?** Si la explanada queda detrás de los edificios, dinos cuántos metros y escalones hay desde donde se estaciona la camioneta.
 
-Para departamentos sin área común, la opción es interior: el [Castillo Baby](/inflables/mini-castillo/) cabe con 3.2 m de altura libre y es para niños de 1 a 3 años.
+Para departamentos sin área común, la opción es interior: el [Castillo Baby](/inflables/mini-castillo/) cabe con 2.5 m de altura libre y es para niños de 1 a 3 años.
 
 ### Zona industrial y eventos de empresa
 

@@ -90,7 +90,7 @@ Pide al menos dos cotizaciones de decoración, comida, pastel y recuerditos, y a
 
 La última columna es la que más mueve el total. Una decoración de globos y mantel cuesta muy distinto a una mesa temática completa. Decide primero el nivel. Luego cotiza. Al revés terminas pagando de más.
 
-![Castillo de Princesas rosa y turquesa con resbaladilla, partida fija al calcular cuánto cuesta una fiesta de princesas](/img/inflables/castillo-princesas.avif)
+![Castillo de Princesas de torres turquesa con resbaladilla, partida fija al calcular cuánto cuesta una fiesta de princesas](/img/inflables/castillo-princesas-resbaladilla-al-frente.avif)
 ![Inflable Castillo de Princesas instalado sobre lona en el patio de cemento de una casa](/img/inflables/castillo-princesas/castillo-princesas-patio-cochera.avif "Castillo de Princesas en un patio de cemento, sobre lona")
 
 ## ¿Qué cubren los $1,800 del castillo y qué queda fuera?

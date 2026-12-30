@@ -28,9 +28,9 @@ faqs:
   - question: "¿Cuánto cuesta rentar dos castillos para una presentación de 3 años?"
     answer: "El Castillo Blanco cuesta $2,600 y el Castillo Baby $1,400, ambos netos por evento y con instalación y recolección incluidas. El traslado se cobra según la zona y, si necesitas factura, se agrega 16% de IVA. La disponibilidad de los dos para tu fecha se confirma por WhatsApp."
   - question: "¿El Castillo Baby se puede poner dentro de la casa?"
-    answer: "Sí. El Castillo Baby se instala en interiores siempre que haya 3.2 m de altura libre, una superficie plana y despejada y una toma de 110 V a menos de 20 m. Mide 2.5 × 2 × 2 m, así que una sala despejada o una terraza techada pueden funcionar."
+    answer: "Sí. El Castillo Baby se instala en interiores siempre que haya 2.5 m de altura libre, una superficie plana y despejada y una toma de 110 V a menos de 20 m. Mide 2.5 × 2 × 2 m, así que una sala despejada o una terraza techada pueden funcionar."
   - question: "¿Qué pasa si la recepción de la presentación es en un departamento?"
-    answer: "El Castillo Blanco queda descartado, porque se instala solo en exterior. El Castillo Baby sí puede ir en un departamento con 3.2 m de altura libre, o puedes elegir el paquete fiesta bebés, que incluye el Castillo Baby, una mesa con 4 sillitas y una pintacaritas para 4 niños por $2,100."
+    answer: "El Castillo Blanco queda descartado, porque se instala solo en exterior. El Castillo Baby sí puede ir en un departamento con 2.5 m de altura libre, o puedes elegir el paquete fiesta bebés, que incluye el Castillo Baby, una mesa con 4 sillitas y una pintacaritas para 4 niños por $2,100."
   - question: "¿Se puede rentar la pintacaritas sola para la presentación?"
     answer: "No. La pintacaritas no se vende por separado; solo viene incluida en los paquetes. El paquete fiesta bebés la trae para 4 niños junto con el Castillo Baby y una mesa con 4 sillitas, y el paquete fiesta la incluye con un inflable Jungla o Dragones Rojos y una mesa con 10 sillitas."
   - question: "¿A qué hora conviene que lleguen a instalar el inflable el día de la presentación?"
@@ -47,7 +47,7 @@ Para una presentación de 3 años con invitados de todas las edades, lo práctic
 - Tu festejado entra en los dos castillos; lo que decide es con quién va a brincar.
 - Cuenta a los niños en dos grupos, de 1 a 3 y de 3 a 12 años, antes de cotizar.
 - Si rentas los dos, sepáralos y pon un adulto en la entrada de cada uno.
-- El Castillo Blanco pide 5 × 7 m de planta y 4.7 m libres a cielo abierto; el Baby, 3.2 m.
+- El Castillo Blanco pide 5 × 7 m de planta y 4.7 m libres a cielo abierto; el Baby, 2.5 m.
 - Decora en blanco y dorado con globos y mesa de dulces lejos de la entrada del inflable.
 
 La misa terminó. Tu hijo de 3 años ya no quiere los zapatos blancos, la abuela tiene la comida casi lista y en el jardín hay bebés de meses, primos de 5 y un sobrino de 11 que ya busca un balón. ¿Dónde juega cada quien? Casi siempre la respuesta depende de cuántos bebés vienen.
@@ -111,7 +111,7 @@ El Castillo Blanco va en la parte más amplia del jardín, a cielo abierto, con 
 
 ### La zona de los pequeños
 
-El Castillo Baby va más cerca de las mesas. Los papás de los bebés quieren tenerlos a la mano. Puede ir en la terraza, en un pórtico o dentro de la casa, siempre que tengas 3.2 m de altura libre. Busca sombra y pide a otro adulto que lo cuide.
+El Castillo Baby va más cerca de las mesas. Los papás de los bebés quieren tenerlos a la mano. Puede ir en la terraza, en un pórtico o dentro de la casa, siempre que tengas 2.5 m de altura libre. Busca sombra y pide a otro adulto que lo cuide.
 
 ![Jardín de la casa de los abuelos con dos zonas de juego separadas: un área de pasto amplia al fondo y una terraza con sombra cerca de las mesas familiares](/img/blog/presentacion-de-3-anos-recepcion-con-inflable/terraza-techada-con-mesas-familiares-frente-al-jardin.avif "Dos zonas separadas: la de los grandes al fondo y la de los bebés cerca de las mesas.")
 ![Mesa de dulces en blanco y dorado en un jardín, con globos blancos y dorados, flores blancas y un pastel sencillo de dos pisos](/img/blog/presentacion-de-3-anos-recepcion-con-inflable/mesa-de-dulces-con-globos-blancos-y-dorados.avif "Blanco y dorado en la mesa de dulces, lejos de la entrada del inflable.")
@@ -129,7 +129,7 @@ Depende de la medida y del techo. El Castillo Blanco ocupa 5 × 7 m de planta, v
 Imagina la casa de los abuelos con un patio de cemento y un tendedero cruzado. El tendedero cuenta como obstáculo. Las ramas bajas, también. Y los cables. Y las lámparas colgantes.
 
 - **Para el Castillo Blanco** necesitas espacio sin techo, toldo ni pérgola, con 4.7 m de altura libre y piso plano. Si el patio está techado, no es opción ahí.
-- **Para el Castillo Baby** basta un espacio interior o exterior con 3.2 m de altura libre. Una sala despejada puede funcionar.
+- **Para el Castillo Baby** basta un espacio interior o exterior con 2.5 m de altura libre. Una sala despejada puede funcionar.
 - **En los dos casos** necesitas una toma de 110 V a menos de 20 m y una superficie sin vidrio ni objetos punzantes.
 
 ### Si vives en condominio
@@ -185,7 +185,7 @@ La lógica de dos zonas se repite en otras fiestas del año. La explicamos para 
 Si la presentación cae entre junio y septiembre, la temporada de lluvias del Valle de México, ten un plan antes de apartar. El problema no es la misa, que suele ser de mañana o mediodía, sino la recepción: las lluvias suelen llegar por la tarde, justo cuando los niños están en el jardín.
 
 - **El Castillo Blanco va solo en exterior.** Si llueve, se pausa: los niños salen, se espera a que pare y se seca la lona antes de reabrir. No hay forma de meterlo bajo un toldo.
-- **El Castillo Baby sí tiene plan B.** Con 3.2 m de altura libre puede pasar a una terraza techada, un garage o la sala. Decide desde antes cuál sería ese lugar y que esté despejado.
+- **El Castillo Baby sí tiene plan B.** Con 2.5 m de altura libre puede pasar a una terraza techada, un garage o la sala. Decide desde antes cuál sería ese lugar y que esté despejado.
 - **Adelanta la apertura.** Si el cielo se ve cargado, abre los castillos en cuanto regresen de misa y deja la comida para después; así los niños brincan antes de que llueva.
 - **Avísanos si cambia algo.** Si el pronóstico es muy malo y quieres cambiar el plan, escríbenos con tiempo; las condiciones están en la política de cancelación.
 

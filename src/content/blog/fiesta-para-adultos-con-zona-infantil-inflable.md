@@ -30,9 +30,9 @@ faqs:
   - question: "¿Cuántas horas debe estar abierta la zona infantil?"
     answer: "La renta cubre un evento de 4 a 6 horas, que suele coincidir con la parte de la fiesta en la que los niños están despiertos y activos. Conviene abrir la zona desde la llegada de invitados y cerrarla durante la comida o los momentos formales, como el brindis o la ceremonia, para que los niños coman y la persona encargada descanse."
   - question: "¿Los adultos pueden usar el inflable de la zona infantil?"
-    answer: "No en los modelos infantiles. Sólo el Extremo, el Barco Pirata y el Castillo Blanco se rentan también para adolescentes y adultos, siempre por turnos y con supervisión. En una zona infantil lo recomendable es que el inflable sea sólo para niños durante toda la fiesta, para evitar mezclas de tamaño y peso."
+    answer: "No en los modelos infantiles. Sólo el Extremo y el Castillo Blanco se rentan también para adolescentes y adultos; se confirma al cotizar y siempre es por turnos y con supervisión. En una zona infantil lo recomendable es que el inflable sea sólo para niños durante toda la fiesta, para evitar mezclas de tamaño y peso."
   - question: "¿Se puede montar la zona infantil bajo techo si llueve?"
-    answer: "Sólo con modelos aptos para interiores: el Castillo Baby, que pide 3.2 m de altura libre, y Gusanitos, cuya instalación bajo techo se confirma según la altura del lugar al cotizar. Los demás son de exterior. Si la lluvia impide instalar, la fecha del inflable se reprograma sin costo; conviene tener definido un rincón techado con altura suficiente como plan alterno."
+    answer: "Sólo con modelos aptos para interiores: el Castillo Baby, que pide 2.5 m de altura libre, y Gusanitos, cuya instalación bajo techo se confirma según la altura del lugar al cotizar. Los demás son de exterior. Si la lluvia impide instalar, la fecha del inflable se reprograma sin costo; conviene tener definido un rincón techado con altura suficiente como plan alterno."
 howto:
   name: "Cómo montar una zona infantil con inflable en una fiesta de adultos"
   totalTime: "PT1H"
@@ -132,7 +132,7 @@ Antes de elegir, pide a las familias invitadas cuántos niños llevarán y de qu
 
 | Edades de los niños invitados | Modelo sugerido | Precio | Medidas | Notas |
 |---|---|---|---|---|
-| Sobre todo de 1 a 3 años | Castillo Baby | $1,400 | 2.5 × 2 × 2 m | Apto para interiores con 3.2 m de altura libre |
+| Sobre todo de 1 a 3 años | Castillo Baby | $1,400 | 2.5 × 2 × 2 m | Apto para interiores con 2.5 m de altura libre |
 | Mezcla de 2 a 8 años | Gusanitos | $1,600 | 5 × 3 × 2.80 m | Túnel de entrada, zona de brinco y resbaladilla doble; apto para interiores (altura a confirmar al cotizar) |
 | De 2 a 10 años, fiesta con estética cuidada | Castillo de Princesas | $1,800 | 5 × 3.30 × 3 m | Exterior, 4.2 m de altura libre |
 | De 3 a 8 años, jardín mediano | Dragones Rojos o Jungla | $1,600 | 5 × 3 m de base | Exterior, 4.5 m y 4.2 m de altura libre |

@@ -32,7 +32,7 @@ faqs:
   - question: "¿Qué necesito tener listo para la instalación del inflable?"
     answer: "Un espacio plano y despejado para el Castillo de Princesas, un contacto de 110 V a menos de 20 m y acceso para que el equipo pase con el inflable y el motor. El montaje toma de 15 a 30 minutos."
   - question: "¿El Castillo de Princesas se puede poner dentro de un salón o una cochera techada?"
-    answer: "Casi nunca. Mide 3 m de alto y necesita 4.2 m de altura libre, por eso es un modelo para exteriores. Si la fiesta es bajo techo, el Castillo Baby (para 1 a 3 años) necesita 3.2 m; mándanos la medida de tu techo y te decimos qué opción cabe."
+    answer: "Casi nunca. Mide 3 m de alto y necesita 4.2 m de altura libre, por eso es un modelo para exteriores. Si la fiesta es bajo techo, el Castillo Baby (para 1 a 3 años) necesita 2.5 m; mándanos la medida de tu techo y te decimos qué opción cabe."
 ---
 
 Para una fiesta de princesas con inflable, elige el castillo según la edad de las invitadas, decora alrededor en rosa, dorado y blanco, alterna el brinco con actividades tranquilas como una estación de coronas y pausa el inflable durante el pastel. El Castillo de Princesas es para niñas de 2 a 10 años y cuesta $1,800 netos.
@@ -122,7 +122,7 @@ El tema es el mismo, pero el inflable cambia según quién va a brincar. Antes d
 
 | Modelo | Precio neto | Medidas (largo × ancho × alto) | Edades | Altura libre que necesita |
 |---|---|---|---|---|
-| [Castillo Baby](/inflables/mini-castillo/) | $1,400 | 2.5 × 2 × 2 m | 1 a 3 años | 3.2 m |
+| [Castillo Baby](/inflables/mini-castillo/) | $1,400 | 2.5 × 2 × 2 m | 1 a 3 años | 2.5 m |
 | Castillo de Princesas | $1,800 | 5 × 3.30 × 3 m | 2 a 10 años | 4.2 m |
 | [Castillo Blanco](/inflables/castillo-blanco/) | $2,600 | 5 × 7 × 4 m | 3 a 12 años | 4.7 m |
 

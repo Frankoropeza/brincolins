@@ -162,7 +162,7 @@ En casi todos los baby shower van hermanos, primos o hijos de las invitadas. Sin
 
 ### Quién lo usa
 
-Para niños de 1 a 3 años, el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y va en interior, terraza techada o espacio reducido, con 3.2 m de altura libre. Si los niños son de 2 a 10 años y hay jardín, el [inflable Castillo de Princesas](/inflables/castillo-princesas/) mide 5 × 3.30 × 3 m, con torres decorativas, resbaladilla y mallas de seguridad, y va en exterior. Si van niños de las dos edades, no los mezcles en el mismo turno.
+Para niños de 1 a 3 años, el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y va en interior, terraza techada o espacio reducido, con 2.5 m de altura libre. Si los niños son de 2 a 10 años y hay jardín, el [inflable Castillo de Princesas](/inflables/castillo-princesas/) mide 5 × 3.30 × 3 m, con torres decorativas, resbaladilla y mallas de seguridad, y va en exterior. Si van niños de las dos edades, no los mezcles en el mismo turno.
 
 ### Corriente
 

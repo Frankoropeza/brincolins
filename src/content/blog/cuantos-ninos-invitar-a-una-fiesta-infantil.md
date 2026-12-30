@@ -156,7 +156,7 @@ El inflable se elige por **edad** y por **número de niños**, en ese orden. La 
 | Grupo pequeño a mediano | 2 a 8 años | Gusanitos ($1,600), Castillo de Princesas ($1,800) | Turnos por edad |
 | Grupo mediano | 3 a 8 años | Dragones Rojos o Jungla ($1,600) | Grupos de tamaño parecido |
 | Grupo grande | 3 a 12 años | Barco Pirata ($2,300) | Turnos por edad y tiempo |
-| Grupo grande con niños mayores | 3 a 12 años | Castillo Blanco ($2,600), Extremo ($2,500) | Turnos; adultos también en estos modelos |
+| Grupo grande con niños mayores | 3 a 12 años | Castillo Blanco ($2,600), Extremo ($2,500) | Turnos; adultos, se confirma al cotizar |
 
 Los precios son netos por evento de 4 a 6 horas, con entrega, instalación, motor, sanitización y recolección incluidos.
 

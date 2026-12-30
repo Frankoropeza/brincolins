@@ -6,7 +6,7 @@ faqs:
   - question: "Vivo en Tacuba o en el Pensil, ¿qué inflable cabe en un patio de casa?"
     answer: "Depende de la medida libre del patio. Para patios chicos, el Castillo Baby (2.5 × 2 × 2 m) es el más fácil de acomodar; si el patio llega a unos 5 m de largo, entran modelos como los Dragones Rojos o la Jungla. Mándanos medidas y una foto y te confirmamos."
   - question: "¿Pueden instalar en una torre de Granada o Ampliación Granada?"
-    answer: "Sí, en el jardín del podio, la terraza o el salón de usos múltiples, siempre que la administración lo autorice. Pide su reglamento para proveedores y confirma si hay contacto de 110 V cerca del área. Bajo techo solo funcionan los modelos para interiores y con 3.2 m de altura libre."
+    answer: "Sí, en el jardín del podio, la terraza o el salón de usos múltiples, siempre que la administración lo autorice. Pide su reglamento para proveedores y confirma si hay contacto de 110 V cerca del área. Bajo techo solo funcionan los modelos para interiores y con 2.5 m de altura libre."
 ---
 Miguel Hidalgo tiene dos mitades muy distintas. Al sur y al poniente están Polanco y las Lomas, que tienen su propia guía en [renta de inflables en Polanco, Lomas y Santa Fe](/cobertura/polanco/). Esta página se enfoca en el resto de la alcaldía: Tacuba, Popotla, Anzures, Verónica Anzures, Pensil, Irrigación, Granada, Tacubaya, Escandón y San Miguel Chapultepec. Ahí la vivienda va de casas con patio y vecindades a torres nuevas con amenidades.
 
@@ -16,7 +16,7 @@ Miguel Hidalgo tiene dos mitades muy distintas. Al sur y al poniente están Pola
 
 **Torres en Granada, Ampliación Granada e Irrigación.** La zona conocida como Nuevo Polanco está llena de edificios con jardín en podio, terraza común y salón de usos múltiples. Son espacios planos y bien iluminados, pero con reglamento. Pide a la administración horario de carga, registro de proveedores y ubicación del contacto eléctrico. La guía de [fiesta en privada o condominio](/blog/fiesta-infantil-en-privada-o-condominio-cdmx/) aplica igual a estas torres.
 
-**Departamento en Anzures, Escandón o San Miguel Chapultepec.** Si la fiesta será adentro, mide la altura del techo. Los modelos aptos bajo techo piden 3.2 m libres; lo explicamos en [inflable para departamento y altura de techo](/blog/inflable-para-departamento-altura-techo-cdmx/).
+**Departamento en Anzures, Escandón o San Miguel Chapultepec.** Si la fiesta será adentro, mide la altura del techo. Los modelos aptos bajo techo piden 2.5 m libres; lo explicamos en [inflable para departamento y altura de techo](/blog/inflable-para-departamento-altura-techo-cdmx/).
 
 **Estacionamiento, cancha o explanada.** Escuelas, deportivos y algunas unidades habitacionales de la zona norte de la alcaldía tienen canchas donde caben [inflables grandes](/inflables/grandes/) como el Barco Pirata o el Extremo. Revisa [cómo instalar en explanada, cancha o estacionamiento](/blog/instalar-inflable-en-explanada-cancha-estacionamiento/) para el tema del piso y el anclaje.
 

@@ -24,7 +24,7 @@ faqs:
   - question: "¿Los lactantes pueden usar el inflable de la guardería?"
     answer: "No. El Castillo Baby es para niños de 1 a 3 años, así que los lactantes se quedan fuera aunque ya den sus primeros pasos. Pueden ver la actividad desde su sala o en brazos del personal, pero no entran en ningún turno."
   - question: "¿Se puede instalar un inflable dentro de la guardería?"
-    answer: "Sí, si el espacio tiene la altura libre del modelo (3.2 m para el Castillo Baby; en el Gusanitos se confirma al cotizar), piso plano y despejado y una toma de 110 V a menos de 20 m. El Castillo Baby y el Gusanitos (este último según la altura libre del lugar) son los dos modelos del catálogo que pueden ir en interiores; los demás van sólo en exterior."
+    answer: "Sí, si el espacio tiene la altura libre del modelo (2.5 m para el Castillo Baby; en el Gusanitos se confirma al cotizar), piso plano y despejado y una toma de 110 V a menos de 20 m. El Castillo Baby y el Gusanitos (este último según la altura libre del lugar) son los dos modelos del catálogo que pueden ir en interiores; los demás van sólo en exterior."
   - question: "¿Dan factura a guarderías y escuelas?"
     answer: "Sí. Los precios publicados son netos y, si la institución requiere factura, se agrega 16% de IVA. Pide la factura desde la cotización para que el monto ya lo considere y el trámite interno de pago no se atore después."
   - question: "¿El proveedor del inflable cuida a los niños?"
@@ -35,7 +35,7 @@ faqs:
     answer: "El Castillo Baby se instala en 15 minutos una vez que el equipo está en el lugar, con anclaje verificado. Conviene acordar la hora de llegada al cotizar para que quede listo antes de que llegue la primera sala y no interrumpa la rutina del día."
 ---
 
-El inflable para guardería que corresponde a maternal es el [Castillo Baby para salas de maternal](/inflables/mini-castillo/): mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años, funciona bajo techo con 3.2 m de altura libre y cuesta $1,400 netos por evento. Los lactantes no entran. Si la institución requiere factura, se agrega 16% de IVA.
+El inflable para guardería que corresponde a maternal es el [Castillo Baby para salas de maternal](/inflables/mini-castillo/): mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años, funciona bajo techo con 2.5 m de altura libre y cuesta $1,400 netos por evento. Los lactantes no entran. Si la institución requiere factura, se agrega 16% de IVA.
 
 **Puntos clave**
 
@@ -77,7 +77,7 @@ El que corresponda a la edad de cada niño, no al nombre de la sala. Cada instit
 
 ### Maternal: el Castillo Baby
 
-Mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años, funciona en interiores con 3.2 m de altura libre y se instala en 15 minutos. Es compacto y entra en salones de usos múltiples, terrazas y patios pequeños. Es el modelo para tu grupo de maternal.
+Mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años, funciona en interiores con 2.5 m de altura libre y se instala en 15 minutos. Es compacto y entra en salones de usos múltiples, terrazas y patios pequeños. Es el modelo para tu grupo de maternal.
 
 ### Lactantes: se quedan fuera
 
@@ -101,7 +101,7 @@ Cuatro cosas: espacio y altura, corriente, horario de acceso y quién del person
 
 ### Espacio y altura libre
 
-Dónde se instalaría, qué medidas tiene y qué altura libre hay. Bajo techo, el Castillo Baby pide 3.2 m medidos hasta el punto más bajo, incluidas lámparas, ventiladores y trabes. ¿Tu salón de usos múltiples llega? La guía para [medir la altura libre antes de rentar](/blog/inflable-para-departamento-altura-techo-cdmx/) te explica cómo hacerlo paso a paso.
+Dónde se instalaría, qué medidas tiene y qué altura libre hay. Bajo techo, el Castillo Baby pide 2.5 m medidos hasta el punto más bajo, incluidas lámparas, ventiladores y trabes. ¿Tu salón de usos múltiples llega? La guía para [medir la altura libre antes de rentar](/blog/inflable-para-departamento-altura-techo-cdmx/) te explica cómo hacerlo paso a paso.
 
 ### Corriente eléctrica
 
@@ -169,7 +169,7 @@ Dos consejos para que la plantilla funcione. Primero, avisa a cada sala su hora 
 
 ### Plan de lluvia si el inflable va en el patio
 
-Entre junio y septiembre llueve con frecuencia en el Valle de México, casi siempre por la tarde. Si tu festejo de fin de cursos cae en esas semanas y el inflable va en el patio, decide desde la junta cuál es el plan B: adelantar los turnos a primera hora, pasar el Castillo Baby a un salón con 3.2 m de altura libre o mover la actividad a otro día; si la lluvia impide el evento, la reprogramación no tiene costo. Las opciones para [instalar bajo techo en temporada de lluvias](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/) te ayudan a elegir el espacio alterno.
+Entre junio y septiembre llueve con frecuencia en el Valle de México, casi siempre por la tarde. Si tu festejo de fin de cursos cae en esas semanas y el inflable va en el patio, decide desde la junta cuál es el plan B: adelantar los turnos a primera hora, pasar el Castillo Baby a un salón con 2.5 m de altura libre o mover la actividad a otro día; si la lluvia impide el evento, la reprogramación no tiene costo. Las opciones para [instalar bajo techo en temporada de lluvias](/blog/inflable-bajo-techo-temporada-de-lluvias-cdmx/) te ayudan a elegir el espacio alterno.
 
 ![Salón de usos múltiples de una estancia infantil con colchonetas, zapatos de niños formados junto a la puerta y sillas pequeñas](/img/blog/inflable-para-guarderia-estancia-infantil-cdmx/salon-infantil-con-colchonetas-y-sillas-pequenas.avif "Zapatos fuera y bloque por sala: así se ordena el cambio de turno.")
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")

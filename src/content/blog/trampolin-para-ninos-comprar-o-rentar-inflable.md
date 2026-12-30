@@ -131,7 +131,7 @@ Cada modelo tiene medidas y altura libre fijas. Estos son los que suelen elegir 
 
 | Modelo | Medidas | Altura libre | Edades | Precio por evento |
 |---|---|---|---|---|
-| Castillo Baby | 2.5 × 2 × 2 m | 3.2 m | 1 a 3 años | $1,400 |
+| Castillo Baby | 2.5 × 2 × 2 m | 2.5 m | 1 a 3 años | $1,400 |
 | Gusanitos | 5 × 3 × 2.80 m | Se confirma al cotizar | 2 a 8 años | $1,600 |
 | Dragones Rojos | 5 × 3 × 2.80 m | 4.5 m | 3 a 8 años | $1,600 |
 | Castillo de Princesas | 5 × 3.30 × 3 m | 4.2 m | 2 a 10 años | $1,800 |
@@ -145,11 +145,11 @@ La edad es donde más se equivocan las compras impulsivas. Un trampolín para ni
 - **Bebés y niños de 1 a 3 años:** la cama elástica no está pensada para ellos. Si buscas un brincolín para bebé, lo adecuado es un inflable chico diseñado para su edad.
 - **De 3 a 8 años:** pueden usar el trampolín que el fabricante autorice para su edad, de uno en uno y con un adulto al lado. En fiestas, los inflables medianos con resbaladilla son los más usados en este rango.
 - **De 8 a 12 años:** son los que más rebotan y los que más intentan maromas. En el trampolín, las maromas y los saltos mortales son la causa de muchas lesiones graves y deben prohibirse. En una fiesta, un circuito o un inflable grande canaliza esa energía.
-- **Adolescentes y adultos:** no deben compartir el trampolín con niños. En renta, solo el Extremo, el Barco Pirata y el Castillo Blanco admiten adolescentes y adultos, y siempre en turno aparte de los niños.
+- **Adolescentes y adultos:** no deben compartir el trampolín con niños. En renta, solo el Extremo y el Castillo Blanco admiten adolescentes y adultos; se confirma al cotizar y siempre van en turno aparte de los niños.
 
 ### ¿Existe un brincolín para bebé?
 
-Sí, pero no es una cama elástica. Para el primer o segundo cumpleaños, el [Castillo Baby para niños de 1 a 3 años](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m, pide 3.2 m de altura libre, se monta en unos 15 minutos y es apto para interiores. Si el festejado es muy pequeño, la guía del [mejor inflable para niños menores de 3 años](/blog/mejor-inflable-para-ninos-menores-de-3-anos/) compara opciones y cuidados.
+Sí, pero no es una cama elástica. Para el primer o segundo cumpleaños, el [Castillo Baby para niños de 1 a 3 años](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m, pide 2.5 m de altura libre, se monta en unos 15 minutos y es apto para interiores. Si el festejado es muy pequeño, la guía del [mejor inflable para niños menores de 3 años](/blog/mejor-inflable-para-ninos-menores-de-3-anos/) compara opciones y cuidados.
 
 ![Inflable Castillo Baby instalado en el jardín de una casa en CDMX](/img/inflables/mini-castillo/mini-castillo-jardin-casa.avif "Castillo Baby en el jardín de una casa")
 ![Inflable Castillo Baby instalado en el patio de una escuela para la kermés](/img/inflables/mini-castillo/mini-castillo-kermes-escolar.avif "Castillo Baby en una kermés escolar")

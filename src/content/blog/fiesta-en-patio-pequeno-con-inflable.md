@@ -24,7 +24,7 @@ faqs:
   - question: "¿Cabe un inflable en un patio de casa en la Ciudad de México?"
     answer: "En muchos casos sí. El Gusanitos ocupa 5 × 3 m de planta y el Castillo Baby 2.5 × 2 m. El espacio libre necesario alrededor y la capacidad se confirman al cotizar con las medidas de tu patio y una foto, así sabes antes de apartar si el modelo entra con la mesa y el paso de los adultos."
   - question: "¿Cuál es el inflable más chico que se puede rentar?"
-    answer: "El Castillo Baby: mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años, se instala en 15 a 30 minutos y cuesta $1,400 netos por evento. Es apto para interiores, terrazas y espacios reducidos, y pide 3.2 m de altura libre en toda el área donde se coloca."
+    answer: "El Castillo Baby: mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años, se instala en 15 a 30 minutos y cuesta $1,400 netos por evento. Es apto para interiores, terrazas y espacios reducidos, y pide 2.5 m de altura libre en toda el área donde se coloca."
   - question: "¿A qué distancia tiene que estar el contacto de luz del inflable?"
     answer: "A menos de 20 m del área de instalación, con una toma de 110 V. El motor trabaja durante todo el evento. Lleva la extensión por un lado donde no caminen los niños ni los adultos con platos, y evita que comparta contacto con la licuadora o la bocina."
   - question: "¿El motor del inflable hace ruido?"
@@ -35,7 +35,7 @@ faqs:
     answer: "El montaje del Gusanitos o del Castillo Baby toma de 15 a 30 minutos. A eso se suma el traslado del equipo hasta el área, así que avisa al cotizar si hay escaleras, pasillos angostos o puertas chicas. Con esos datos se confirma la viabilidad antes de que apartes."
 ---
 
-Para un patio pequeño compara dos huellas: el [Gusanitos para patios alargados](/inflables/gusanitos/) ocupa 5 × 3 m, es para niños de 2 a 8 años y cuesta $1,600; el [Castillo Baby compacto](/inflables/mini-castillo/) ocupa 2.5 × 2 m, es para niños de 1 a 3 años y cuesta $1,400. El Castillo Baby pide 3.2 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar.
+Para un patio pequeño compara dos huellas: el [Gusanitos para patios alargados](/inflables/gusanitos/) ocupa 5 × 3 m, es para niños de 2 a 8 años y cuesta $1,600; el [Castillo Baby compacto](/inflables/mini-castillo/) ocupa 2.5 × 2 m, es para niños de 1 a 3 años y cuesta $1,400. El Castillo Baby pide 2.5 m de altura libre; en el Gusanitos se confirma según la altura del lugar al cotizar.
 
 ![Inflable Castillo Baby instalado en el jardín de una casa en CDMX](/img/inflables/mini-castillo/mini-castillo-jardin-casa.avif "Castillo Baby en el jardín de una casa")
 ![Inflable Castillo Baby instalado dentro de un salón de fiestas infantiles](/img/inflables/mini-castillo/mini-castillo-salon-fiestas.avif "Castillo Baby en un salón de fiestas")
@@ -90,7 +90,7 @@ Marca las puertas que se usan durante la fiesta y las ventanas bajas. El inflabl
 
 ### Altura libre: tendederos, cables y volados
 
-Es la medida que más se olvida. Que no te pase. Tendederos, cables, volados de techo y ramas cruzan a poca altura. El Castillo Baby pide 3.2 m libres y en el Gusanitos se confirma al cotizar; los modelos de exterior, entre 4.2 y 5.2 m. Mide en el punto más bajo sobre el área del inflable.
+Es la medida que más se olvida. Que no te pase. Tendederos, cables, volados de techo y ramas cruzan a poca altura. El Castillo Baby pide 2.5 m libres y en el Gusanitos se confirma al cotizar; los modelos de exterior, entre 4.2 y 5.2 m. Mide en el punto más bajo sobre el área del inflable.
 
 ### La corriente a menos de 20 metros
 
@@ -107,7 +107,7 @@ Esta tabla compara los ocho modelos ordenados por huella de piso, con altura lib
 
 | Modelo | Huella (largo × ancho) | Alto | Altura libre | ¿Interiores? | Edades | Precio neto |
 |---|---|---|---|---|---|---|
-| Castillo Baby | 2.5 × 2 m | 2 m | 3.2 m | Sí | 1 a 3 años | $1,400 |
+| Castillo Baby | 2.5 × 2 m | 2 m | 2.5 m | Sí | 1 a 3 años | $1,400 |
 | Gusanitos | 5 × 3 m | 2.80 m | Se confirma al cotizar | Sí | 2 a 8 años | $1,600 |
 | Jungla | 5 × 3 m | 2.50 m | 4.2 m | No, sólo exterior | 3 a 8 años | $1,600 |
 | Dragones Rojos | 5 × 3 m | 2.80 m | 4.5 m | No, sólo exterior | 3 a 8 años | $1,600 |

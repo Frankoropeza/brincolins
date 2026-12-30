@@ -147,7 +147,7 @@ En una fiesta tropical, el inflable se vuelve el centro del jardín: la isla. To
 |---|---|---|---|---|---|
 | Jungla | 3 a 8 años | 5 × 3 × 2.50 m | 4.2 m | $1,600 | Palmeras y colores de selva: es la isla visual |
 | Gusanitos | 2 a 8 años | 5 × 3 × 2.80 m | Se confirma al cotizar | $1,600 | Túnel de entrada y resbaladilla doble; entra en terraza techada o salón |
-| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 3.2 m | $1,400 | Para bebés y primer cumpleaños |
+| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 2.5 m | $1,400 | Para bebés y primer cumpleaños |
 | Extremo | 3 a 12 años | 8 × 4.5 × 3.50 m | 4.5 m | $2,500 | Carrera de obstáculos para grupos grandes de primaria |
 
 El [inflable Jungla con palmeras](/inflables/mini-jungla/) es el que mejor se lee como isla: verde, con palmeras y colores vivos, sin necesidad de decorarlo. Si en la fiesta hay muchos bebés, suma el [Castillo Baby para niños de 1 a 3 años](/inflables/mini-castillo/) en otra esquina, para que los pequeños no compartan espacio con los de primaria. Para comparar más modelos con diseño, revisa la categoría de [inflables temáticos](/inflables/tematicos/).

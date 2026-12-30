@@ -32,7 +32,7 @@ faqs:
   - question: "¿Cómo hacer una mesa de dulces de baby shower económica que no se vea barata?"
     answer: "Reduce el número de variedades y aumenta la cantidad de cada una. Pocas piezas en frascos llenos se ven abundantes; muchas piezas a medio llenar se ven pobres. Gasta en una pieza protagonista y en buenas bases, y ahorra en dulces a granel que se compran por color."
   - question: "¿Se puede poner un inflable en un baby shower dentro de casa?"
-    answer: "Sí, si es el Castillo Baby: mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años y se instala en interiores con 3.2 m de altura libre y una toma de 110 V cerca. El Castillo de Princesas, para 2 a 10 años, va solo en exterior."
+    answer: "Sí, si es el Castillo Baby: mide 2.5 × 2 × 2 m, es para niños de 1 a 3 años y se instala en interiores con 2.5 m de altura libre y una toma de 110 V cerca. El Castillo de Princesas, para 2 a 10 años, va solo en exterior."
 ---
 
 Una mesa de dulces sencilla para baby shower de niña se resuelve con una paleta de dos colores, una pieza protagonista (osito, nubes o un pastel pequeño), cupcakes, galletas decoradas y tres o cuatro dulces a granel elegidos por color. Lo que la hace verse bien es el orden y las alturas, no la cantidad de variedades.
@@ -188,7 +188,7 @@ Las paletas con palito, los dulces duros y los chicles nunca se comen dentro del
 
 ### ¿Qué inflable elegir según la edad de los niños?
 
-- **Niños de 1 a 3 años:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m, está diseñado para bebés y niños de 1 a 3 años y sí va en interiores (necesita 3.2 m de altura libre). Es la opción para departamento, terraza techada o salón.
+- **Niños de 1 a 3 años:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m, está diseñado para bebés y niños de 1 a 3 años y sí va en interiores (necesita 2.5 m de altura libre). Es la opción para departamento, terraza techada o salón.
 - **Niños de 2 a 10 años:** el [inflable Castillo de Princesas](/inflables/castillo-princesas/) mide 5 × 3.30 × 3 m, tiene torres decorativas, resbaladilla y mallas de seguridad, en rosa y azul turquesa. Va solo en exterior: jardín o patio abierto. Como su rosa es intenso, colócalo donde no aparezca detrás de la mesa en las fotos si tu paleta es rosa palo o lavanda.
 
 Para comparar escenarios por edad y espacio, la guía de [baby shower con inflable para niños invitados](/blog/baby-shower-con-inflable-para-ninos-invitados/) los compara a detalle.

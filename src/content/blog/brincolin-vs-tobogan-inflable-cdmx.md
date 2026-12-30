@@ -53,7 +53,7 @@ Los dos hacen cosas distintas. El **brincolín clásico** es una zona de brinco 
 | **Modelos** | Castillo Baby, Gusanitos, Jungla, Dragones Rojos, Castillo de Princesas | Barco Pirata, Extremo |
 | **Precio neto por evento** | $1,400 – $1,800 MXN | $2,300 – $2,500 MXN |
 | **Edades recomendadas** | De 1 a 10 años, según el modelo | 3 a 12 años |
-| **Altura libre** | 3.2 a 4.5 m, según el modelo (Gusanitos, al cotizar) | 4.5 a 5.2 m |
+| **Altura libre** | 2.5 a 4.5 m, según el modelo (Gusanitos, al cotizar) | 4.5 a 5.2 m |
 | **Interior o salón** | Castillo Baby y Gusanitos, con instalación confirmada al cotizar | No, solo exterior |
 | **Capacidad simultánea** | Se confirma al cotizar | Se confirma al cotizar |
 | **Impacto visual** | Medio | Alto: es la foto de la fiesta |
@@ -83,7 +83,7 @@ La capacidad y el espacio alrededor dependen de tu lugar y se confirman al cotiz
 
 | Modelo | Tipo | Medidas (largo × ancho × alto) | Altura libre requerida | Edades | Precio |
 |---|---|---|---|---|---|
-| Castillo Baby | Brincolín de piso | 2.5 × 2 × 2 m | 3.2 m | 1 a 3 años | $1,400 |
+| Castillo Baby | Brincolín de piso | 2.5 × 2 × 2 m | 2.5 m | 1 a 3 años | $1,400 |
 | Dragones Rojos | Brincolín con resbaladilla integrada | 5 × 3 × 2.80 m | 4.5 m | 3 a 8 años | $1,600 |
 | Castillo de Princesas | Brincolín con resbaladilla integrada | 5 × 3.30 × 3 m | 4.2 m | 2 a 10 años | $1,800 |
 | Jungla | Resbaladilla corta dentro del área de brinco | 5 × 3 × 2.50 m | 4.2 m | 3 a 8 años | $1,600 |

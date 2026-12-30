@@ -32,14 +32,14 @@ faqs:
   - question: "¿Se puede usar un inflable de noche en una posada?"
     answer: "Sí, siempre que el área tenga luz propia y quien supervisa vea la entrada y la salida del inflable. El motor trabaja durante todo el evento y el precio es por evento. Coloca una lámpara o un reflector sobre el área, sin deslumbrar a los niños, y deja las series navideñas en paredes y árboles."
   - question: "¿Qué inflable sirve para los bebés en una posada familiar?"
-    answer: "El Castillo Baby, para niños de 1 a 3 años. Mide 2.5 × 2 × 2 m, cuesta $1,400 netos por evento y es apto para interiores, con 3.2 m de altura libre. Puede compartir espacio con el Gusanitos, que cubre de 2 a 8 años, si el lugar lo permite."
+    answer: "El Castillo Baby, para niños de 1 a 3 años. Mide 2.5 × 2 × 2 m, cuesta $1,400 netos por evento y es apto para interiores, con 2.5 m de altura libre. Puede compartir espacio con el Gusanitos, que cubre de 2 a 8 años, si el lugar lo permite."
 ---
 
 Para una posada con frío o bajo techo, el modelo indicado es el [Gusanitos para posadas bajo techo](/inflables/gusanitos/): apto para interiores (la altura del lugar se confirma al cotizar), para niños de 2 a 8 años y a $1,600 netos por evento. Al aire libre también funciona Dragones Rojos. El inflable cierra durante la procesión, la piñata y la cena, y conviene apartar pronto.
 
 **Puntos clave**
 
-- Bajo techo solo entran el Gusanitos y el Castillo Baby; el Castillo Baby pide 3.2 m de altura libre y en el Gusanitos se confirma según la altura del lugar al cotizar.
+- Bajo techo solo entran el Gusanitos y el Castillo Baby; el Castillo Baby pide 2.5 m de altura libre y en el Gusanitos se confirma según la altura del lugar al cotizar.
 - En calle cerrada: asfalto parejo, acuerdo con vecinos y toma de 110 V a menos de 20 m.
 - Contra el frío y la noche: chamarras fuera al entrar, luz propia sobre el área y bebidas lejos de la salida.
 - Turnos cortos antes y después del ritual; piñata y cena con el inflable cerrado.
@@ -99,7 +99,7 @@ Esta tabla compara los modelos que más sentido tienen en una posada. La conclus
 | Modelo | Medidas | Altura libre | ¿Interiores? | Edades | Precio neto |
 |---|---|---|---|---|---|
 | Gusanitos | 5 × 3 × 2.80 m | Se confirma al cotizar | Sí | 2 a 8 años | $1,600 |
-| Castillo Baby | 2.5 × 2 × 2 m | 3.2 m | Sí | 1 a 3 años | $1,400 |
+| Castillo Baby | 2.5 × 2 × 2 m | 2.5 m | Sí | 1 a 3 años | $1,400 |
 | Dragones Rojos | 5 × 3 × 2.80 m | 4.5 m | No, solo exterior | 3 a 8 años | $1,600 |
 | Jungla | 5 × 3 × 2.50 m | 4.2 m | No, solo exterior | 3 a 8 años | $1,600 |
 | Castillo de Princesas | 5 × 3.30 × 3 m | 4.2 m | No, solo exterior | 2 a 10 años | $1,800 |

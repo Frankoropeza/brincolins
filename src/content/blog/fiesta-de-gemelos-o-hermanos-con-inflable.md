@@ -126,7 +126,7 @@ Cuando uno de tus festejados tiene entre 1 y 3 años y el otro está en la parte
 
 ### Espacio para los dos inflables
 
-El Extremo es sólo para exterior y necesita 4.5 m de altura libre. El [Castillo Baby para el festejado más pequeño](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m, necesita 3.2 m de altura libre y admite interiores. Puedes ponerlos en el mismo jardín, o dejar el Castillo Baby en una terraza o bajo techo. Ubica al pequeño lejos de la salida del tobogán. Ahí los grandes llegan con velocidad. El espacio libre que necesitas para cada uno se confirma al cotizar.
+El Extremo es sólo para exterior y necesita 4.5 m de altura libre. El [Castillo Baby para el festejado más pequeño](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m, necesita 2.5 m de altura libre y admite interiores. Puedes ponerlos en el mismo jardín, o dejar el Castillo Baby en una terraza o bajo techo. Ubica al pequeño lejos de la salida del tobogán. Ahí los grandes llegan con velocidad. El espacio libre que necesitas para cada uno se confirma al cotizar.
 
 ### Supervisión con dos inflables
 

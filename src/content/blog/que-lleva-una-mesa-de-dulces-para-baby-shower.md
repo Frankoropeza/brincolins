@@ -188,7 +188,7 @@ La mesa va a la sombra, contra la pared. El inflable, a varios metros y a un lad
 
 ### ¿Qué inflable según la edad?
 
-- **De 1 a 3 años:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y va en interiores con 3.2 m de altura libre. Para sala, terraza techada o salón.
+- **De 1 a 3 años:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y va en interiores con 2.5 m de altura libre. Para sala, terraza techada o salón.
 - **De 2 a 8 años o edades mezcladas:** el [inflable Gusanitos](/inflables/gusanitos/) mide 5 × 3 × 2.80 m: túnel verde de entrada, zona de brinco bajo arcos y resbaladilla doble con dos gusanos. Está catalogado como apto para interiores; confirma la altura libre de tu espacio al cotizar.
 
 La guía de [baby shower con inflable para niños invitados](/blog/baby-shower-con-inflable-para-ninos-invitados/) compara más escenarios.

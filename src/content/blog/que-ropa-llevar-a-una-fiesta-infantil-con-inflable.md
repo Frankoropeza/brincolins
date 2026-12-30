@@ -141,7 +141,7 @@ Un buen outfit fiesta infantil para hombre sigue la misma lógica. Lo mismo apli
 
 ### ¿Los adultos pueden brincar?
 
-Solo en los modelos que lo admiten y en turno aparte de los niños. En BRINCOLINS, únicamente el Extremo, el Barco Pirata y el Castillo Blanco admiten adolescentes y adultos, como se explica en la sección de [inflables para adultos](/inflables/para-adultos/). Si piensas entrar, aplican las mismas reglas que a los niños: sin zapatos, sin lentes, sin aretes, sin celular en la bolsa, y ropa con la que puedas trepar y deslizarte. Un vestido o una falda no son buena idea para el circuito.
+Solo en los modelos que lo admiten y en turno aparte de los niños. En BRINCOLINS, únicamente el Extremo y el Castillo Blanco admiten adolescentes y adultos, y se confirma al cotizar, como se explica en la sección de [inflables para adultos](/inflables/para-adultos/). Si piensas entrar, aplican las mismas reglas que a los niños: sin zapatos, sin lentes, sin aretes, sin celular en la bolsa, y ropa con la que puedas trepar y deslizarte. Un vestido o una falda no son buena idea para el circuito.
 
 ## ¿Cómo vestirse según el clima y la temporada en CDMX?
 

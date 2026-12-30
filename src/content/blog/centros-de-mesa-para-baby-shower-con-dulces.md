@@ -177,7 +177,7 @@ Con niños en la fiesta, los centros de mesa con dulces están a su altura. Un i
 ### ¿Qué inflable según edad y espacio?
 
 - **De 2 a 10 años, en jardín:** el [inflable Castillo de Princesas](/inflables/castillo-princesas/) mide 5 × 3.30 × 3 m, es rosa y azul turquesa con torres, resbaladilla y mallas de seguridad, y va solo en exterior. Combina con baby showers de niña en jardín.
-- **De 1 a 3 años, en interior:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y va en interiores con 3.2 m de altura libre. Para salón, terraza techada o casa.
+- **De 1 a 3 años, en interior:** el [inflable Castillo Baby](/inflables/mini-castillo/) mide 2.5 × 2 × 2 m y va en interiores con 2.5 m de altura libre. Para salón, terraza techada o casa.
 
 La guía de [baby shower con inflable para niños invitados](/blog/baby-shower-con-inflable-para-ninos-invitados/) compara más escenarios por edad.
 

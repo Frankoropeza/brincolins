@@ -24,7 +24,7 @@ faqs:
   - question: "¿Qué tema de fiesta funciona para un niño de 2 años?"
     answer: "El que gire alrededor de algo que tu hijo ya reconoce: un personaje, un animal o sus colores favoritos. A esta edad no hace falta una temática elaborada; basta con decoración sencilla, música conocida y un espacio donde pueda moverse a su medida."
   - question: "¿Qué inflable es adecuado para un niño de 2 años?"
-    answer: "El Castillo Baby, para niños de 1 a 3 años, mide 2.5 × 2 × 2 m y funciona en interiores con 3.2 m de altura libre. El Gusanitos y el Castillo de Princesas aceptan desde los 2 años, pero comparten el espacio con niños mucho más grandes."
+    answer: "El Castillo Baby, para niños de 1 a 3 años, mide 2.5 × 2 × 2 m y funciona en interiores con 2.5 m de altura libre. El Gusanitos y el Castillo de Princesas aceptan desde los 2 años, pero comparten el espacio con niños mucho más grandes."
   - question: "¿Qué incluye el paquete fiesta bebés?"
     answer: "Incluye un Castillo Baby, una mesa con 4 sillitas y una pintacaritas para 4 niños, por $2,100 netos por evento. La pintacaritas no se vende por separado, así que el paquete es la forma de tenerla junto al Castillo Baby."
   - question: "¿Hay que invitar a los compañeros de la guardería a la fiesta de 2 años?"
@@ -43,7 +43,7 @@ Una fiesta de 2 años funciona mejor corta, fuera del horario de siesta y con ac
 - Pon el pastel en el pico de buen humor del festejado, no al final.
 - Pocos niños de 1 a 3 años, cada uno con sus papás cerca, funcionan mejor que muchos.
 - Los primos de 4 en adelante no comparten inflable con los de 2; dales su propio espacio.
-- El Castillo Baby se instala bajo techo si hay 3.2 m de altura libre.
+- El Castillo Baby se instala bajo techo si hay 2.5 m de altura libre.
 
 Son las cuatro de la tarde, el pastel está listo, los invitados están llegando y el festejado acaba de quedarse dormido en el sillón. Se evita casi por completo si armas la fiesta al revés que las demás: primero el horario de tu hijo y después todo lo demás. Aquí tienes el plan completo, con el inflable que corresponde a su edad y las cuentas para decidir cómo rentarlo.
 
@@ -191,7 +191,7 @@ Cómo cambia la elección del modelo entre 1 y 3 años, y cuándo tiene sentido 
 
 ## ¿Se puede hacer la fiesta de 2 años en casa o en departamento?
 
-Sí, siempre que el espacio cumpla tres condiciones: 3.2 m de altura libre si es bajo techo, piso plano y despejado sin vidrio ni objetos punzantes, y una toma de 110 V a menos de 20 m. En casa decide el espacio, no las ganas, y conviene revisarlo antes de cotizar.
+Sí, siempre que el espacio cumpla tres condiciones: 2.5 m de altura libre si es bajo techo, piso plano y despejado sin vidrio ni objetos punzantes, y una toma de 110 V a menos de 20 m. En casa decide el espacio, no las ganas, y conviene revisarlo antes de cotizar.
 
 ### Jardín, patio o terraza
 
@@ -199,11 +199,11 @@ Es la opción más sencilla. Revisa que el piso esté parejo, quita piedras y ma
 
 ### Dentro del departamento
 
-Aquí el techo es el filtro. Un departamento típico de la ciudad no llega a 3.2 m, así que mide antes de cotizar. La guía para [medir tu techo antes de rentar un inflable](/blog/inflable-para-departamento-altura-techo-cdmx/) te dice dónde medir y qué hacer si no alcanza. Si el resultado es no, muévete a la azotea, al patio común o a la casa de algún familiar.
+Aquí el techo es el filtro. Un departamento típico de la ciudad tiene entre 2.3 y 2.7 m, así que puede llegar justo a los 2.5 m o no alcanzarlos: mide antes de cotizar. La guía para [medir tu techo antes de rentar un inflable](/blog/inflable-para-departamento-altura-techo-cdmx/) te dice dónde medir y qué hacer si no alcanza. Si el resultado es no, muévete a la azotea, al patio común o a la casa de algún familiar.
 
 ### Azotea, cochera o patio de la unidad
 
-Si el departamento no da, quedan tres salidas habituales en la ciudad. La azotea funciona si tiene pretil o barandal firme, piso parejo y acceso cómodo para subir el inflable; antes de decidir, repasa [qué revisar para instalar un inflable en azotea](/blog/inflable-en-azotea-que-revisar-cdmx/). La cochera sirve si está techada a 3.2 m o más, o si queda descubierta. Y el patio o área común de la unidad habitacional resuelve el espacio, con permiso previo de la administración.
+Si el departamento no da, quedan tres salidas habituales en la ciudad. La azotea funciona si tiene pretil o barandal firme, piso parejo y acceso cómodo para subir el inflable; antes de decidir, repasa [qué revisar para instalar un inflable en azotea](/blog/inflable-en-azotea-que-revisar-cdmx/). La cochera sirve si está techada a 2.5 m o más, o si queda descubierta. Y el patio o área común de la unidad habitacional resuelve el espacio, con permiso previo de la administración.
 
 ## ¿Qué revisar en casas del oriente y el norte de la ciudad?
 
@@ -212,7 +212,7 @@ En colonias como Jardín Balbuena o la Moctezuma, Agrícola Oriental o Granjas M
 | Espacio | Qué revisar | Por qué importa a los 2 años |
 |---|---|---|
 | Patio de casa | Piso parejo, macetas fuera, coladeras tapadas | Los niños de esta edad tropiezan con cualquier desnivel |
-| Cochera techada | 3.2 m de altura libre, coche fuera desde la noche anterior | Sin altura no se instala, aunque el piso alcance |
+| Cochera techada | 2.5 m de altura libre, coche fuera desde la noche anterior | Sin altura no se instala, aunque el piso alcance |
 | Área común de unidad o privada | Permiso de la administración, horario, contacto de corriente | Evita que te pidan desinstalar a media fiesta |
 | Azotea | Barandal, acceso, sombra | El sol de mediodía calienta el piso y la lona |
 
@@ -220,7 +220,7 @@ El traslado en estas tres alcaldías se confirma según la colonia. Puedes revis
 
 ### Si la fiesta cae en temporada de lluvias
 
-De junio a septiembre suele llover por la tarde en el Valle de México. Para una fiesta de 2 años eso pesa doble: si la siesta te obliga a festejar después de las 4, busca desde el principio un espacio techado con 3.2 m de altura libre. El Castillo Baby funciona bajo techo; los inflables grandes no. Otra opción es mover la fiesta a media mañana, que además suele ser el mejor horario para esta edad.
+De junio a septiembre suele llover por la tarde en el Valle de México. Para una fiesta de 2 años eso pesa doble: si la siesta te obliga a festejar después de las 4, busca desde el principio un espacio techado con 2.5 m de altura libre. El Castillo Baby funciona bajo techo; los inflables grandes no. Otra opción es mover la fiesta a media mañana, que además suele ser el mejor horario para esta edad.
 
 ### Qué preguntar al cotizar
 

@@ -149,7 +149,7 @@ En una fiesta charra o vaquera, el inflable puede ser más que una zona de brinc
 
 ### Rodeo de relevos en el Extremo
 
-El [circuito inflable Extremo](/inflables/extremo/) tiene doble carril y tobogán, así que dos niños salen al mismo tiempo, cruzan los obstáculos y bajan. El que llega primero suma un punto a su equipo. Mide 8 × 4.5 × 3.50 m y pide 4.5 m de altura libre. Es uno de los tres modelos que admiten adolescentes y adultos, en turno aparte de los niños, así que también puede haber un rodeo de papás al final.
+El [circuito inflable Extremo](/inflables/extremo/) tiene doble carril y tobogán, así que dos niños salen al mismo tiempo, cruzan los obstáculos y bajan. El que llega primero suma un punto a su equipo. Mide 8 × 4.5 × 3.50 m y pide 4.5 m de altura libre. Es uno de los dos modelos que admiten adolescentes y adultos, en turno aparte de los niños: si quieres un rodeo de papás al final, confírmalo al cotizar.
 
 ![Inflable Extremo instalado en un jardín de eventos junto a las mesas de la fiesta](/img/inflables/extremo/extremo-jardin-eventos.avif "Extremo en un jardín de eventos")
 ![Inflable Extremo instalado sobre lona en el patio de cemento de una casa](/img/inflables/extremo/extremo-patio-cochera.avif "Extremo en un patio de cemento, sobre lona")
@@ -168,7 +168,7 @@ Para niños de 3 a 8 años, el [inflable Dragones Rojos](/inflables/dragones-roj
 | Extremo | 3 a 12 años | 8 × 4.5 × 3.50 m | 4.5 m | $2,500 | Rodeo de obstáculos por parejas |
 | Dragones Rojos | 3 a 8 años | 5 × 3 × 2.80 m | 4.5 m | $1,600 | Corral de descanso con resbaladilla |
 | Jungla | 3 a 8 años | 5 × 3 × 2.50 m | 4.2 m | $1,600 | Corral de descanso con menos altura |
-| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 3.2 m | $1,400 | Para hermanitos bebés, en otra zona |
+| Castillo Baby | 1 a 3 años | 2.5 × 2 × 2 m | 2.5 m | $1,400 | Para hermanitos bebés, en otra zona |
 
 Para ver más circuitos, revisa la categoría de [inflables con obstáculos](/inflables/con-obstaculos/). Los precios son netos por evento de 4 a 6 horas e incluyen entrega, instalación, motor, sanitización y recolección. Con factura se agrega 16% de IVA. La capacidad para tu grupo se confirma al cotizar.
 

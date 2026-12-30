@@ -16,7 +16,7 @@ galleryImages:
   - "/img/inflables/extremo/extremo-carrera-cdmx.avif"
 intro:
   - "En un family day, los niños deciden si la familia se queda o se va temprano. Si los hijos de los colaboradores se aburren, los papás pasan el día cuidándolos en lugar de convivir con el equipo, y el evento pierde su razón de ser."
-  - "Si organizas desde **Recursos Humanos** o desde el comité, aquí tienes el orden de decisiones: qué inflables cubren de **1 a 12 años**, horario, supervisión, venue y factura. Los inflables son ante todo para los niños; si el equipo también quiere subir, solo el Extremo, el Barco Pirata y el Castillo Blanco admiten adultos, en turnos separados."
+  - "Si organizas desde **Recursos Humanos** o desde el comité, aquí tienes el orden de decisiones: qué inflables cubren de **1 a 12 años**, horario, supervisión, venue y factura. Los inflables son ante todo para los niños; si el equipo también quiere subir, solo el Extremo y el Castillo Blanco admiten adultos, en turnos separados y con confirmación al cotizar."
 tags:
   - "family day empresa"
   - "eventos corporativos"
@@ -26,7 +26,7 @@ faqs:
   - question: "¿Qué es un family day en una empresa?"
     answer: "Es un evento en el que la empresa invita a sus colaboradores a convivir con sus familias, casi siempre en fin de semana y en un jardín, parque o venue. Suele incluir comida, actividades y un área infantil para los hijos, que es la que permite a los papás convivir con el equipo sin estar pendientes todo el tiempo."
   - question: "¿Los colaboradores pueden usar los inflables en el family day?"
-    answer: "Solo en el Extremo, el Barco Pirata y el Castillo Blanco, los tres modelos del catálogo que admiten adultos, y siempre en turnos separados de los niños. Los demás modelos son solo para niños dentro de su rango de edad. Si prefieres que el día sea para los hijos, los colaboradores pueden participar como supervisores, jueces de salida o porra; conviene aclararlo en la invitación."
+    answer: "Solo en el Extremo y el Castillo Blanco, los dos modelos del catálogo que admiten adultos; se confirma al cotizar y siempre es en turnos separados de los niños. Los demás modelos son solo para niños dentro de su rango de edad. Si prefieres que el día sea para los hijos, los colaboradores pueden participar como supervisores, jueces de salida o porra; conviene aclararlo en la invitación."
   - question: "¿Emiten factura para eventos de empresa?"
     answer: "Sí. Los precios del catálogo son netos y, cuando tu empresa requiere factura, se agrega 16% de IVA. Comparte los datos fiscales al confirmar la reservación para que todo quede listo antes del evento y el área de compras pueda tramitar el pago a tiempo."
   - question: "¿Con cuánto tiempo de anticipación se organiza el área infantil de un family day?"
@@ -63,7 +63,7 @@ Exterior o techado, superficie, altura libre y distancia a una toma de corriente
 
 ## ¿Los inflables del family day son solo para los hijos?
 
-En un family day el protagonismo es de los niños, y cada modelo tiene su rango de edad: el Castillo Baby es de 1 a 3 años y el Extremo, de 3 a 12. Si los colaboradores también quieren subir, solo el Extremo, el Barco Pirata y el Castillo Blanco admiten adultos, siempre en turnos separados de los niños y nunca mezclados.
+En un family day el protagonismo es de los niños, y cada modelo tiene su rango de edad: el Castillo Baby es de 1 a 3 años y el Extremo, de 3 a 12. Si los colaboradores también quieren subir, solo el Extremo y el Castillo Blanco admiten adultos, con confirmación al cotizar y siempre en turnos separados de los niños y nunca mezclados.
 
 Te conviene decidir la regla antes y decirla en la invitación: turnos solo para niños, o un horario aparte para adultos. Así el día del evento no tienes que explicarla en la fila y te ahorras discusiones. Tus colaboradores tienen un papel claro: supervisar, dar la salida en las carreras, cronometrar y echar porras desde fuera.
 
@@ -78,7 +78,7 @@ Con dos modelos cubres casi toda la lista: el Extremo para los de 3 a 12 años y
 | Extremo | 8 × 4.5 × 3.50 m | 4.5 m | No, sólo exterior | 3 a 12 años | $2,500 |
 | Barco Pirata | 6 × 3.5 × 3.80 m | 5.2 m | No, sólo exterior | 3 a 12 años | $2,300 |
 | Gusanitos | 5 × 3 × 2.80 m | Se confirma al cotizar | Sí | 2 a 8 años | $1,600 |
-| Castillo Baby | 2.5 × 2 × 2 m | 3.2 m | Sí | 1 a 3 años | $1,400 |
+| Castillo Baby | 2.5 × 2 × 2 m | 2.5 m | Sí | 1 a 3 años | $1,400 |
 
 La conclusión te cabe en dos líneas. ¿Tu venue es exterior? Extremo más Castillo Baby. ¿Es techado? Gusanitos más Castillo Baby.
 

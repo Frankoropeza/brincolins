@@ -18,7 +18,7 @@ tags:
   - "actividades para fiesta infantil"
 faqs:
   - question: "¿A partir de qué edad se puede rentar un inflable para una fiesta?"
-    answer: "Desde el primer año, con un modelo pensado para esa edad. El Castillo Baby es para niños de 1 a 3 años, es compacto y se puede instalar en interiores con altura libre de 3.2 m. Para bebés, la supervisión de un adulto y los grupos pequeños son todavía más importantes."
+    answer: "Desde el primer año, con un modelo pensado para esa edad. El Castillo Baby es para niños de 1 a 3 años, es compacto y se puede instalar en interiores con altura libre de 2.5 m. Para bebés, la supervisión de un adulto y los grupos pequeños son todavía más importantes."
   - question: "¿Qué inflable conviene si en la fiesta hay niños de edades muy distintas?"
     answer: "Elige un modelo con un rango de edades amplio y organiza turnos por edad y tamaño. Gusanitos es para 2 a 8 años y el Castillo de Princesas para 2 a 10. Los más chicos pasan primero y los grandes después, para que nadie brinque con niños mucho más pesados."
   - question: "¿Hasta qué edad les sigue gustando un inflable a los niños?"
@@ -63,7 +63,7 @@ Los precios son netos por evento; si necesitas factura, se agrega el 16 % de IVA
 
 ## Fiestas de 1 a 3 años: grupos pequeños y horario de siesta
 
-En esta etapa la fiesta es más para la familia que para el festejado. Los bebés se cansan rápido, se asustan con el ruido y necesitan a sus papás cerca. El inflable debe ser bajo, compacto y para su edad: el Castillo Baby, de 2.5×2×2 m, está pensado para 1 a 3 años y cabe en interiores con 3.2 m de altura libre. Todos los modelos pequeños están en los [inflables pequeños](/inflables/chicos/).
+En esta etapa la fiesta es más para la familia que para el festejado. Los bebés se cansan rápido, se asustan con el ruido y necesitan a sus papás cerca. El inflable debe ser bajo, compacto y para su edad: el Castillo Baby, de 2.5×2×2 m, está pensado para 1 a 3 años y cabe en interiores con 2.5 m de altura libre. Todos los modelos pequeños están en los [inflables pequeños](/inflables/chicos/).
 
 ### Fiesta de 1 año
 
@@ -206,7 +206,7 @@ Si en la fiesta hay hermanos con edades distintas que celebran juntos, la guía 
 La edad es el primer filtro, pero no el único. Antes de apartar, revisa estos tres puntos:
 
 - **Espacio.** Mide el área con margen alrededor. Los modelos medianos miden alrededor de 5×3 m; el Extremo, 8×4.5 m.
-- **Altura libre.** Va desde 3.2 m para el Castillo Baby hasta 5.2 m para el Barco Pirata; en Gusanitos se confirma según la altura del lugar al cotizar. Si la fiesta es bajo techo, solo los modelos aptos para interiores caben.
+- **Altura libre.** Va desde 2.5 m para el Castillo Baby hasta 5.2 m para el Barco Pirata; en Gusanitos se confirma según la altura del lugar al cotizar. Si la fiesta es bajo techo, solo los modelos aptos para interiores caben.
 - **Corriente.** Todos necesitan una toma de 110 V a menos de 20 m del área de instalación.
 
 La guía para [elegir inflable para fiesta infantil](/blog/como-elegir-inflable-fiesta-infantil/) desarrolla estos criterios, y la guía de [seguridad en inflables para fiestas infantiles](/blog/seguridad-inflables-fiestas-infantiles/) explica la supervisión y las reglas de uso que aplican a cualquier edad.
